@@ -1,0 +1,17 @@
+# 30 Days, 30 Recipes
+
+One dish from a country drawn at random, every day for 30 days — ending with a dinner party serving them all.
+
+Built with the `episode-series` skill (see `skills/episode-series/`).
+
+## Pages
+
+- `day1.html` — Day 1 (Italy). Video player is wired to `day1.mp4` — drop that file next to it once the video is uploaded.
+- `template.html` — copy for each new episode and replace `{X}` with the day number (also in `{X-1}` prev link and `day{X}.mp4`).
+
+## Episode workflow
+
+1. Upload the day's video as `day{X}.mp4` (or paste a URL into the `src`).
+2. Copy `template.html` to `day{X}.html`, fill in badge/title/premise line.
+3. Open `day{X-1}.html` and enable its Next link to `day{X}.html`.
+4. With 2+ episodes, add an `index.html` hub listing every day page.
