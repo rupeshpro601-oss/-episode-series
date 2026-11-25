@@ -1,0 +1,407 @@
+{
+ "title": "The_Eleven_Days_Comback",
+ "mood": "tense",
+ "cast": {
+  "jensen": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#2A2E33",
+   "shirt": "#E8E4DC",
+   "tie": "#8FD23F",
+   "hair": "short",
+   "hair_col": "#2A241E",
+   "glasses": true
+  },
+  "alice": {
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#C8242C",
+   "hair": "long",
+   "hair_col": "#17130F"
+  },
+  "kress": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#5B5B66",
+   "tie": "#2F6B4E",
+   "hair": "bun",
+   "hair_col": "#9A8F86",
+   "glasses": true
+  },
+  "pres": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#B03A2E",
+   "hair": "slick",
+   "hair_col": "#E8C86A"
+  },
+  "board": {
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#6B5A44",
+   "tie": "#332F2A",
+   "hair": "bald"
+  }
+ },
+ "shots": [
+  {
+   "kind": "wide",
+   "s": [
+    0,
+    0
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "emotion": "angry",
+     "pose": "point"
+    },
+    {
+     "id": "jensen",
+     "x": 1220,
+     "emotion": "neutral",
+     "pose": "idle"
+    }
+   ],
+   "stamp": {
+    "text": "FIRED",
+    "at": "fired",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    1,
+    1
+   ],
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "labels": [
+    {
+     "text": "TWO AFFAIRS",
+     "at": "affairs",
+     "color": "red",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    2,
+    2
+   ],
+   "who": "alice",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "AN ASSET?",
+     "at": "asset",
+     "color": "red",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    3,
+    3
+   ],
+   "set": "office",
+   "time": "night",
+   "wall": "teal",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 860,
+     "emotion": "worried",
+     "pose": "pockets"
+    },
+    {
+     "id": "kress",
+     "x": 1240,
+     "emotion": "angry",
+     "pose": "arms_crossed"
+    }
+   ],
+   "labels": [
+    {
+     "text": "HIS OWN TEAM",
+     "at": "reported",
+     "color": "cream",
+     "size": 90
+    }
+   ]
+  },
+  {
+   "kind": "counter",
+   "s": [
+    4,
+    4
+   ],
+   "time": "night",
+   "value": {
+    "from": 5700000000000,
+    "to": 3000000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "GONE FROM THE PEAK",
+   "icon": "chart_down"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    5,
+    5
+   ],
+   "who": "board",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "shocked",
+   "labels": [
+    {
+     "text": "≈ BRITAIN",
+     "at": "britain",
+     "color": "gold",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    6,
+    6
+   ],
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "emotion": "serious",
+     "pose": "arms_crossed"
+    }
+   ],
+   "stamp": {
+    "text": "NEVER",
+    "at": "never",
+    "color": "red"
+   }
+  },
+  {
+   "kind": "crowd",
+   "s": [
+    7,
+    7
+   ],
+   "count": 20,
+   "emotion": "excited",
+   "set": "void",
+   "highlight": "jensen",
+   "at": "signed",
+   "labels": [
+    {
+     "text": "178,000",
+     "at": "eight",
+     "color": "lime",
+     "size": 130
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "s": [
+    8,
+    10
+   ],
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "MUSK: I'LL VOUCH",
+      "ALTMAN: CALL ME",
+      "WHITE HOUSE: HOLD"
+     ]
+    }
+   ],
+   "hand": "board"
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    11,
+    11
+   ],
+   "who": "pres",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "talk": true,
+   "labels": [
+    {
+     "text": "SECOND CHANCES",
+     "at": "second",
+     "color": "gold",
+     "size": 110
+    }
+   ]
+  },
+  {
+   "kind": "wide",
+   "s": [
+    12,
+    12
+   ],
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "emotion": "nervous",
+     "pose": "present"
+    },
+    {
+     "id": "jensen",
+     "x": 1240,
+     "s": 0.9,
+     "enter": "right",
+     "emotion": "calm",
+     "pose": "present"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DAY 11",
+     "at": "eleven",
+     "color": "gold",
+     "size": 120
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    13,
+    14
+   ],
+   "who": "jensen",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "talk": true,
+   "stamp": {
+    "text": "BACK",
+    "at": "back",
+    "color": "lime"
+   }
+  },
+  {
+   "kind": "counter",
+   "s": [
+    15,
+    15
+   ],
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 950000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "BY DINNER",
+   "icon": "moneybag",
+   "compare": {
+    "text": "> TESLA",
+    "icon": "car",
+    "at": "dinner"
+   }
+  },
+  {
+   "kind": "wide",
+   "s": [
+    16,
+    17
+   ],
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "emotion": "shocked",
+     "pose": "celebrate"
+    }
+   ],
+   "labels": [
+    {
+     "text": "$40B / HOUR",
+     "at": "hour",
+     "color": "red",
+     "size": 140
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    18,
+    19
+   ],
+   "who": "board",
+   "side": "left",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "NOBODY. PUNISHED.",
+     "at": "punished",
+     "color": "red",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "s": [
+    20,
+    20
+   ],
+   "who": "jensen",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "face": 0.2,
+   "labels": [
+    {
+     "text": "FULL STORY",
+     "at": "full",
+     "color": "lime",
+     "size": 120
+    }
+   ]
+  }
+ ]
+}

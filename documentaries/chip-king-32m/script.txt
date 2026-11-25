@@ -1,0 +1,643 @@
+# COLD OPEN
+In San Jose, California, a diner is quietly taking down a plaque.
+It marked the booth where the world's most valuable company was born.
+Wednesday morning, two workers with a screwdriver, and it's gone.
+One dollar and seventy five cents bought a cup of coffee here in twenty twenty.
+What grew out of that booth is now worth more than the country of Japan.
+And this week, its founder resigned.
+Not died, not retired, resigned.
+Because of a spy story.
+You probably own a piece of this company and don't know it.
+So tonight, let's follow the money.
+Eleven days, two trillion dollars, one phone call from the White House.
+How did the most valuable company on Earth fire a founder, and then beg him to come back?
+Here's the strange part.
+When the board finally brought him back, the market handed him nine hundred fifty billion dollars.
+In one day.
+That's forty billion dollars an hour, nights included.
+But to understand the fall, you have to understand the beginning.
+It starts with a teenager who washes dishes and never gets sick.
+# CHAPTER ONE - A FIVE HUNDRED DOLLAR BET
+His name is Jensen Huang.
+Silicon Valley calls him the chip king.
+He is sixty two years old, and he has worn the same black leather jacket for twenty years.
+The jacket is his uniform.
+Before the billions, before the trillion dollar factory, he scrubbed toilets at a Denny's.
+His parents sent him from Taiwan to America when he was nine years old.
+They put him in a boarding school in Kentucky, by accident.
+He thought it was a prep school.
+It was a reform school.
+Knives, fights, older kids with matches.
+He learned to swim on the day he was thrown into the pool.
+He came out of that water furious and focused.
+His brother joined him, his mother worked three jobs, and the family sold everything to be together again.
+By high school he was skipping two grades.
+He washed dishes, bussed tables, and cleaned bathrooms.
+He says he never got sick, because poor kids can't afford to.
+At Oregon State, he met engineers who wanted to change computers.
+Nineteen ninety three, he's thirty years old.
+They meet at that Denny's in San Jose, every morning, over bottomless coffee.
+The bill fits a student budget.
+Jensen puts up about five hundred dollars.
+Chris Malachowsky and Curtis Priem put in the engineering and the contacts.
+The company's name comes from the Latin word for envy.
+Nvidia.
+Invidia.
+The green eye on the logo is envy itself.
+Here's the strange part.
+They almost named it Nvision, but the name was already taken.
+Envy is a better name for this story anyway.
+You'll see why in eleven days.
+Their bet looks stupid in nineteen ninety three.
+Computers should draw pictures, and one special chip should do nothing else.
+Everyone in computing says the same thing.
+A chip that only draws pictures is a toy.
+Jensen bets the company that the toy is the future.
+For two years they starve.
+The first chip is late, and the money runs out in thirty days.
+By his own telling, they're one payroll away from dying.
+Then a giant American software company calls.
+Microsoft wants their chip inside a new games console.
+The contract saves the company.
+Never bet against a company that's about to run out of money, he says later.
+But surviving isn't the same as winning.
+For the next decade, Nvidia sells graphics cards to people who play video games.
+Your cousin with the glowing computer case, that's the customer.
+The serious computer world laughs at them.
+The company wallows along, worth a few billion dollars, selling toys.
+And then it does something bold, and almost kills itself.
+Here's the strange part about those early years.
+The press called their first chip a rocket ship.
+Then it sold almost nothing, because it only played a handful of games.
+The company's fix was worse than the disease.
+They built a second chip for a games console, and the deal collapsed before launch.
+So in nineteen ninety five, Nvidia has a product nobody wants, and a console deal that evaporates.
+Jensen lays off more than half the company, down to about thirty five people.
+He tells them the truth, we're thirty days from running out of money.
+There is no Christmas bonus that year, by his own telling.
+Imagine sending that news to your team today.
+Instead of dying, they cut everything and bet on one last chip.
+RIVA One Twenty Eight, shipped in late nineteen ninety seven.
+It's fast, it's cheap, and it finally sells.
+A year later, they coin a new phrase for their product, the GPU, the graphics processing unit.
+The industry still uses Jensen's marketing word today.
+In nineteen ninety nine the company goes public.
+In two thousand one, Microsoft puts Nvidia's chip inside the original Xbox.
+The toy company insiders laughed at is now inside every living room.
+But here's what made Jensen different from every other chip chief executive.
+He kept a list of failures in his head, and repeated them at every company meeting.
+Whenever someone shows him a plan, he asks the same question.
+How do we go broke doing this?
+He wants the answer before the money, not after.
+Around the company, employees learn to love the question.
+It's not pessimism, it's oxygen.
+The company's internal motto becomes, we are thirty days from going out of business.
+He says it for twenty years, including the day the company passes a trillion dollars.
+And the office is not what you'd expect.
+No corner suite, no private floor, no gate.
+A cubicle on the main floor, next to the engineers.
+He eats at the canteen, reads engineers' emails, and interviews his top hundred people every year.
+Not the executives, the engineers.
+He asks each of them one question.
+What would you fire me for?
+Most people laugh.
+The smart ones answer.
+# CHAPTER TWO - THE BORING CHIP THAT ATE THE WORLD
+Two thousand six.
+Let me show you around.
+Your laptop has a processor, the brain.
+Jensen's chips draw the picture, the eyes.
+Graphics chips are loud, hot, and unprofitable.
+The company is stuck at a few billion dollars.
+So Jensen orders his engineers to do something that looks illegal, by their own rules.
+He wants the graphics chip to do general work.
+Science, weather, physics, anything.
+It breaks every rule of chip design.
+The joke inside the company is that it's insane and won't work.
+They call the project CUDA, Compute Unified Device Architecture.
+Sixteen thousand companies are invited.
+Sixteen thousand companies say no.
+For four years, Wall Street punishes the stock.
+The company loses more than three quarters of its value in the crash of two thousand eight.
+Forty dollars becomes three.
+Imagine owning that stock.
+You didn't buy a lottery ticket, you bought a real company with real products.
+And you still lost ninety two percent.
+Most founders would quietly kill the project.
+Jensen does the opposite.
+He starts reading the research on neural networks himself, page by page.
+Because in two thousand twelve, three researchers in Toronto need graphics chips to teach a computer to see.
+The famous AlexNet paper.
+The best tools they can find are Nvidia's gaming cards.
+The project wins the image competition by a huge margin.
+As a result, every AI lab on Earth starts buying gaming chips.
+Not for games, for brains.
+Jensen sees the wave and rebuilds the whole company toward it in eighteen months.
+The people who laughed at CUDA stop laughing.
+By two thousand sixteen, he delivers the first supercomputer built for AI.
+He personally carries the first box to a new lab in San Francisco.
+A red mail truck delivers it to a machine called DGX One.
+The customer thanks him, but points out the computer is too small.
+Jensen's team comes back with a bigger one.
+That lab becomes OpenAI.
+Here's the strange part.
+You know the next scene, because in November twenty twenty two, that lab releases ChatGPT.
+And the entire internet suddenly needs one thing.
+Chips like Nvidia's.
+Not a little, all of them.
+Microsoft buys hundreds of thousands.
+So does Google, Amazon, Meta, and every government with a checkbook.
+These chips go into warehouses the size of football fields.
+A single rack costs more than a house.
+Nvidia doesn't sell graphics cards anymore, it sells the picks and shovels of the gold rush.
+The stock rises, and rises, and doesn't stop.
+One trillion dollars in twenty twenty three.
+Two trillion in twenty twenty four.
+Three, four, five trillion in twenty twenty six.
+On October the sixth, the company peaks at five point seven trillion dollars.
+That's the largest valuation any company has ever touched.
+Bigger than the entire stock market of the United Kingdom.
+Bigger than Germany's economy.
+From a booth at a Denny's, to more money than a G Seven nation, in thirty three years.
+Say what you want, that's the greatest business run in history.
+So, obviously, nothing can go wrong.
+Right?
+Wrong.
+There is one detail nobody in Silicon Valley wants to talk about.
+The wife of a Singapore chip executive, who writes like a spy and talks like a friend.
+Now meet the chip that changed the world's math.
+It's called the H One Hundred.
+A slab of silicon the size of a dinner plate, wrapped in a heater.
+It cost about forty thousand dollars.
+One chip, forty thousand dollars, and everybody buys.
+Nvidia's gross margin on those chips is roughly seventy percent.
+For comparison, your car maker celebrates at twenty.
+An oil company celebrates at thirty.
+Sneaker brands celebrate at forty five.
+Nvidia sells sand and electricity for the price of diamonds, and has a waiting list.
+The waiting list is many months long.
+If you're a cloud company without GPUs, your customers leave.
+If your customers leave, your stock dies.
+So an entire industry runs on one small island called Taiwan.
+And that's the second lesson of this chapter.
+The chips are designed in California, but they're manufactured by one company in Taiwan, called TSMC.
+One company makes about ninety percent of the world's most advanced chips.
+Every AI model, every robot, every notice from your bank, runs through that one island.
+That's the machine Jensen built.
+Not a company, a load bearing wall for the world economy.
+Your photos are sorted by it.
+Your feed is chosen by it.
+Your spam filter, your translation, your kid's homework helper, all of it.
+Every big technology company now spends a share of its income just renting Nvidia's thinking power.
+They call the spending capex, capital expenditure.
+Last year the big American tech companies spent a couple of hundred billion dollars building AI data centers.
+Almost every one of those dollars touches Nvidia.
+That's the flywheel.
+Companies spend money to buy chips, the chips make the companies look smarter, so investors give the companies more money, so they buy more chips.
+The loop is beautiful, and loops like that always hide a single simple question.
+What if the money stops?
+Remember that question, we come back to it.
+Because the machines don't care about your flywheel.
+Machines care about one thing.
+Trust.
+Now meet the chip at the center of all of this.
+It's called the H One Hundred.
+Think of it as a tow truck for artificial intelligence.
+It doesn't do the thinking alone, it hauls the thinking for everyone else.
+One H One Hundred pulls more math than a thousand laptops.
+A warehouse with ten thousand of them can train a machine that writes like a person.
+That's why every lab on Earth orders them years in advance.
+And that's why Washington regulates them like weapons.
+Because in a modern war, the country with the most AI wins everything after.
+Planes, missiles, spying, code, all of it runs on compute now.
+Compute runs on chips.
+The chips run through one Californian company.
+So when spies circle that company, the Pentagon doesn't just call the police.
+It calls the National Security Council.
+Now, watch how the chip rental trick actually worked, because it's cleverer than theft.
+You don't need to smuggle a chip in a suitcase.
+You rent it.
+A cloud company in a friendly country buys the machines, racks and all.
+It promises, on paper, that the chips never leave.
+Then it rents the machines out by the hour to whoever pays.
+And the paperwork never says who.
+From the maker's side, the sale is clean.
+From the chip's side, its location is a rumor.
+That gray space between sold and used is where this whole story lives.
+Investigators call it diversion.
+It's the white collar version of a stolen rental car found in another city, with the contract still in the glovebox.
+Now count the scale of the loophole in this one story.
+Four point eight billion dollars of American hardware, signed to firms in Singapore.
+Intelligence files pointing at a foreign spy service behind the customer.
+And a founder who treated it all, by every account, as good business.
+You can see why Washington's phones started ringing.
+And you can see why the first call wasn't to the FBI.
+It was to California.
+# CHAPTER THREE - THE WOMAN FROM BEIJING
+Her name is Alice Huang.
+No relation to Jensen, the same surname is common in China.
+And here's what makes her unusual.
+She built two careers at the same time.
+By day, a producer at China's state broadcaster in Beijing.
+By night, a writer of business columns about the chip trade.
+Her articles read like love letters to Silicon Valley, and everybody reads them.
+She interviews executives, she attends the conferences, she knows everyone.
+In twenty twenty three, she shows up in Singapore.
+Singapore is the world's accounting office for Asian trade.
+Money passes through, goods pass through, and nobody asks too many questions.
+Records there show a chip company, registered as Megaspeed.
+Her husband, Kang Wei, is listed as a director.
+He's the one who first introduces her to Jensen Huang, at an industry event.
+They become friendly.
+Remember that sentence.
+A friendship is about to be worth four point eight billion dollars.
+Here's how the business works.
+America bans the export of advanced AI chips to China.
+Beijing can't buy the best Nvidia chips directly.
+But a customer in Singapore, a country the rules allow, can.
+So Singapore's chip imports suddenly explode.
+In twenty twenty four, Singapore imports chips worth about thirty seven billion dollars from the US.
+That's roughly double the year before.
+And here's the strange part.
+Only about one fifth of them stay in Singapore.
+The rest get relabeled, and move on.
+American officials start asking where.
+In March twenty twenty five, Singapore arrests several people in a fraud case.
+Servers bought by one company are found inside buildings tied to China's chip program.
+The message is simple.
+Someone is laundering compute.
+Now meet the money.
+Nvidia's chip-renting customers are supposed to be careful.
+But Megaspeed keeps winning deals.
+In total, Nvidia and its financing partners sell or lease about four point eight billion dollars of equipment tied to that Singapore firm.
+That's not pocket change.
+Four point eight billion is about forty Starbucks' yearly rent.
+It's more than the annual budget of NASA's Mars program.
+And every dollar of it depends on paperwork that says the chips stay friendly.
+American intelligence starts pulling the thread.
+Because the woman signing the deals isn't just a businessperson.
+Their files describe her as an asset of China's Ministry of State Security.
+The spy agency itself.
+The theory they write down is beautifully simple.
+You don't hack Nvidia's servers.
+You befriend the founder.
+You don't steal the keys.
+You meet the man who owns the building.
+Now, stop here, because this is the part everyone gets wrong.
+There is no evidence in the public record that Jensen Huang ever passed a secret.
+Not one document, not one recording, nothing.
+What the files describe is access.
+Dinners, calls, favors, introductions.
+Access is the currency of Silicon Valley, and it's perfectly legal.
+If you want to steal a country's crown jewels, you don't pick the lock.
+You get introduced to the king.
+That's the crowbar theory.
+And the crowbar only works on a person who lets it in.
+CNN reports the intelligence doesn't show she acted as a spy.
+Others call that overstated.
+Her lawyers say the accusations are nonsense.
+She says the relationship was a business friendship.
+The FBI case stays open, and in Washington, open cases have a habit of becoming loud ones.
+Meanwhile, back in California, the story hasn't gone public yet.
+The board doesn't know.
+The investors don't know.
+The stock is sitting at an all time high.
+And Jensen keeps taking her calls.
+Now let's talk about how a spy actually works, because the movies lie to you.
+Real spies almost never steal things with gadgets.
+They use people who want to be helpful.
+Counterintelligence has a word for the hook, it's called access.
+And access is legal.
+Ask any energy executive who's had dinner with a foreign trade delegation.
+Ask any banker who's played golf with a foreign prince.
+The conversation is always friendly, always useful, and nobody breaks a law.
+Human intelligence officers are trained to spot one thing in a target.
+Not treason, not greed.
+Effort.
+How hard does this person work to keep the relationship alive?
+The files on Alice Huang pointed one direction.
+State media salary, overseas business, a husband in the trade, and friends in high places.
+That combination has a name in the intelligence world.
+A package deal.
+The agency gets a producer who understands television, a columnist who understands the chip trade, and a trader who understands money.
+Three cover stories in one person.
+Now, here's the counter argument, and it's fought for by serious people.
+Being described as an asset is not the same as being convicted.
+Intelligence files are claims, not verdicts.
+The same agencies that were sure about weapons in Iraq were wrong.
+CNN's review of the material found no proof she acted on the agency's behalf.
+Her lawyers call the whole file a misreading of a media career.
+Her defenders point across three decades of tech coverage.
+She only showed up at one kind of event, the kind where a chip company wants Chinese customers.
+If she was running an operation, they say, she was spectacularly bad at hiding it.
+So the file is a theory.
+A strong theory, a plausible theory, a theory with a husband and a company attached.
+But when Washington turns a theory into a headline, someone always pays the bill.
+In this story, the bill went to California.
+The company didn't get to choose whether the public believed the spy theory.
+It only got to choose which parts to check, and how loudly.
+Check the friendship too loudly, and you admit your founder was careless.
+Ignore it, and you own the headline forever.
+Big companies are cautious with those bills.
+And caution has a price.
+# CHAPTER FOUR - ELEVEN DAYS, PART ONE
+October twenty ninth.
+The New York Times publishes the story.
+American spies have been watching a Chinese businesswoman close to Jensen Huang.
+Within an hour, the headline is on every trading desk in America.
+And Nvidia's chart starts to bleed.
+The company loses two hundred billion dollars in a day.
+For scale, that's the value of Nike and McDonald's combined, gone by lunch.
+Jensen's team says all the right things.
+The relationship is a business friendship.
+The deals follow every export rule.
+But boards don't run on press releases.
+Nvidia's directors hire an outside law firm to investigate their own founder.
+Here's what they already know, and it's not the friendship.
+A few months earlier, a trade publication had reported something quieter.
+Jensen Huang was having an affair.
+With Alice Huang.
+The story wasn't confirmed, and Nvidia called it rumor.
+But on November the eighth, it stops being a rumor.
+Jensen writes an apology letter to every Nvidia employee.
+He admits the affair.
+He doesn't name her.
+He says he's sorry for the pain, and that the board deserves full transparency.
+Read that letter again.
+A CEO apologizing to his employees for his private life.
+Nobody resigns over an affair in Silicon Valley, you might say.
+And you're right.
+One affair is survivable.
+Billionaires survive one.
+It's the second call the law firm makes that ends the marriage.
+Because while they're checking the woman from Beijing, they find something the engineers won't forgive.
+Another affair.
+Inside the company.
+With an executive who reported directly to him.
+Against Nvidia's own written ethics rules.
+The company that fires managers for dating their assistants now has a founder with two.
+One foreign, one internal.
+The story stops being about a spy and becomes about power.
+Can one man write the rules and then stand above them?
+The board meets on a Tuesday.
+The meeting isn't long.
+Jensen Huang, founder of the most valuable company on Earth, hands in his resignation.
+They accept it.
+Unanimously.
+No split vote, no dramatic speech, no leaking.
+The chip king is out.
+And here's the strange part.
+He still shows up to work the next morning.
+Because nobody has told the employees yet.
+The company that reads everyone's ethics training slides can't write its own announcement.
+For almost two days, Nvidia has no chief executive.
+The most valuable company on the planet runs on autopilot.
+Now do the math with me.
+From the October peak, the stock has lost two point seven trillion dollars.
+Two point seven trillion.
+That's roughly one whole British economy, erased.
+If you'd bought one hundred thousand dollars of Nvidia at the top, you're down about forty seven thousand.
+In six weeks.
+Your pension felt that.
+Your index fund felt that.
+Nobody in your family did a single thing wrong, and your balance sheet still took the hit.
+That's what happens when one person becomes the company.
+Inside the company, those first two days are chaos you can't see.
+Nvidia has about thirty six thousand employees.
+Nobody tells them anything official.
+The engineers find out on social media.
+Imagine refreshing your feed to learn whether you still have a founder.
+The ethics training they all take every year has a slide about relationships at work.
+One of the internal rules is simple.
+No manager dates a direct report.
+For years, people have been quietly fired for exactly that.
+And the founder just handed in his resignation over it.
+Some employees are furious, not about the affairs, about the hypocrisy.
+Others are terrified, because their life savings sit in Nvidia's stock plan.
+And a third group does what tech companies do when the leader falls.
+They start drafting an open letter.
+Now watch the stock, because the market is voting in real time.
+Foreign funds sell first, they always do.
+Then the analysts cut their price targets, one after another, like dominoes.
+The company loses the value of Visa in a week.
+Then it loses the value of JPMorgan.
+Some traders start using a phrase you never want aimed at your retirement fund.
+Structural repricing.
+Translation, we don't think the money comes back.
+The board can't stop the selling.
+So they do the thing boards do when the fire gets loud.
+They go quiet.
+No interviews, no statements, no leaks.
+For two days, the most valuable company on Earth is a locked building with the lights on.
+Now the letter itself, because it's a strange document.
+Ninety two words, no legalese, no denial of anything.
+He doesn't mention the woman from Beijing, or the executive inside the company.
+He says the word sorry four times.
+He asks the board for time to fix the damage.
+And he signs it like a founder, not a suspect.
+Lawyers read that letter differently.
+An apology isn't an admission of a crime, but it's a confession of a story.
+Once the story exists, the board can't unring the bell.
+Insurance companies have a phrase for this moment.
+Bad fact pattern.
+It doesn't matter how good your lawyers are, it matters how the paperwork reads at a hundred miles an hour in a courtroom.
+And the law firm's report reads like an autopsy of two separate fires.
+One started in Singapore.
+The second started in a cubicle two floors below the founder's office.
+The board couldn't ignore the second fire, because the first fire taught them where to look.
+Everybody in Silicon Valley is now asking the same question.
+If your founder is the identity of the company, what does the company do when the founder breaks the rules?
+The answer that week was, he resigns.
+The answer eleven days later was, we were wrong.
+Both answers can't be true.
+That's why the story doesn't end at the comeback.
+# CHAPTER FIVE - THE WAR ROOM
+Silicon Valley does not accept resignations gracefully.
+Within hours, a war room assembles, and it's got terrible coffee and ringing phones.
+Three phones ring first.
+A fund manager who owns five percent of the stock.
+A senator who needs American chips to keep beating China.
+And the strangest call of all, from Florida.
+Let me show you who picks up the fight.
+An open letter appears online the same week, titled Bring Jensen Back.
+Employees, ex employees, fans, and chief executives all sign it.
+One hundred seventy eight thousand signatures in four days.
+That's a crowd the size of four Super Bowls, demanding one man's comeback.
+Elon Musk calls the board and vouches for him.
+Sam Altman calls.
+Satya Nadella calls.
+Every one of them has factories full of Nvidia chips, and nobody wants a stranger signing the next invoice.
+Meanwhile, the woman holding the company is Colette Kress, the finance chief.
+She's been running Nvidia's money since twenty thirteen.
+She walks into the job the way you'd take over a cathedral in a hurricane.
+Diplomats want reassurance, customers want answers, and the board wants silence.
+The stock keeps falling anyway.
+Here's what the board actually says, in private.
+One affair is survivable.
+Billionaires survive one.
+Two?
+That's a board meeting.
+The spies are the story the public wants.
+But the second affair is the one that made the directors vote.
+And the White House has been watching the whole thing with growing alarm.
+Because Nvidia isn't just a company, it's American leverage.
+In the new cold war, chips are the new oil.
+Washington does not want its crown jewel run by a committee of accountants.
+So the President makes a call.
+Donald Trump has known Jensen for years.
+He doesn't pretend to read stock charts, but he understands two things, loyalty and headlines.
+He tells people around him what he thinks.
+We're a country of second chances.
+And then he says the sentence that ends the crisis.
+Jensen Huang is a patriot and a national treasure.
+Watch what the board does next.
+It takes eleven days to fire the chip king.
+It takes eleven days to bring him back.
+Let's walk those eleven days, one at a time.
+Day one, the war room drafts the comeback plan, and gets laughed at.
+Day two, the stock falls again, and the Bring Jensen Back letter passes fifty thousand names.
+Day three, a senator says out loud what everyone thinks, this is bigger than a workplace scandal.
+Day four, the first customer calls the board directly, not to complain, to warn.
+Our contracts are signed with you, not with a committee.
+Day five, the law firm finishes its interview list, and someone leaks that the spy file is thinner than the headlines.
+Day six, the market calms for exactly one hour.
+Day seven, the open letter passes one hundred thousand, and the war room sends it to the board with one line.
+The public has voted.
+Day eight, the White House calls the board, twice.
+Day nine, American intelligence quietly checks the security question.
+Day ten, they answer, no national security risk in bringing him back.
+Whatever the spies wanted, apparently, they didn't get it.
+Day eleven, the board walks into the same room as before, and votes again.
+On November the twenty third, the board reinstates Jensen Huang.
+Unanimously.
+Again.
+The same board, the same room, the opposite decision.
+And the market's answer is instant.
+Nvidia's stock gains nine hundred fifty billion dollars in one day.
+The biggest single day gain in stock market history.
+Nine hundred fifty billion.
+For comparison, that's more than the value of Tesla.
+More than the entire yearly output of Switzerland.
+In one trading day.
+Forty billion dollars an hour, nights included.
+It's the fastest unfire in corporate history.
+So what did those eleven days actually cost?
+Here's the part that should make you slightly nervous.
+Nobody involved was punished for it.
+Not the board, not the founder, not the firm that signed off on everything.
+The system just bent him back into place, because the machine is too valuable to stop.
+Remember that feeling.
+It comes back at the end of this video.
+# CHAPTER SIX - YOUR MONEY
+Now let's talk about you.
+Because you didn't buy Nvidia stock, and you still paid for part of this story.
+Open your pension statement, your retirement fund, your 401 k.
+Almost every big index fund owns Nvidia.
+Not a little.
+One company is roughly seven percent of the entire S and P Five Hundred.
+That means your retirement is more exposed to one chip company than to most countries.
+When Nvidia lost two point seven trillion, the world's pension funds lost it with them.
+When it gained nine hundred fifty billion back, your fund gained too.
+You didn't sign anything, you didn't vote, you just owned the index.
+That's the trick of modern money.
+You own everything, so you own this.
+Now follow the chips one more time.
+Your pension bought Nvidia.
+Nvidia sold chips to a Singapore firm.
+That firm is tied, in intelligence files, to a foreign spy agency.
+The money in your retirement account may have helped pay for hardware that Washington spent a decade trying to keep out of Beijing.
+Nobody has proven a leak.
+Nobody has proven a crime.
+But the flow of your money is not a theory, it's a ledger.
+And it works in every direction at once.
+Here's the strange part about index funds.
+They can't sell, even when they want to.
+A fund that tracks the market must buy what the market owns.
+So the bigger Nvidia gets, the more every fund must buy it.
+The more every fund buys, the bigger it gets.
+It's a loop, and you're inside it.
+This isn't financial advice, it's how the math works.
+But the math means that the spy question isn't just Washington's problem anymore.
+It's on your statement.
+Let me make that real with one example.
+If your pension holds a simple index fund with ten thousand dollars in it, about seven hundred of those dollars are Nvidia.
+When the stock fell forty percent, seven hundred became four hundred and twenty.
+Then the comeback day handed some of it back overnight.
+No action from you, no phone call, no vote.
+Just ownership.
+Here's the strange part about how the loop keeps working.
+Index funds don't pick companies.
+They copy the market.
+The bigger a company gets, the more every fund in the world has to buy it.
+So success buys more success, automatically, by rule.
+Now put the AI boom on top of that rule.
+Companies borrow money to buy chips, the chips make the companies look brilliant, the brilliance pulls in more borrowed money.
+You're watching the largest concentrated bet in the history of markets.
+Not because one villain planned it, but because the rules of index funds push everyone the same way at the same time.
+So when Washington starts using words like spy, asset, and foreign agency, the market doesn't shrug, it panics.
+Because if the friendship story spreads to the customers, the loop unwinds in reverse.
+Sales drop, earnings drop, your pension drops, and nobody did anything illegal.
+That's the machine you're inside.
+Nobody hands you a contract, but you're bound by it.
+Your retirement is a silent shareholder in pretty much every big story in this economy.
+You just never get the phone call.
+# CHAPTER SEVEN - LESSONS FROM A CRASH
+Before we go back to the diner, let's write down what this story teaches.
+Three rules, straight from eleven expensive days.
+Rule one, image is a balance sheet.
+Nobody divides a company's value by its scandals, but the market does it anyway.
+Nvidia lost two point seven trillion dollars in six weeks, and not one chip was broken.
+Rule two, the machine is bigger than the man.
+The board removed the most important founder alive, and the sun still came up on the same decision.
+Without him, the customers panic, and the customers are the machine.
+Rule three, sleep with one eye on your statement.
+Your pension owns the machine, so you own the risk, so you should at least know it.
+Look, none of this is a warning about one company.
+Nvidia came back bigger than it left.
+It's a warning about a world where one friendship, one headline, one bad dinner can move two trillion dollars.
+That world is new, and you live in it.
+Your money is in the machine now, whether you like it or not.
+The only question is whether you're paying attention.
+# CHAPTER EIGHT - BACK AT THE DINER
+So let's end where we started.
+The diner in San Jose, California.
+The plaque went up in twenty twenty three, to celebrate the booth where Nvidia was founded.
+Tourists took pictures of a table.
+This month, the plaque came down.
+The booth is a booth again, and the coffee is still cheap.
+Jensen Huang has his old job back.
+The stock is bigger than ever.
+The criminal case is still open.
+The espionage question was never answered.
+Only postponed.
+Here's the strange part about this whole story.
+The board punished him for love, and forgave him because of money.
+Washington promised there was no national security risk, but never showed the receipts.
+And the one person who could clear his name is in Singapore, refusing interviews.
+So we don't actually know how it ends.
+Maybe she was exactly what the files say.
+Maybe she was a businesswoman with a loud surname and bad luck.
+Maybe the truth is that empires don't fall to spies, they fall to the things they refuse to check.
+What we know is this.
+The most valuable company in human history bet a small bet of coffee money on cartoon pictures.
+That bet turned into the engine of artificial intelligence.
+The engine made a dishwasher's kid the chip king.
+And the chip king nearly lost it all, not to a rival, not to a market crash, but to a friendship.
+If you want to steal a crown, don't pick the lock.
+Get introduced to the king.
+If this changed how you see money, subscribe.
+Next week, the man who sold the same bank twice.
+This isn't financial advice, it's a true story about your money.
+And the next chapter of this one is still being written.
+Think about what the plaque means for a second.
+Companies build monuments when they're certain the story is finished.
+Nvidia put its name on a diner booth like a man buying his own statue.
+And a year later, the same company took the plaque down before the paint was dry.
+No press release explained it.
+Maybe lawyers asked.
+Maybe the merger of the story and the scandal felt too heavy for a booth.
+Either way, the lesson is carved where the plaque used to be.
+Your story isn't done when you're famous.
+It's done when you're boring.
+And Jensen Huang, for eleven days, was the most interesting man on the planet.
+Which is exactly what he never wanted to be.

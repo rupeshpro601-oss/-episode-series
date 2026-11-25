@@ -1,0 +1,9602 @@
+{
+ "title": "The_Chip_King_Who_Fell_for_a_Spy",
+ "mood": "mystery",
+ "cast": {
+  "jensen": {
+   "id": "jensen",
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#2A2E33",
+   "shirt": "#E8E4DC",
+   "tie": "#8FD23F",
+   "hair": "short",
+   "hair_col": "#2A241E",
+   "glasses": true
+  },
+  "alice": {
+   "id": "alice",
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#C8242C",
+   "hair": "long",
+   "hair_col": "#17130F"
+  },
+  "kress": {
+   "id": "kress",
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#5B5B66",
+   "tie": "#2F6B4E",
+   "hair": "bun",
+   "hair_col": "#9A8F86",
+   "glasses": true
+  },
+  "pres": {
+   "id": "pres",
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "tie": "#B03A2E",
+   "hair": "slick",
+   "hair_col": "#E8C86A"
+  },
+  "board": {
+   "id": "board",
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#6B5A44",
+   "tie": "#332F2A",
+   "hair": "bald"
+  }
+ },
+ "shots": [
+  {
+   "kind": "title",
+   "text": "THE CHIP KING",
+   "sub": "TRUE TALL TALES",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "DINER",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 0.8,
+     "face": 0.3,
+     "emotion": "calm",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "tag": "SAN JOSE 2026",
+   "s": [
+    0,
+    0
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "MARKED BOOTH",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "lower_third": {
+    "name": "JENSEN HUANG",
+    "sub": "FOUNDER, NVIDIA",
+    "at": 0
+   },
+   "s": [
+    1,
+    1
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "WEDNESDAY MORNING",
+     "at": 0
+    }
+   ],
+   "s": [
+    2,
+    2
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    3,
+    3
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "text": "THE BOOTH, 2023"
+    }
+   ],
+   "hand": "jensen",
+   "s": [
+    4,
+    5
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "DIED RETIRED",
+     "at": 0
+    }
+   ],
+   "s": [
+    6,
+    6
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "A SPY STORY",
+     "at": "spy",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    7,
+    7
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "YOUR MONEY",
+     "at": "own"
+    }
+   ],
+   "s": [
+    8,
+    9
+   ]
+  },
+  {
+   "kind": "list",
+   "number": "11",
+   "text": "DAYS",
+   "who": "jensen",
+   "emotion": "worried",
+   "badge": "red",
+   "s": [
+    10,
+    10
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    11,
+    11
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "STRANGE PART",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    12,
+    12
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 950000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "IN ONE DAY",
+   "icon": "moneybag",
+   "compare": {
+    "text": "MORE THAN TESLA",
+    "icon": "car",
+    "at": 0
+   },
+   "s": [
+    13,
+    14
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$40B / HOUR",
+     "at": "hour",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    15,
+    15
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "street",
+   "time": "day",
+   "emotion": "calm",
+   "labels": [
+    {
+     "text": "WHERE IT STARTED",
+     "at": 0,
+     "color": "lime"
+    }
+   ],
+   "s": [
+    16,
+    16
+   ]
+  },
+  {
+   "kind": "skyline",
+   "tag": "SAN JOSE 1993",
+   "s": [
+    17,
+    17
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER ONE",
+   "sub": "A FIVE HUNDRED DOLLAR BET",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    18,
+    18
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "lower_third": {
+    "name": "JENSEN HUANG",
+    "sub": "THE CHIP KING",
+    "at": 0
+   },
+   "labels": [
+    {
+     "text": "THE CHIP KING",
+     "at": "king",
+     "color": "lime",
+     "size": 140
+    }
+   ],
+   "s": [
+    19,
+    19
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "plum",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    20,
+    20
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "JACKET UNIFORM",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    21,
+    21
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "DINER",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 700,
+     "s": 0.7,
+     "face": -0.2,
+     "emotion": "tired",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    22,
+    22
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "PARENTS SENT",
+     "at": 0
+    }
+   ],
+   "s": [
+    23,
+    23
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "TAIWAN"
+    },
+    {
+     "name": "KENTUCKY"
+    }
+   ],
+   "vehicle": "plane",
+   "at": "kentucky",
+   "s": [
+    24,
+    25
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "REFORM SCHOOL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    26,
+    27
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "home",
+   "emotion": "angry",
+   "labels": [
+    {
+     "text": "DON'T DROWN",
+     "at": "pool",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    28,
+    29
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BROTHER JOINED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    30,
+    30
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "TOP OF THE CLASS",
+     "at": "grades"
+    },
+    {
+     "name": "target",
+     "label": "OREGON STATE",
+     "at": 0
+    }
+   ],
+   "s": [
+    31,
+    32
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "SAYS NEVER",
+     "at": 0
+    }
+   ],
+   "s": [
+    33,
+    33
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    34,
+    34
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "NINETEEN NINETY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    35,
+    35
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "DINER",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 820,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$1.75 COFFEE",
+     "at": "coffee",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    36,
+    36
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BILL FITS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    37,
+    37
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "day",
+   "value": {
+    "from": 0,
+    "to": 500,
+    "prefix": "$",
+    "at": 0
+   },
+   "caption": "THE STARTING BET",
+   "icon": "moneybag",
+   "s": [
+    38,
+    38
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "CHRIS MALACHOWSKY",
+     "at": 0
+    }
+   ],
+   "s": [
+    39,
+    39
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    40,
+    42
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "GREEN LOGO",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    43,
+    44
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "NAME SEARCH",
+     "text": "NVISION - TAKEN"
+    }
+   ],
+   "hand": "jensen",
+   "s": [
+    45,
+    46
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ELEVEN DAYS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    47,
+    48
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "COMPUTERS SHOULD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    49,
+    50
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "CHIP ONLY",
+     "at": 0
+    }
+   ],
+   "s": [
+    51,
+    52
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    53,
+    54
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 30,
+    "to": 30,
+    "prefix": "",
+    "suffix": " DAYS",
+    "at": 0
+   },
+   "caption": "CASH LEFT",
+   "icon": "hourglass",
+   "s": [
+    55,
+    55
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "CONSOLE DEAL",
+     "text": "SIGNED"
+    }
+   ],
+   "hand": "jensen",
+   "stamp": {
+    "text": "SAVED",
+    "at": 0,
+    "color": "red"
+   },
+   "s": [
+    56,
+    57
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CONTRACT SAVES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    58,
+    59
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "SURVIVING SAME",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    60,
+    60
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 16,
+   "emotion": "happy",
+   "set": "street",
+   "highlight": "jensen",
+   "at": "cards",
+   "s": [
+    61,
+    61
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    62,
+    63
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "COMPANY WALLOWS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    64,
+    64
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "THEN SOMETHING",
+     "at": 0
+    }
+   ],
+   "s": [
+    65,
+    66
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PRESS CALLED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    67,
+    67
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "THEN SOLD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    68,
+    68
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "WORSE THAN",
+     "at": 0
+    }
+   ],
+   "s": [
+    69,
+    69
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    70,
+    70
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "NINETEEN NINETY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    71,
+    71
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "JENSEN LAYS",
+     "at": 0
+    }
+   ],
+   "s": [
+    72,
+    72
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "TELLS TRUTH",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    73,
+    73
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "THERE CHRISTMAS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    74,
+    75
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "INSTEAD DYING",
+     "at": 0
+    }
+   ],
+   "s": [
+    76,
+    76
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    77,
+    77
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "FAST CHEAP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    78,
+    78
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "YEAR LATER",
+     "at": 0
+    }
+   ],
+   "s": [
+    79,
+    79
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "INDUSTRY STILL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    80,
+    81
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "THOUSAND MICROSOFT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    82,
+    82
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "COMPANY INSIDERS",
+     "at": 0
+    }
+   ],
+   "s": [
+    83,
+    83
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    84,
+    84
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "KEPT LIST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    85,
+    85
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "WHENEVER SOMEONE",
+     "at": 0
+    }
+   ],
+   "s": [
+    86,
+    87
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WANTS ANSWER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    88,
+    89
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "PESSIMISM OXYGEN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    90,
+    90
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "INTERNAL MOTTO",
+     "at": 0
+    }
+   ],
+   "s": [
+    91,
+    91
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    92,
+    92
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "OFFICE WHAT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    93,
+    94
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "CUBICLE MAIN",
+     "at": 0
+    }
+   ],
+   "s": [
+    95,
+    95
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EATS CANTEEN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    96,
+    96
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "EXECUTIVES ENGINEERS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    97,
+    99
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "MOST PEOPLE",
+     "at": 0
+    }
+   ],
+   "s": [
+    100,
+    101
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER TWO",
+   "sub": "THE CHIP THAT ATE THE WORLD",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    102,
+    102
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "old",
+   "wall": "sand",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "explain",
+     "talk": true
+    }
+   ],
+   "s": [
+    103,
+    103
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "THE PROCESSOR",
+     "at": "brain"
+    },
+    {
+     "name": "laptop",
+     "label": "THE GRAPHICS CHIP",
+     "text": "GPU",
+     "at": "eyes"
+    }
+   ],
+   "s": [
+    104,
+    105
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "day",
+   "value": {
+    "from": 2000000000,
+    "to": 4000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "NVIDIA'S VALUE, 2006",
+   "icon": "chart_up",
+   "s": [
+    106,
+    107
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    108,
+    108
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "WANTS GRAPHICS",
+     "at": 0
+    }
+   ],
+   "s": [
+    109,
+    110
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    111,
+    111
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "emotion": "determined",
+   "pose": "explain",
+   "labels": [
+    {
+     "text": "IT WON'T WORK",
+     "at": "insane",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    112,
+    112
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "PROJECT MEMO",
+     "text": "CUDA"
+    }
+   ],
+   "hand": "jensen",
+   "s": [
+    113,
+    113
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "day",
+   "value": {
+    "from": 0,
+    "to": 16000,
+    "at": 0
+   },
+   "caption": "INVITED. ALL SAID NO.",
+   "icon": "calendar",
+   "s": [
+    114,
+    115
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    116,
+    116
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 40,
+    "to": 3,
+    "prefix": "$",
+    "at": 0
+   },
+   "caption": "SHARE PRICE, 2008",
+   "icon": "chart_down",
+   "compare": {
+    "text": "DOWN 92%",
+    "icon": "warning",
+    "at": "three"
+   },
+   "s": [
+    117,
+    117
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    118,
+    118
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "emotion": "sad",
+   "labels": [
+    {
+     "text": "YOU LOST 92%",
+     "at": 0,
+     "color": "red"
+    }
+   ],
+   "s": [
+    119,
+    120
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "STILL LOST",
+     "at": 0
+    }
+   ],
+   "s": [
+    121,
+    122
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "JENSEN OPPOSITE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    123,
+    123
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "A RESEARCH PAPER",
+     "text": "TEACHING MACHINES TO SEE"
+    }
+   ],
+   "hand": "jensen",
+   "ring_at": "neural",
+   "s": [
+    124,
+    124
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "TORONTO"
+    },
+    {
+     "name": "SILICON VALLEY"
+    }
+   ],
+   "vehicle": "plane",
+   "at": "toronto",
+   "s": [
+    125,
+    125
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    126,
+    127
+   ]
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "time": "night",
+   "chart": {
+    "type": "bar",
+    "values": [
+     74,
+     85,
+     63
+    ],
+    "labels": [
+     "TEAM A",
+     "TEAM B",
+     "THE GAMING CARDS"
+    ],
+    "title": "THE 2012 CONTEST",
+    "highlight": 2,
+    "at": "margin"
+   },
+   "s": [
+    128,
+    128
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 20,
+   "emotion": "excited",
+   "set": "void",
+   "highlight": "jensen",
+   "at": "buying",
+   "s": [
+    129,
+    129
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "NOT GAMES. BRAINS.",
+     "at": "brains",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    130,
+    130
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    131,
+    131
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "PEOPLE LAUGHED",
+     "at": 0
+    }
+   ],
+   "s": [
+    132,
+    132
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    133,
+    133
+   ]
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 900,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false,
+     "walk": [
+      300,
+      1500
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "gift",
+     "x": 1400,
+     "y": 700,
+     "s": 0.7,
+     "at": "box"
+    }
+   ],
+   "tag": "SAN FRANCISCO \u00b7 2016",
+   "s": [
+    134,
+    134
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "MAIL TRUCK",
+     "at": 0
+    }
+   ],
+   "s": [
+    135,
+    135
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CUSTOMER THANKS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    136,
+    137
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "wall": "green",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "excited",
+     "pose": "present",
+     "talk": true
+    },
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "OPENAI",
+     "at": "openai",
+     "color": "lime",
+     "size": 130
+    }
+   ],
+   "s": [
+    138,
+    139
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "NOVEMBER 2022",
+     "text": "CHATGPT",
+     "at": "chatgpt"
+    }
+   ],
+   "s": [
+    140,
+    140
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 100,
+    "prefix": "",
+    "suffix": "%",
+    "at": 0
+   },
+   "caption": "OF AI RUNS ON ONE COMPANY",
+   "icon": "chart_up",
+   "s": [
+    141,
+    143
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "MICROSOFT: WE NEED MORE",
+      "GOOGLE: US TOO",
+      "AMAZON: ALL OF THEM"
+     ]
+    }
+   ],
+   "hand": "jensen",
+   "s": [
+    144,
+    144
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "GOOGLE AMAZON",
+     "at": 0
+    }
+   ],
+   "s": [
+    145,
+    145
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THESE CHIPS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    146,
+    147
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "SELL SHOVELS",
+     "at": "gold"
+    }
+   ],
+   "s": [
+    148,
+    148
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "STOCK RISES",
+     "at": 0
+    }
+   ],
+   "s": [
+    149,
+    149
+   ]
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "time": "night",
+   "chart": {
+    "type": "line",
+    "values": [
+     1,
+     2,
+     3,
+     5.7
+    ],
+    "labels": [
+     "2023",
+     "2024",
+     "2025",
+     "OCT 2026"
+    ],
+    "title": "NVIDIA'S VALUE",
+    "unit": "$",
+    "suffix": "T",
+    "highlight": 3,
+    "show_values": true,
+    "at": "trillion"
+   },
+   "s": [
+    150,
+    151
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THREE FOUR",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    152,
+    152
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 5000000000000,
+    "to": 5700000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "ALL TIME HIGH, OCT 6",
+   "icon": "chart_up",
+   "s": [
+    153,
+    153
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "LARGEST VALUATION",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    154,
+    154
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "confident",
+   "labels": [
+    {
+     "text": "$5.7T",
+     "at": 0,
+     "color": "gold",
+     "size": 160
+    }
+   ],
+   "s": [
+    155,
+    156
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "BOOTH MORE",
+     "at": 0
+    }
+   ],
+   "s": [
+    157,
+    157
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "excited",
+     "pose": "celebrate",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "RECORD",
+    "at": 0,
+    "color": "lime"
+   },
+   "s": [
+    158,
+    158
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "RIGHT?",
+     "at": "wrong",
+     "color": "red"
+    }
+   ],
+   "s": [
+    159,
+    161
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "THERE DETAIL",
+     "at": 0
+    }
+   ],
+   "s": [
+    162,
+    162
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WIFE SINGAPORE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    163,
+    163
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "MEET CHIP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    164,
+    165
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "SLAB SILICON",
+     "at": 0
+    }
+   ],
+   "s": [
+    166,
+    167
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    168,
+    168
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "GROSS MARGIN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    169,
+    169
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "COMPARISON MAKER",
+     "at": 0
+    }
+   ],
+   "s": [
+    170,
+    171
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SNEAKER BRANDS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    172,
+    172
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "NVIDIA SELLS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    173,
+    173
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "WAITING LIST",
+     "at": 0
+    }
+   ],
+   "s": [
+    174,
+    175
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    176,
+    176
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "ENTIRE INDUSTRY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    177,
+    177
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "SECOND LESSON",
+     "at": 0
+    }
+   ],
+   "s": [
+    178,
+    178
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHIPS DESIGNED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    179,
+    179
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "COMPANY MAKES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    180,
+    180
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "EVERY MODEL",
+     "at": 0
+    }
+   ],
+   "s": [
+    181,
+    181
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    182,
+    183
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "PHOTOS SORTED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    184,
+    185
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "SPAM FILTER",
+     "at": 0
+    }
+   ],
+   "s": [
+    186,
+    186
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EVERY TECHNOLOGY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    187,
+    187
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "CALL SPENDING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    188,
+    188
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "LAST YEAR",
+     "at": 0
+    }
+   ],
+   "s": [
+    189,
+    189
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    190,
+    191
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "COMPANIES SPEND",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    192,
+    192
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "LOOP BEAUTIFUL",
+     "at": 0
+    }
+   ],
+   "s": [
+    193,
+    194
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "REMEMBER QUESTION",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    195,
+    196
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "MACHINES CARE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    197,
+    199
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "CALLED HUNDRED",
+     "at": 0
+    }
+   ],
+   "s": [
+    200,
+    201
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    202,
+    202
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "HUNDRED PULLS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    203,
+    203
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "WAREHOUSE THOUSAND",
+     "at": 0
+    }
+   ],
+   "s": [
+    204,
+    204
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EVERY EARTH",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    205,
+    206
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "BECAUSE MODERN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    207,
+    207
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "PLANES MISSILES",
+     "at": 0
+    }
+   ],
+   "s": [
+    208,
+    209
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    210,
+    210
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "WHEN SPIES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    211,
+    211
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "CALLS NATIONAL",
+     "at": 0
+    }
+   ],
+   "s": [
+    212,
+    212
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WATCH CHIP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    213,
+    213
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "NEED SMUGGLE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    214,
+    215
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "CLOUD COMPANY",
+     "at": 0
+    }
+   ],
+   "s": [
+    216,
+    216
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    217,
+    217
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "THEN RENTS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    218,
+    219
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "SIDE SALE",
+     "at": 0
+    }
+   ],
+   "s": [
+    220,
+    221
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "GRAY SPACE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    222,
+    223
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "WHITE COLLAR",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    224,
+    224
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "COUNT SCALE",
+     "at": 0
+    }
+   ],
+   "s": [
+    225,
+    225
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    226,
+    226
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "INTELLIGENCE FILES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    227,
+    227
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "FOUNDER TREATED",
+     "at": 0
+    }
+   ],
+   "s": [
+    228,
+    228
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PHONES STARTED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    229,
+    230
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "CALIFORNIA",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    231,
+    231
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER THREE",
+   "sub": "THE WOMAN FROM BEIJING",
+   "hold": 2.4
+  },
+  {
+   "kind": "closeup",
+   "who": "alice",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "calm",
+   "lower_third": {
+    "name": "ALICE HUANG",
+    "sub": "NO RELATION",
+    "at": "alice"
+   },
+   "labels": [
+    {
+     "text": "NO RELATION",
+     "at": "relation",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    232,
+    233
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    234,
+    234
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "alice",
+    "title": "TV PRODUCER",
+    "emotion": "neutral",
+    "at": 0
+   },
+   "right": {
+    "who": "alice",
+    "title": "CHIP COLUMNIST",
+    "emotion": "smug",
+    "at": 0
+   },
+   "s": [
+    235,
+    235
+   ]
+  },
+  {
+   "kind": "skyline",
+   "tag": "BEIJING",
+   "time": "night",
+   "s": [
+    236,
+    236
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "NIGHT WRITER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    237,
+    237
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "ARTICLES READ",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    238,
+    238
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "INTERVIEWS EXECUTIVES",
+     "at": 0
+    }
+   ],
+   "s": [
+    239,
+    239
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "BEIJING"
+    },
+    {
+     "name": "SINGAPORE"
+    }
+   ],
+   "vehicle": "plane",
+   "at": "singapore",
+   "s": [
+    240,
+    240
+   ]
+  },
+  {
+   "kind": "skyline",
+   "tag": "SINGAPORE",
+   "time": "day",
+   "s": [
+    241,
+    241
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "MONEY PASSES",
+     "at": 0
+    }
+   ],
+   "s": [
+    242,
+    242
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "REGISTERED",
+     "text": "MEGASPEED"
+    }
+   ],
+   "hand": "alice",
+   "stamp": {
+    "text": "SINGAPORE",
+    "at": "registered",
+    "color": "lime"
+   },
+   "s": [
+    243,
+    243
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "OFFICES",
+   "time": "day",
+   "chars": [
+    {
+     "id": "alice",
+     "x": 760,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "KANG WEI",
+     "at": "kang",
+     "color": "cream",
+     "size": 100
+    },
+    {
+     "text": "HUSBAND \u00b7 DIRECTOR",
+     "at": "director",
+     "color": "cream",
+     "size": 70
+    }
+   ],
+   "s": [
+    244,
+    244
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "FIRST INTRODUCES",
+     "at": 0
+    }
+   ],
+   "s": [
+    245,
+    245
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "alice",
+   "side": "left",
+   "set": "street",
+   "time": "dusk",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "FRIENDLY.",
+     "at": "friendly",
+     "color": "pink",
+     "size": 150
+    }
+   ],
+   "s": [
+    246,
+    247
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 4800000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "IN DEALS",
+   "icon": "moneybag",
+   "s": [
+    248,
+    249
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "EXPORT CONTROLS",
+     "text": "TOP CHIPS: BANNED"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "BANNED",
+    "at": "bans",
+    "color": "red"
+   },
+   "s": [
+    250,
+    250
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BEIJING BEST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    251,
+    251
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "CUSTOMER SINGAPORE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    252,
+    252
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "day",
+   "value": {
+    "from": 18000000000,
+    "to": 37000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "SINGAPORE IMPORTS, 2024",
+   "icon": "chart_up",
+   "s": [
+    253,
+    253
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    254,
+    254
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "ROUGHLY DOUBLE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    255,
+    256
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "1 IN 5 STAYS",
+     "at": "fifth"
+    }
+   ],
+   "s": [
+    257,
+    258
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "AMERICAN OFFICIALS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    259,
+    259
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "THE STRAITS PAPER",
+     "text": "FRAUD CASE: SERVERS MISSING"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "ARRESTED",
+    "at": "fraud",
+    "color": "red"
+   },
+   "s": [
+    260,
+    260
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "SERVERS BOUGHT",
+     "at": 0
+    }
+   ],
+   "s": [
+    261,
+    262
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "emotion": "angry",
+   "labels": [
+    {
+     "text": "LAUNDERING",
+     "at": "laundering",
+     "color": "red"
+    }
+   ],
+   "s": [
+    263,
+    265
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "MEGASPEED KEEPS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    266,
+    266
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "TOTAL NVIDIA",
+     "at": 0
+    }
+   ],
+   "s": [
+    267,
+    267
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "POCKET CHANGE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    268,
+    269
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "MORE THAN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    270,
+    270
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "EVERY DOLLAR",
+     "at": 0
+    }
+   ],
+   "s": [
+    271,
+    271
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    272,
+    273
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "alice",
+    "title": "BUSINESSWOMAN",
+    "emotion": "neutral",
+    "at": 0
+   },
+   "right": {
+    "who": "alice",
+    "title": "ASSET?",
+    "emotion": "worried",
+    "pose": "facepalm",
+    "at": "spy"
+   },
+   "colors": [
+    "#BFD9F2",
+    "#F6C7B6"
+   ],
+   "s": [
+    274,
+    275
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "THEORY WRITE",
+     "at": 0
+    }
+   ],
+   "s": [
+    276,
+    277
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BEFRIEND FOUNDER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    278,
+    280
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "STOP HERE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    281,
+    281
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "alice",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "calm",
+   "labels": [
+    {
+     "text": "NO PROOF.",
+     "at": 0,
+     "color": "green",
+     "size": 140
+    }
+   ],
+   "s": [
+    282,
+    282
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    283,
+    284
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "DINNERS CALLS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    285,
+    285
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "rows": [
+      [
+       "DINNERS",
+       "4"
+      ],
+      [
+       "CALLS",
+       "23"
+      ],
+      [
+       "FAVORS",
+       "?"
+      ],
+      [
+       "TOTAL",
+       "0 CRIMES"
+      ]
+     ],
+     "text": "THE ACCESS LEDGER"
+    }
+   ],
+   "hand": "alice",
+   "s": [
+    286,
+    286
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "THE CROWN JEWELS",
+     "at": "jewels"
+    },
+    {
+     "name": "target",
+     "label": "THE KING",
+     "at": 0
+    }
+   ],
+   "s": [
+    287,
+    287
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "smug",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "alice",
+     "x": 700,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false,
+     "enter": "left"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MEET THE KING.",
+     "at": "king",
+     "color": "red"
+    }
+   ],
+   "s": [
+    288,
+    288
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "alice",
+     "x": 700,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "THE CROWBAR",
+    "at": "crowbar",
+    "color": "red"
+   },
+   "s": [
+    289,
+    290
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "CNN",
+     "text": "NO PROOF SHE ACTED AS A SPY"
+    }
+   ],
+   "hand": "board",
+   "ring_at": "proof",
+   "s": [
+    291,
+    292
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "LAWYERS ACCUSATIONS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    293,
+    294
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FEDERAL BUREAU OF INVESTIGATION",
+     "text": "CASE STATUS: OPEN"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "OPEN",
+    "at": "open",
+    "color": "red"
+   },
+   "s": [
+    295,
+    295
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "MEANWHILE BACK",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "lower_third": {
+    "name": "THE BOARD",
+    "sub": "NVIDIA",
+    "at": 0
+   },
+   "s": [
+    296,
+    297
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "INVESTORS KNOW",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    298,
+    298
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 5500000000000,
+    "to": 5700000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "STILL AT THE PEAK",
+   "icon": "chart_up",
+   "s": [
+    299,
+    299
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "props": [
+    {
+     "icon": "phone",
+     "x": 1500,
+     "y": 700,
+     "s": 0.8,
+     "at": "calls"
+    }
+   ],
+   "s": [
+    300,
+    300
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "TALK ABOUT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    301,
+    301
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "REAL SPIES",
+     "at": 0
+    }
+   ],
+   "s": [
+    302,
+    303
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "COUNTERINTELLIGENCE WORD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    304,
+    305
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "ENERGY EXECUTIVE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    306,
+    306
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "BANKER PLAYED",
+     "at": 0
+    }
+   ],
+   "s": [
+    307,
+    307
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    308,
+    308
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "HUMAN INTELLIGENCE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    309,
+    311
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "HARD PERSON",
+     "at": 0
+    }
+   ],
+   "s": [
+    312,
+    313
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "STATE MEDIA",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    314,
+    314
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "COMBINATION NAME",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    315,
+    316
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "AGENCY GETS",
+     "at": 0
+    }
+   ],
+   "s": [
+    317,
+    317
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    318,
+    319
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "BEING DESCRIBED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    320,
+    320
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "INTELLIGENCE FILES",
+     "at": 0
+    }
+   ],
+   "s": [
+    321,
+    321
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SAME AGENCIES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    322,
+    322
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "REVIEW MATERIAL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    323,
+    323
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "LAWYERS CALL",
+     "at": 0
+    }
+   ],
+   "s": [
+    324,
+    324
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    325,
+    325
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "ONLY SHOWED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    326,
+    326
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "RUNNING OPERATION",
+     "at": 0
+    }
+   ],
+   "s": [
+    327,
+    327
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "FILE THEORY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    328,
+    328
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "STRONG THEORY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    329,
+    329
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "WHEN WASHINGTON",
+     "at": 0
+    }
+   ],
+   "s": [
+    330,
+    330
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    331,
+    331
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "COMPANY CHOOSE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    332,
+    332
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "ONLY CHOOSE",
+     "at": 0
+    }
+   ],
+   "s": [
+    333,
+    333
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHECK FRIENDSHIP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    334,
+    334
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "IGNORE HEADLINE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    335,
+    336
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "CAUTION PRICE",
+     "at": 0
+    }
+   ],
+   "s": [
+    337,
+    337
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER FOUR",
+   "sub": "ELEVEN DAYS, PART ONE",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    338,
+    338
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "THE NEW YORK TIMES",
+     "text": "SPIES WATCHED CHIP KING'S FRIEND"
+    }
+   ],
+   "hand": "board",
+   "ring_at": "spies",
+   "tag": "OCT 29",
+   "s": [
+    339,
+    339
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "AMERICAN SPIES",
+     "at": 0
+    }
+   ],
+   "s": [
+    340,
+    340
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 18,
+   "emotion": "shocked",
+   "set": "void",
+   "highlight": "jensen",
+   "at": "trading",
+   "s": [
+    341,
+    341
+   ]
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "time": "night",
+   "chart": {
+    "type": "line",
+    "values": [
+     5.7,
+     5.5,
+     5.3
+    ],
+    "labels": [
+     "OCT 6",
+     "OCT 29"
+    ],
+    "title": "THE BLEED",
+    "unit": "$",
+    "suffix": "T",
+    "trend": "down",
+    "highlight": 1,
+    "at": "bleed"
+   },
+   "s": [
+    342,
+    342
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 200000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "GONE BY LUNCH",
+   "icon": "chart_down",
+   "compare": {
+    "text": "NIKE + McDONALD'S",
+    "icon": "money",
+    "at": 0
+   },
+   "s": [
+    343,
+    343
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    344,
+    344
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "TEAM SAYS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    345,
+    346
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "DEALS FOLLOW",
+     "at": 0
+    }
+   ],
+   "s": [
+    347,
+    347
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "angry",
+   "labels": [
+    {
+     "text": "INVESTIGATE.",
+     "at": 0,
+     "color": "red"
+    }
+   ],
+   "s": [
+    348,
+    348
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "OUTSIDE COUNSEL",
+     "text": "ENGAGED"
+    }
+   ],
+   "hand": "board",
+   "s": [
+    349,
+    349
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "WHAT ALREADY",
+     "at": 0
+    }
+   ],
+   "s": [
+    350,
+    350
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "A TRADE PAPER",
+     "text": "AN AFFAIR?"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "RUMOR",
+    "at": 0,
+    "color": "lime"
+   },
+   "s": [
+    351,
+    352
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ALICE HUANG",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    353,
+    354
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "INTERNAL MEMO",
+     "text": "AN APOLOGY"
+    }
+   ],
+   "hand": "jensen",
+   "tag": "NOV 8",
+   "s": [
+    355,
+    355
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "TO ALL EMPLOYEES",
+     "text": "I AM SORRY"
+    }
+   ],
+   "hand": "jensen",
+   "ring_at": "sorry",
+   "s": [
+    356,
+    356
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "sad",
+   "talk": true,
+   "labels": [
+    {
+     "text": "HE ADMITS IT",
+     "at": "admits",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "s": [
+    357,
+    358
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "SAYS SORRY",
+     "at": 0
+    }
+   ],
+   "s": [
+    359,
+    360
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    361,
+    361
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "NOBODY RESIGNS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    362,
+    363
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "kress",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false,
+     "beats": [
+      {
+       "at": "survivable",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "id": "board",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "arms_crossed",
+     "talk": false,
+     "beats": [
+      {
+       "at": 0,
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "TWO? THAT'S A BOARD MEETING.",
+     "at": 0,
+     "color": "red",
+     "size": 90
+    }
+   ],
+   "s": [
+    364,
+    365
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "shocked",
+   "labels": [
+    {
+     "text": "A SECOND ONE?",
+     "at": "second",
+     "color": "red"
+    }
+   ],
+   "s": [
+    366,
+    366
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    367,
+    368
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "INSIDE COMPANY",
+     "at": 0
+    }
+   ],
+   "s": [
+    369,
+    369
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "wall": "teal",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 860,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "kress",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "INSIDE THE COMPANY",
+     "at": 0,
+     "color": "red"
+    }
+   ],
+   "s": [
+    370,
+    370
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "CODE OF CONDUCT",
+     "text": "RULE 7: BROKEN"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "BROKEN",
+    "at": "rules",
+    "color": "red"
+   },
+   "s": [
+    371,
+    371
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "COMPANY FIRES",
+     "at": 0
+    }
+   ],
+   "s": [
+    372,
+    372
+   ]
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "alice",
+    "title": "ONE FOREIGN",
+    "emotion": "worried",
+    "at": "foreign"
+   },
+   "right": {
+    "who": "kress",
+    "title": "ONE INTERNAL",
+    "emotion": "angry",
+    "at": "internal"
+   },
+   "s": [
+    373,
+    373
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "POWER.",
+     "at": "power",
+     "color": "red",
+     "size": 170
+    }
+   ],
+   "s": [
+    374,
+    375
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "BOARD MEETS",
+     "at": 0
+    }
+   ],
+   "s": [
+    376,
+    377
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "RESIGNATION",
+     "text": "SIGNED"
+    }
+   ],
+   "hand": "jensen",
+   "stamp": {
+    "text": "RESIGNED",
+    "at": "resignation",
+    "color": "red"
+   },
+   "s": [
+    378,
+    378
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "UNANIMOUS",
+    "at": "unanimously",
+    "color": "red"
+   },
+   "s": [
+    379,
+    381
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "CHIP KING",
+     "at": 0
+    }
+   ],
+   "s": [
+    382,
+    383
+   ]
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 900,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false,
+     "walk": [
+      300,
+      1450
+     ]
+    }
+   ],
+   "time": "day",
+   "labels": [
+    {
+     "text": "DAY AFTER",
+     "at": "morning",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    384,
+    384
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 16,
+   "emotion": "nervous",
+   "set": "void",
+   "at": "employees",
+   "s": [
+    385,
+    385
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "COMPANY READS",
+     "at": 0
+    }
+   ],
+   "s": [
+    386,
+    386
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "wall": "grey",
+   "chars": [
+    {
+     "id": "kress",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHO IS IN CHARGE?",
+     "at": 0,
+     "color": "cream"
+    }
+   ],
+   "s": [
+    387,
+    387
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "MOST VALUABLE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    388,
+    389
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 2700000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "FROM THE PEAK",
+   "icon": "chart_down",
+   "compare": {
+    "text": "ONE WHOLE BRITISH ECONOMY",
+    "icon": "house",
+    "at": 0
+   },
+   "s": [
+    390,
+    391
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ROUGHLY WHOLE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    392,
+    392
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 100000,
+    "to": 53000,
+    "prefix": "$",
+    "at": 0
+   },
+   "caption": "YOUR $100K, SIX WEEKS",
+   "icon": "chart_down",
+   "s": [
+    393,
+    393
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "WEEKS",
+     "at": 0
+    }
+   ],
+   "s": [
+    394,
+    394
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "YOUR PENSION FELT IT",
+     "at": "pension"
+    }
+   ],
+   "s": [
+    395,
+    396
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOBODY FAMILY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    397,
+    397
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "ONE MAN = THE COMPANY",
+     "at": "company",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    398,
+    398
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "INSIDE COMPANY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    399,
+    399
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "NVIDIA ABOUT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    400,
+    401
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "ENGINEERS FIND",
+     "at": 0
+    }
+   ],
+   "s": [
+    402,
+    403
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    404,
+    404
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "INTERNAL RULES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    405,
+    406
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "YEARS PEOPLE",
+     "at": 0
+    }
+   ],
+   "s": [
+    407,
+    407
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "FOUNDER JUST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    408,
+    408
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "SOME EMPLOYEES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    409,
+    409
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "OTHERS TERRIFIED",
+     "at": 0
+    }
+   ],
+   "s": [
+    410,
+    410
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    411,
+    412
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "WATCH STOCK",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    413,
+    414
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "THEN ANALYSTS",
+     "at": 0
+    }
+   ],
+   "s": [
+    415,
+    415
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "COMPANY LOSES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    416,
+    417
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "SOME TRADERS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    418,
+    419
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "TRANSLATION THINK",
+     "at": 0
+    }
+   ],
+   "s": [
+    420,
+    421
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    422,
+    423
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "INTERVIEWS STATEMENTS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    424,
+    424
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "DAYS MOST",
+     "at": 0
+    }
+   ],
+   "s": [
+    425,
+    425
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "LETTER ITSELF",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    426,
+    426
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "NINETY WORDS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    427,
+    427
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "MENTION WOMAN",
+     "at": 0
+    }
+   ],
+   "s": [
+    428,
+    428
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    429,
+    430
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "SIGNS LIKE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    431,
+    432
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "APOLOGY ADMISSION",
+     "at": 0
+    }
+   ],
+   "s": [
+    433,
+    433
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ONCE STORY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    434,
+    435
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "FACT PATTERN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    436,
+    436
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "MATTER GOOD",
+     "at": 0
+    }
+   ],
+   "s": [
+    437,
+    437
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    438,
+    439
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "SECOND STARTED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    440,
+    440
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "BOARD IGNORE",
+     "at": 0
+    }
+   ],
+   "s": [
+    441,
+    441
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EVERYBODY SILICON",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    442,
+    442
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "FOUNDER IDENTITY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    443,
+    443
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "ANSWER WEEK",
+     "at": 0
+    }
+   ],
+   "s": [
+    444,
+    445
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    446,
+    447
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER FIVE",
+   "sub": "THE WAR ROOM",
+   "hold": 2.4
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "SILICON VALLEY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    448,
+    448
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "wall": "green",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "explain",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "phone",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE WAR ROOM",
+     "at": "war",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    449,
+    449
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THREE PHONES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    450,
+    451
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "SENATOR NEEDS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    452,
+    452
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "INVESTOR: WE OWN 5%",
+      "SENATOR: KEEP BEATING CHINA"
+     ]
+    }
+   ],
+   "hand": "board",
+   "s": [
+    453,
+    454
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "AN OPEN LETTER",
+     "text": "BRING JENSEN BACK"
+    }
+   ],
+   "hand": "board",
+   "ring_at": "bring",
+   "s": [
+    455,
+    455
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EMPLOYEES EMPLOYEES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    456,
+    456
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "day",
+   "value": {
+    "from": 0,
+    "to": 178000,
+    "at": 0
+   },
+   "caption": "SIGNATURES IN 4 DAYS",
+   "icon": "chart_up",
+   "compare": {
+    "text": "THREE SOLD-OUT STADIUMS",
+    "icon": "target",
+    "at": 0
+   },
+   "s": [
+    457,
+    457
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CROWD SIZE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    458,
+    458
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "MUSK: I'LL VOUCH",
+      "ALTMAN: CALL ME",
+      "NADELLA: RENEW NOW"
+     ]
+    }
+   ],
+   "hand": "board",
+   "s": [
+    459,
+    461
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "EVERY FACTORIES",
+     "at": 0
+    }
+   ],
+   "s": [
+    462,
+    462
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "kress",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "talk": true,
+   "lower_third": {
+    "name": "COLETTE KRESS",
+    "sub": "FINANCE CHIEF",
+    "at": "kress"
+   },
+   "s": [
+    463,
+    463
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "RUNNING MONEY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    464,
+    464
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "wall": "blue",
+   "chars": [
+    {
+     "id": "kress",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "explain",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "DIPLOMATS. CUSTOMERS. BOARD.",
+     "at": 0,
+     "color": "cream"
+    }
+   ],
+   "s": [
+    465,
+    465
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "DIPLOMATS WANT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    466,
+    466
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    467,
+    468
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "kress",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false,
+     "beats": [
+      {
+       "at": "survivable",
+       "pose": "shrug"
+      }
+     ]
+    },
+    {
+     "id": "board",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "arms_crossed",
+     "talk": false,
+     "beats": [
+      {
+       "at": 0,
+       "pose": "point"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "TWO? THAT'S A BOARD MEETING.",
+     "at": 0,
+     "color": "red",
+     "size": 90
+    }
+   ],
+   "s": [
+    469,
+    471
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "BOARD MEETING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    472,
+    472
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "board",
+   "time": "night",
+   "emotion": "serious",
+   "labels": [
+    {
+     "text": "THE REAL REASON",
+     "at": 0,
+     "color": "cream"
+    }
+   ],
+   "s": [
+    473,
+    474
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "WHITE HOUSE",
+     "at": 0
+    }
+   ],
+   "s": [
+    475,
+    475
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BECAUSE NVIDIA",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    476,
+    476
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "WHEELS AND REELS",
+     "at": 0
+    },
+    {
+     "name": "laptop",
+     "label": "THE NEW OIL",
+     "at": "oil"
+    }
+   ],
+   "s": [
+    477,
+    477
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "WASHINGTON WANT",
+     "at": 0
+    }
+   ],
+   "s": [
+    478,
+    478
+   ]
+  },
+  {
+   "kind": "skyline",
+   "tag": "WASHINGTON",
+   "time": "dusk",
+   "s": [
+    479,
+    480
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PRETEND READ",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    481,
+    481
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "TELLS PEOPLE",
+     "at": 0
+    }
+   ],
+   "s": [
+    482,
+    482
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "pres",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "talk": true,
+   "labels": [
+    {
+     "text": "SECOND CHANCES",
+     "at": "second",
+     "color": "gold",
+     "size": 130
+    }
+   ],
+   "s": [
+    483,
+    484
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "pres",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "happy",
+   "labels": [
+    {
+     "text": "A NATIONAL TREASURE",
+     "at": "treasure",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    485,
+    486
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "TAKES ELEVEN",
+     "at": 0
+    }
+   ],
+   "s": [
+    487,
+    488
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    489,
+    489
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "text": "DAY 1",
+     "top": "DAY",
+     "at": "day"
+    }
+   ],
+   "s": [
+    490,
+    490
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "wall": "plum",
+   "chars": [
+    {
+     "id": "kress",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "explain",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "DAY 2",
+     "at": "two",
+     "color": "red"
+    },
+    {
+     "text": "50,000 NAMES",
+     "at": "names",
+     "color": "lime",
+     "size": 90
+    }
+   ],
+   "s": [
+    491,
+    491
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "angry",
+   "labels": [
+    {
+     "text": "DAY 3",
+     "at": "three",
+     "color": "red"
+    }
+   ],
+   "s": [
+    492,
+    492
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "CUSTOMER: OUR CONTRACTS ARE WITH YOU"
+     ]
+    }
+   ],
+   "hand": "board",
+   "labels": [
+    {
+     "text": "DAY 4",
+     "at": "four",
+     "color": "red"
+    }
+   ],
+   "s": [
+    493,
+    493
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "CONTRACTS SIGNED",
+     "at": 0
+    }
+   ],
+   "s": [
+    494,
+    494
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "A LEAK",
+     "text": "SPY FILE THINNER THAN HEADLINES"
+    }
+   ],
+   "hand": "board",
+   "labels": [
+    {
+     "text": "DAY 5",
+     "at": "five",
+     "color": "red"
+    }
+   ],
+   "s": [
+    495,
+    495
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "tired",
+   "labels": [
+    {
+     "text": "DAY 6",
+     "at": "six",
+     "color": "red"
+    }
+   ],
+   "s": [
+    496,
+    496
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 20,
+   "emotion": "excited",
+   "set": "void",
+   "highlight": "jensen",
+   "at": "hundred",
+   "labels": [
+    {
+     "text": "DAY 7 \u00b7 100,000",
+     "at": "seven",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    497,
+    497
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PUBLIC VOTED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    498,
+    498
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "pres",
+     "x": 640,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "point",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "DAY 8",
+     "at": "eight",
+     "color": "red"
+    }
+   ],
+   "s": [
+    499,
+    499
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "DAY 9 \u00b7 SECURITY CHECK",
+     "at": "nine",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    500,
+    500
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FROM WASHINGTON",
+     "text": "NO SECURITY RISK"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "CLEAR",
+    "at": "risk",
+    "color": "lime"
+   },
+   "labels": [
+    {
+     "text": "DAY 10",
+     "at": "ten",
+     "color": "red"
+    }
+   ],
+   "s": [
+    501,
+    501
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHATEVER SPIES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    502,
+    502
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false,
+     "enter": "right"
+    }
+   ],
+   "labels": [
+    {
+     "text": "DAY 11 \u00b7 THE VOTE",
+     "at": "eleven",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    503,
+    503
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "celebrate",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "REINSTATED",
+    "at": "reinstates",
+    "color": "red"
+   },
+   "tag": "NOV 23",
+   "s": [
+    504,
+    506
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "SAME BOARD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    507,
+    508
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 950000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "IN ONE DAY",
+   "icon": "moneybag",
+   "compare": {
+    "text": "MORE THAN TESLA",
+    "icon": "car",
+    "at": 0
+   },
+   "s": [
+    509,
+    509
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "void",
+   "emotion": "shocked",
+   "pose": "celebrate",
+   "labels": [
+    {
+     "text": "HISTORY.",
+     "at": "history",
+     "color": "gold",
+     "size": 160
+    }
+   ],
+   "s": [
+    510,
+    510
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "s": [
+    511,
+    512
+   ],
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$950B",
+     "at": 0,
+     "color": "gold",
+     "size": 150
+    },
+    {
+     "text": "> TESLA",
+     "at": "tesla",
+     "color": "lime",
+     "size": 100
+    },
+    {
+     "text": "> A YEAR OF SWITZERLAND",
+     "at": "switzerland",
+     "color": "cream",
+     "size": 80
+    }
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "emotion": "shocked",
+   "labels": [
+    {
+     "text": "> SWITZERLAND",
+     "at": "switzerland",
+     "color": "lime",
+     "size": 110
+    }
+   ],
+   "s": [
+    513,
+    514
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$40B / HOUR",
+     "at": "hour",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    515,
+    515
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "excited",
+     "pose": "celebrate",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "UNFIRED",
+    "at": "unfire",
+    "color": "lime"
+   },
+   "s": [
+    516,
+    516
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "kress",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "tired",
+   "labels": [
+    {
+     "text": "THE BILL?",
+     "at": 0,
+     "color": "cream"
+    }
+   ],
+   "s": [
+    517,
+    518
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "NO PUNISHMENT",
+     "at": "punished",
+     "color": "red"
+    }
+   ],
+   "s": [
+    519,
+    519
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BOARD FOUNDER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    520,
+    520
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 620,
+     "s": 0.7,
+     "face": -0.2,
+     "emotion": "smug",
+     "pose": "point",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "TOO VALUABLE TO STOP",
+     "at": "machine",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    521,
+    521
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "face": 0.2,
+   "labels": [
+    {
+     "text": "REMEMBER THIS",
+     "at": "feeling",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    522,
+    523
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER SIX",
+   "sub": "YOUR MONEY",
+   "hold": 2.4
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "face": 0.2,
+   "labels": [
+    {
+     "text": "NOW, YOU.",
+     "at": "you",
+     "color": "lime",
+     "size": 150
+    }
+   ],
+   "s": [
+    524,
+    525
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "house",
+     "label": "YOUR PENSION",
+     "at": "pension"
+    },
+    {
+     "name": "book",
+     "label": "YOUR STATEMENT",
+     "at": "statement"
+    }
+   ],
+   "s": [
+    526,
+    526
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "INDEX FUNDS",
+     "at": "index"
+    }
+   ],
+   "s": [
+    527,
+    528
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "day",
+   "value": {
+    "from": 0,
+    "to": 7,
+    "suffix": "%",
+    "at": 0
+   },
+   "caption": "OF THE S&P 500",
+   "icon": "chart_up",
+   "s": [
+    529,
+    529
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "MEANS RETIREMENT",
+     "at": 0
+    }
+   ],
+   "s": [
+    530,
+    530
+   ]
+  },
+  {
+   "kind": "crowd",
+   "count": 20,
+   "emotion": "sad",
+   "set": "void",
+   "at": "world",
+   "s": [
+    531,
+    531
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 950000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "IN ONE DAY",
+   "icon": "moneybag",
+   "compare": {
+    "text": "MORE THAN TESLA",
+    "icon": "car",
+    "at": 0
+   },
+   "s": [
+    532,
+    532
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "THAT'S THE TRICK",
+     "at": "trick",
+     "color": "red"
+    }
+   ],
+   "s": [
+    533,
+    534
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    535,
+    536
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "rows": [
+      [
+       "YOUR PENSION",
+       "$10,000"
+      ],
+      [
+       "INTO NVIA",
+       "$700"
+      ],
+      [
+       "INTO MEGASPEED CHIPS",
+       "???"
+      ]
+     ],
+     "text": "FOLLOW THE MONEY"
+    }
+   ],
+   "hand": "jensen",
+   "s": [
+    537,
+    538
+   ]
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "SILICON VALLEY"
+    },
+    {
+     "name": "SINGAPORE"
+    },
+    {
+     "name": "BEIJING"
+    }
+   ],
+   "vehicle": "plane",
+   "at": "files",
+   "s": [
+    539,
+    539
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "MONEY RETIREMENT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    540,
+    540
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "serious",
+   "labels": [
+    {
+     "text": "UNPROVEN",
+     "at": "proven",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    541,
+    542
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "IT'S A LEDGER",
+     "at": "ledger"
+    }
+   ],
+   "s": [
+    543,
+    544
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    545,
+    545
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "MUST BUY",
+     "at": "must",
+     "color": "red"
+    }
+   ],
+   "s": [
+    546,
+    547
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "BIGGER NVIDIA",
+     "at": 0
+    }
+   ],
+   "s": [
+    548,
+    549
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "LOOP INSIDE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    550,
+    551
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "MATH MEANS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    552,
+    553
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "MAKE REAL",
+     "at": 0
+    }
+   ],
+   "s": [
+    554,
+    554
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    555,
+    555
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "WHEN STOCK",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    556,
+    556
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "THEN COMEBACK",
+     "at": 0
+    }
+   ],
+   "s": [
+    557,
+    558
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "JUST OWNERSHIP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    559,
+    561
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "COPY MARKET",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    562,
+    563
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "SUCCESS BUYS",
+     "at": 0
+    }
+   ],
+   "s": [
+    564,
+    564
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    565,
+    565
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "explain",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHIPS",
+     "at": "chips",
+     "color": "lime"
+    },
+    {
+     "text": "PROFITS",
+     "at": "brilliant",
+     "color": "gold"
+    },
+    {
+     "text": "BORROWING",
+     "at": "borrow",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    566,
+    566
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "WATCHING LARGEST",
+     "at": 0
+    }
+   ],
+   "s": [
+    567,
+    567
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BECAUSE VILLAIN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    568,
+    568
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "WHEN WASHINGTON",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    569,
+    569
+   ]
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "time": "night",
+   "chart": {
+    "type": "line",
+    "values": [
+     5.7,
+     3.0,
+     5.7
+    ],
+    "labels": [
+     "PEAK",
+     "LOW",
+     "NOW"
+    ],
+    "title": "THE LOOP",
+    "unit": "$",
+    "suffix": "T",
+    "trend": "down",
+    "highlight": 2,
+    "at": "loop"
+   },
+   "s": [
+    570,
+    570
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    571,
+    571
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "MACHINE INSIDE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    572,
+    573
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "RETIREMENT SILENT",
+     "at": 0
+    }
+   ],
+   "s": [
+    574,
+    574
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "NO CALL FOR YOU.",
+     "at": "call",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    575,
+    575
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER SEVEN",
+   "sub": "LESSONS FROM A CRASH",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    576,
+    576
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "THREE RULES",
+     "at": 0
+    }
+   ],
+   "s": [
+    577,
+    577
+   ]
+  },
+  {
+   "kind": "list",
+   "number": "1",
+   "text": "IMAGE IS A BALANCE SHEET",
+   "who": "jensen",
+   "emotion": "serious",
+   "badge": "red",
+   "s": [
+    578,
+    578
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "NOBODY DIVIDES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    579,
+    579
+   ]
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 2700000000000,
+    "prefix": "$",
+    "short": true,
+    "at": 0
+   },
+   "caption": "FROM THE PEAK",
+   "icon": "chart_down",
+   "compare": {
+    "text": "ONE WHOLE BRITISH ECONOMY",
+    "icon": "house",
+    "at": 0
+   },
+   "s": [
+    580,
+    580
+   ]
+  },
+  {
+   "kind": "list",
+   "number": "2",
+   "text": "THE MACHINE > THE MAN",
+   "who": "board",
+   "emotion": "serious",
+   "badge": "gold",
+   "s": [
+    581,
+    581
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    582,
+    582
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "WITHOUT CUSTOMERS",
+     "at": 0
+    }
+   ],
+   "s": [
+    583,
+    583
+   ]
+  },
+  {
+   "kind": "list",
+   "number": "3",
+   "text": "WATCH YOUR STATEMENT",
+   "who": "jensen",
+   "emotion": "neutral",
+   "badge": "sky",
+   "s": [
+    584,
+    584
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PENSION OWNS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    585,
+    585
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "LOOK NONE",
+     "at": 0
+    }
+   ],
+   "s": [
+    586,
+    586
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "labels": [
+    {
+     "text": "BIGGER THAN EVER",
+     "at": "bigger",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    587,
+    587
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "alice",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ONE FRIENDSHIP",
+     "at": "friendship",
+     "color": "red"
+    },
+    {
+     "text": "( $2T )",
+     "at": "trillion",
+     "color": "gold",
+     "size": 100
+    }
+   ],
+   "s": [
+    588,
+    588
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "face": 0.1,
+   "talk": true,
+   "labels": [
+    {
+     "text": "AND YOU LIVE IN IT.",
+     "at": "live",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    589,
+    590
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    591,
+    591
+   ]
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER EIGHT",
+   "sub": "BACK AT THE DINER",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "DINER",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 0.8,
+     "face": 0.3,
+     "emotion": "calm",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "tag": "SAN JOSE \u00b7 NOW",
+   "s": [
+    592,
+    593
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "text": "plaque up \u00b7 2023"
+    }
+   ],
+   "hand": "jensen",
+   "s": [
+    594,
+    594
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "TOURISTS TOOK",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    595,
+    595
+   ]
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 900,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false,
+     "walk": [
+      300,
+      1500
+     ]
+    }
+   ],
+   "time": "day",
+   "labels": [
+    {
+     "text": "plaque: GONE",
+     "at": "plaque",
+     "color": "red"
+    }
+   ],
+   "s": [
+    596,
+    596
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "street",
+   "time": "day",
+   "emotion": "happy",
+   "labels": [
+    {
+     "text": "$1.75",
+     "at": "cheap",
+     "color": "lime",
+     "size": 130
+    }
+   ],
+   "s": [
+    597,
+    598
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    599,
+    599
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "federal bureau of investigation",
+     "text": "case status: open"
+    }
+   ],
+   "hand": "board",
+   "stamp": {
+    "text": "open",
+    "at": "open",
+    "color": "red"
+   },
+   "s": [
+    600,
+    601
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "postponed.",
+     "at": "postponed",
+     "color": "red",
+     "size": 150
+    }
+   ],
+   "s": [
+    602,
+    603
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "BOARD PUNISHED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    604,
+    604
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "WASHINGTON PROMISED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    605,
+    605
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "PERSON COULD",
+     "at": 0
+    }
+   ],
+   "s": [
+    606,
+    606
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    607,
+    608
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "alice",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "MAYBE.",
+     "at": "maybe",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    609,
+    609
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "talk": true,
+   "labels": [
+    {
+     "text": "THEY FALL TO WHAT THEY NEVER CHECK",
+     "at": "check",
+     "color": "gold",
+     "size": 70
+    }
+   ],
+   "s": [
+    610,
+    610
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHAT KNOW",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    611,
+    611
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "MOST VALUABLE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    612,
+    612
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "TURNED INTO",
+     "at": 0
+    }
+   ],
+   "s": [
+    613,
+    614
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    615,
+    615
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "DON'T PICK THE LOCK",
+     "at": "lock"
+    }
+   ],
+   "s": [
+    616,
+    616
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 1220,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "smug",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "alice",
+     "x": 700,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false,
+     "enter": "left"
+    }
+   ],
+   "labels": [
+    {
+     "text": "MEET THE KING.",
+     "at": "king",
+     "color": "red"
+    }
+   ],
+   "s": [
+    617,
+    617
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "DINER",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SUBSCRIBE",
+     "at": "subscribe",
+     "color": "lime",
+     "size": 130
+    }
+   ],
+   "s": [
+    618,
+    619
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "FINANCIAL ADVICE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    620,
+    621
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "THINK ABOUT",
+     "at": 0
+    }
+   ],
+   "s": [
+    622,
+    623
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    624,
+    624
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "pres",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "YEAR LATER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "lower_third": {
+    "name": "THE PRESIDENT",
+    "sub": "WASHINGTON",
+    "at": 0
+   },
+   "s": [
+    625,
+    626
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "MAYBE LAWYERS",
+     "at": 0
+    }
+   ],
+   "s": [
+    627,
+    628
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EITHER LESSON",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    629,
+    630
+   ]
+  },
+  {
+   "kind": "closeup",
+   "who": "jensen",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "DONE WHEN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    631,
+    632
+   ]
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "DINER",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "jensen",
+     "x": 960,
+     "s": 0.85,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    633
+   ],
+   "polaroid": {
+    "at": 0.7,
+    "who": "jensen",
+    "caption": "the booth still stands"
+   }
+  }
+ ]
+}

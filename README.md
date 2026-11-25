@@ -72,11 +72,14 @@ on screen, and a polaroid ending with the payoff caption.
 
 | video | file | length |
 |---|---|---|
+| **The Chip King Who Fell for a Spy (32-min documentary) + thumbnail + Short** | [`documentaries/chip-king-32m/`](documentaries/chip-king-32m/) | 31:55 + 0:52 Short |
 | The Chip King Who Fell for a Spy (3-min example) | [`documentaries/chip-king/`](documentaries/chip-king/) | 3:42 |
 | 60 s — paper-Billions style example | [`documentaries/chip-king-60s/`](documentaries/chip-king-60s/) | 0:59 |
 | 60 s — ReachMora skill (reference style) | [`documentaries/reachmora-60s/`](documentaries/reachmora-60s/) | 0:58 |
 
-Next: the 25-minute version of the Chip King story.
+The 32-minute film (242 MB) is over GitHub's 100 MB push limit, so it ships as
+[Release `documentaries-v1`](../../releases/tag/documentaries-v1) — the Shorts, thumbnail and storyboards are in
+[`documentaries/chip-king-32m/`](documentaries/chip-king-32m/).
 
 ---
 Skill credit: `reachmora-2d-longform` by ReachMora (see `skill/CREDITS.md`, fonts under OFL/Apache).
