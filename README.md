@@ -77,8 +77,8 @@ on screen, and a polaroid ending with the payoff caption.
 | 60 s — paper-Billions style example | [`documentaries/chip-king-60s/`](documentaries/chip-king-60s/) | 0:59 |
 | 60 s — ReachMora skill (reference style) | [`documentaries/reachmora-60s/`](documentaries/reachmora-60s/) | 0:58 |
 
-The 32-minute film (242 MB) is over GitHub's 100 MB push limit, so it ships as
-[Release `documentaries-v1`](../../releases/tag/documentaries-v1) — the Shorts, thumbnail and storyboards are in
+The 32-minute film (242 MB) is over GitHub's 100 MB push limit, so it ships as 3 re-assemblable parts —
+see [`REASSEMBLE.md`](documentaries/chip-king-32m/REASSEMBLE.md); the Shorts, thumbnail and storyboards are in
 [`documentaries/chip-king-32m/`](documentaries/chip-king-32m/).
 
 ---

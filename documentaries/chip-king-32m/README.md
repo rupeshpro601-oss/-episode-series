@@ -1,14 +1,14 @@
 # The Chip King Who Fell for a Spy — 32-minute documentary
 
-The main film is too large for a normal git push (242 MB, GitHub blocks files > 100 MB),
-so it is attached to the repo's **[GitHub Release `documentaries-v1`](../../releases/tag/documentaries-v1)**.
+The main film is too large for a single git file (242 MB, GitHub blocks files > 100 MB),
+so it is pushed as 3 numbered parts — see [`REASSEMBLE.md`](REASSEMBLE.md) to rebuild it with one command.
 The Shorts and the thumbnail live in this folder directly.
 
 ## Files
 
 | file | what it is |
 |---|---|
-| *Release asset:* `The_Chip_King_Who_Fell_for_a_Spy_720p.mp4` | **The full film — 31:55, 1280x720, 30 fps**, voice + original music + SFX, -14 LUFS |
+| `*.part` + [`REASSEMBLE.md`](REASSEMBLE.md) | **The full film — 31:55, 1280x720, 30 fps**, voice + original music + SFX, -14 LUFS |
 | [`thumbnail.png`](thumbnail.png) | YouTube thumbnail, 1280x720 (hero closeup + navy text panel) |
 | [`script.txt`](script.txt) | Full 5,950-word narration script (cold open + 8 chapters) |
 | [`story.json`](story.json) | 474-shot storyboard that produced the film |
