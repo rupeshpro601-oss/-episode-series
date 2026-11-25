@@ -6,7 +6,7 @@ Built with the `episode-series` skill (see `skills/episode-series/`).
 
 ## Pages
 
-- `day1.html` — Day 1 (Italy). Video player is wired to `day1.mp4` — drop that file next to it once the video is uploaded.
+- `day1.html` — Day 1 (Italy), playing `day1.mp4` (intro video, committed in this repo) with a `day1.webm` fallback for browsers that skip mp4. Swap in your own footage any time by replacing those files.
 - `template.html` — copy for each new episode and replace `{X}` with the day number (also in `{X-1}` prev link and `day{X}.mp4`).
 
 ## Episode workflow
