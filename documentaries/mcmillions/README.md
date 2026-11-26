@@ -5,15 +5,18 @@ for over a decade, and the FBI agent who flipped him. Delivered in the PaperBill
 style: hand-drawn 2D art, cutout photo faces on paper cutouts, doodle annotations,
 and a long-form narrator voice.
 
-The main film is too large for a single git file (232 MB, GitHub blocks files > 100 MB),
-so it is pushed as 3 numbered parts — see [`REASSEMBLE.md`](REASSEMBLE.md) to rebuild it
-with one command.
+The main film is available as a **single full file** via Git LFS:
+[`McMillions_The_Man_Who_Sold_Millionaires.mp4`](McMillions_The_Man_Who_Sold_Millionaires.mp4)
+(232 MB — open the file page and use the "Download raw file" button while logged in;
+Git LFS has a bandwidth quota, so parts remain as fallback). If it is unavailable, use the
+3 numbered parts — see [`REASSEMBLE.md`](REASSEMBLE.md) to rebuild it with one command.
 
 ## Files
 
 | file | what it is |
 |---|---|
-| `*.part` + [`REASSEMBLE.md`](REASSEMBLE.md) | **The full film — 31:16, 1280x720**, voice narration + music + SFX, -14 LUFS |
+| [`McMillions_The_Man_Who_Sold_Millionaires.mp4`](McMillions_The_Man_Who_Sold_Millionaires.mp4) | **The full film as one file — 31:16, 1280x720 (Git LFS)** |
+| `*.part` + [`REASSEMBLE.md`](REASSEMBLE.md) | The full film in 3 parts (fallback), voice narration + music + SFX, -14 LUFS |
 | [`thumbnail.png`](thumbnail.png) | YouTube thumbnail, 1280x720 (Uncle Jerry closeup + navy text panel) |
 | [`script.txt`](script.txt) | Full 6,178-word narration script (cold open + 8 chapters) |
 
