@@ -20,12 +20,19 @@ Git LFS has a bandwidth quota, so parts remain as fallback). If it is unavailabl
 | [`thumbnail.png`](thumbnail.png) | YouTube thumbnail, 1280x720 (Uncle Jerry closeup + navy text panel) |
 | [`script.txt`](script.txt) | Full 6,178-word narration script (cold open + 8 chapters) |
 
-## Short: "Nobody Won Monopoly" (device-ready vertical)
+## Shorts (device-ready vertical)
 
 | file | what it is |
 |---|---|
 | [`shorts/The_McMillions_Short_1080x1920.mp4`](shorts/The_McMillions_Short_1080x1920.mp4) | 67 s, 1080x1920 — title band, letterboxed episode, blurred CTA end card with the film's thumbnail centered and a "31:16" duration badge, "CLICK HERE — TO WATCH THE FULL VIDEO" and a hand-drawn arrow pointing at the linked-video slot below it |
 | [`shorts/script.txt`](shorts/script.txt) | ~185-word retelling of the most interesting beat (the switch on highway I-75) |
+| [`shorts/The_McMillions_Short_v2_1080x1920.mp4`](shorts/The_McMillions_Short_v2_1080x1920.mp4) | 89 s, 1080x1920 — native full-bleed vertical retelling of the whole arc (hook, Uncle Jerry, the seal switch, the fall) with burned-in captions |
+| [`shorts/The_McMillions_Short_v3_1080x1920.mp4`](shorts/The_McMillions_Short_v3_1080x1920.mp4) | 84 s, 1080x1920 — native full-bleed vertical on the takedown: the informant, the FBI's fake prize-claim trap with trace powder on the winning piece, the August sweep, "Operation: Final Answer" label, burned-in captions, blurred "CHECK OUT MY CHANNEL" end card with thumbnail, "31:16" badge and arrow |
+| [`shorts/script_v3.txt`](shorts/script_v3.txt) | ~230-word script for the v3 takedown Short |
+
+Vertical Shorts are composed with [`tools/make_vertical_native.py`](../../../tools/make_vertical_native.py):
+render the 16:9 film with the skill engine, then center-crop to full-bleed 9:16,
+burn caption groups from the project's `timing.json`, and append the CTA end card.
 
 The end card mimics a YouTube suggestion card on purpose: blurred freeze-frame background,
 the full video's thumbnail centered with a duration badge, CTA text, and an arrow that points
@@ -36,3 +43,4 @@ upload the Short.
 
 - Full: "McMillions: The Man Who Sold Millionaires \| The McDonald's Monopoly Scam (Full Documentary)"
 - Short: "Nobody Won McDonald's Monopoly — One Man Held Every Piece 🍟 Criminals Sold the Wins"
+- Short v3: "The FBI Trap That Caught the McDonald's Monopoly Scam 🍟 One Powdered Piece Brought Them All Down"
