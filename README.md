@@ -4,6 +4,8 @@ One dish from a country drawn at random, every day for 30 days — ending with a
 
 Built with the `episode-series` skill (see `skills/episode-series/`).
 
+Also included: the 12 [YouTube skills](https://github.com/ZeroPointRepo/youtube-skills) (`skills/transcript/`, `skills/youtube-full/`, etc.) for pulling transcripts, captions, channel data, and playlists via [TranscriptAPI](https://transcriptapi.com). They need a `TRANSCRIPT_API_KEY` env var to run; `skills/youtube-full/` is the all-in-one if you only keep one.
+
 ## Pages
 
 - `day1.html` — Day 1 (Italy), playing `day1.mp4` (intro video, committed in this repo) with a `day1.webm` fallback for browsers that skip mp4. Swap in your own footage any time by replacing those files.
