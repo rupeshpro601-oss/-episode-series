@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Compose a 16:9 ReachMora render into a native full-bleed 1080x1920 vertical.
 
-Center-crops the landscape frame to 9:16 (no letterbox), burns caption groups
-from the project's timing.json, and appends a blurred CTA end card that points
-at the linked-video slot below the Short.
+YouTube-Shorts / Instagram-Reels style, like a native vertical story video: the
+scene fills the whole frame (center 9:16 window of the render, storyboard is
+composed for that column), bold white outlined captions sit in the lower-center
+safe zone, and a blurred CTA end card points at the linked-video slot.
 
 Usage: python3 make_vertical_native.py <project_dir> <src_16x9.mp4> <out_vertical.mp4> <thumb.png> [badge]
        (project_dir holds timing.json; CTA card is appended after the voice ends)
@@ -16,8 +17,8 @@ PROJ, SRC, OUT, CARD = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 BADGE = sys.argv[5] if len(sys.argv) > 5 else None
 
 W, H, FPS = 1080, 1920, 30
-ART_Y = 340          # top of the fitted 16:9 art panel
-CAP_Y = 1160         # caption block top; bottom ~250px stays clear of Shorts UI
+CROP_W = 608          # center 9:16 window of the 1920x1080 design space
+CAP_Y = 1395          # caption block top; bottom ~260px stays clear of Shorts/Reels UI
 INK = (24, 22, 27)
 CREAM = (238, 230, 214)
 LIME = (143, 210, 63)
@@ -66,14 +67,14 @@ def caption_groups(timing, max_words=4, max_gap=0.65):
                 continue
             if cur and (wd["t"] - cur[-1][1] > max_gap or len(cur) >= max_words):
                 flush()
-            cur.append((wd["w"].strip(",."), wd["t"]))
+            cur.append((wd["w"].strip(".,"), wd["t"]))
             i += 1
         flush()
     return groups
 
 
-def draw_caption(dr, text, y):
-    f = KALAM(56)
+def draw_caption(dr, text):
+    f = KALAM(62)
     words = text.split()
     lines, line = [], ""
     for wd in words:
@@ -83,11 +84,11 @@ def draw_caption(dr, text, y):
         else:
             line = trial
     lines.append(line)
-    yy = y - (len(lines) - 1) * 68
+    yy = CAP_Y - (len(lines) - 1) * 78
     for ln in lines:
         x = (W - dr.textlength(ln, f)) / 2
-        dr.text((x, yy), ln, font=f, fill=CREAM + (255,), stroke_width=8, stroke_fill=INK + (255,))
-        yy += 68
+        dr.text((x, yy), ln, font=f, fill=CREAM + (255,), stroke_width=9, stroke_fill=INK + (255,))
+        yy += 78
 
 
 def hand_arrow(dr, cx, top, bot, col, w=18):
@@ -98,9 +99,9 @@ def hand_arrow(dr, cx, top, bot, col, w=18):
 
 
 def cta_frame(last_frame, thumb_path, badge):
-    bg = last_frame.resize((W, int(W * last_frame.height / last_frame.width)))
+    bg = last_frame.resize((1080, 1920))
     canvas = Image.new("RGBA", (W, H), NAVY + (255,))
-    canvas.paste(bg.filter(ImageFilter.GaussianBlur(22)).convert("RGBA"), (0, (H - bg.height) // 2))
+    canvas.paste(bg.filter(ImageFilter.GaussianBlur(22)).convert("RGBA"), (0, 0))
     canvas = canvas.point(lambda v: int(v * 0.45)).convert("RGBA")
     dr = ImageDraw.Draw(canvas)
 
@@ -161,25 +162,15 @@ def main():
                 cta_cache = cta_frame(last_frame, CARD, BADGE)
             frame = cta_cache
         else:
-            bg = last_frame.resize((1080, 1920))
-            canvas = Image.new("RGBA", (W, H), NAVY + (255,))
-            canvas.paste(bg.filter(ImageFilter.GaussianBlur(18)).convert("RGBA"), (0, 0))
-            canvas = canvas.point(lambda v: int(v * 0.45)).convert("RGBA")
-            art = last_frame.resize((W, 607), Image.LANCZOS).convert("RGBA")
-            sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-            ImageDraw.Draw(sh).rectangle([14, ART_Y + 22, W + 14, ART_Y + 607 + 22], fill=(0, 0, 0, 170))
-            canvas = Image.alpha_composite(canvas, sh.filter(ImageFilter.GaussianBlur(9)))
-            dr = ImageDraw.Draw(canvas)
-            dr.rounded_rectangle([10, ART_Y - 10, W - 10, ART_Y + 617], 16, fill=CREAM + (255,))
-            canvas.paste(art, (0, ART_Y))
-            dr = ImageDraw.Draw(canvas)
-            dr.rounded_rectangle([10, ART_Y - 10, W - 10, ART_Y + 617], 16, outline=INK + (255,), width=8)
+            cx = (1920 - CROP_W) // 2
+            fr = last_frame.crop((cx, 0, cx + CROP_W, 1080)).resize((W, H), Image.LANCZOS)
+            frame = fr.convert("RGBA")
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             d = ImageDraw.Draw(ov)
             cap = next((c for c in caps if c["t0"] <= t < c["t1"]), None)
             if cap:
-                draw_caption(d, cap["text"], CAP_Y)
-            frame = Image.alpha_composite(canvas, ov)
+                draw_caption(d, cap["text"])
+            frame = Image.alpha_composite(frame, ov)
         out.write(frame.convert("RGB").tobytes())
     out.close()
     proc.wait()

@@ -27,13 +27,14 @@ Git LFS has a bandwidth quota, so parts remain as fallback). If it is unavailabl
 | [`shorts/The_McMillions_Short_1080x1920.mp4`](shorts/The_McMillions_Short_1080x1920.mp4) | 67 s, 1080x1920 — title band, letterboxed episode, blurred CTA end card with the film's thumbnail centered and a "31:16" duration badge, "CLICK HERE — TO WATCH THE FULL VIDEO" and a hand-drawn arrow pointing at the linked-video slot below it |
 | [`shorts/script.txt`](shorts/script.txt) | ~185-word retelling of the most interesting beat (the switch on highway I-75) |
 | [`shorts/The_McMillions_Short_v2_1080x1920.mp4`](shorts/The_McMillions_Short_v2_1080x1920.mp4) | 89 s, 1080x1920 — native full-bleed vertical retelling of the whole arc (hook, Uncle Jerry, the seal switch, the fall) with burned-in captions |
-| [`shorts/The_McMillions_Short_v3_1080x1920.mp4`](shorts/The_McMillions_Short_v3_1080x1920.mp4) | 76 s, 1080x1920 — native vertical on the takedown: the informant, the FBI's fake prize-claim trap with trace powder on the winning piece, the August sweep, "FINAL ANSWER" label, burned-in captions, blurred "CHECK OUT MY CHANNEL" end card with thumbnail, "31:16" badge and arrow. The 16:9 art is fitted whole (small panel, blurred fill) so nothing is cut off, and captions sit above the Shorts UI zone |
+| [`shorts/The_McMillions_Short_v3_1080x1920.mp4`](shorts/The_McMillions_Short_v3_1080x1920.mp4) | 76 s, 1080x1920, 30 fps — native full-bleed 9:16 (ready for YouTube Shorts and Instagram Reels) on the takedown: the informant, the FBI's fake prize-claim trap with trace powder on the winning piece, the August sweep, "FINAL ANSWER" label, burned-in Kalam captions in the lower safe zone, blurred "CHECK OUT MY CHANNEL" end card with thumbnail, "31:16" badge and arrow. The storyboard is composed for the vertical column, so nothing is cut off |
 | [`shorts/script_v3.txt`](shorts/script_v3.txt) | ~230-word script for the v3 takedown Short |
 
 Vertical Shorts are composed with [`tools/make_vertical_native.py`](../../../tools/make_vertical_native.py):
-fit the whole 16:9 render as a smaller panel (blurred fill above/below, nothing cropped),
-burn caption groups from the project's `timing.json` in the safe zone, and append the CTA end card.
-The voiceover tool strips `#`-header lines before synthesis so they are never spoken.
+center-crop the render to full-bleed 9:16 (the storyboard is composed for that column so nothing
+important is cropped), burn caption groups from the project's `timing.json` in the lower safe zone,
+and append the CTA end card. The voiceover tool strips `#`-header lines before synthesis so they are
+never spoken. The same file uploads as-is to YouTube Shorts and Instagram Reels.
 
 The end card mimics a YouTube suggestion card on purpose: blurred freeze-frame background,
 the full video's thumbnail centered with a duration badge, CTA text, and an arrow that points
