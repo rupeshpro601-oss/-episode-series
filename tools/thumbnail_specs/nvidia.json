@@ -1,0 +1,6 @@
+{"hero_cx_frac": 0.5, "hero_w": 640, "hero_x": -20, "panel_x": 570, "seed": 9,
+ "text_y0": 44, "line_gap": 12, "ring_at": 2,
+ "lines": [["HE BET", [247,242,230], 92, -2], ["$10 BILLION", [216,178,66], 92, 1], ["NO ONE CARED", [196,46,40], 96, -3], ["until A I changed everything.", [247,242,230], 31, 0]],
+ "stamp": {"text": "CUDA", "size": 84, "color": [176,224,84], "border": [176,224,84]},
+ "badge": "TRUE STORY",
+ "nametag": "JENSEN HUANG"}
