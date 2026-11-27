@@ -16,7 +16,8 @@ PROJ, SRC, OUT, CARD = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
 BADGE = sys.argv[5] if len(sys.argv) > 5 else None
 
 W, H, FPS = 1080, 1920, 30
-CROP_W = int(H * 9 / 16 * (1080 / 1920))  # 607: full-height 9:16 window of the 1920x1080 frame
+ART_Y = 340          # top of the fitted 16:9 art panel
+CAP_Y = 1160         # caption block top; bottom ~250px stays clear of Shorts UI
 INK = (24, 22, 27)
 CREAM = (238, 230, 214)
 LIME = (143, 210, 63)
@@ -72,21 +73,21 @@ def caption_groups(timing, max_words=4, max_gap=0.65):
 
 
 def draw_caption(dr, text, y):
-    f = KALAM(64)
+    f = KALAM(56)
     words = text.split()
     lines, line = [], ""
     for wd in words:
         trial = (line + " " + wd).strip()
-        if dr.textlength(trial, f) > W - 140 and line:
+        if dr.textlength(trial, f) > W - 160 and line:
             lines.append(line); line = wd
         else:
             line = trial
     lines.append(line)
-    yy = y - (len(lines) - 1) * 76
+    yy = y - (len(lines) - 1) * 68
     for ln in lines:
         x = (W - dr.textlength(ln, f)) / 2
-        dr.text((x, yy), ln, font=f, fill=CREAM + (255,), stroke_width=9, stroke_fill=INK + (255,))
-        yy += 76
+        dr.text((x, yy), ln, font=f, fill=CREAM + (255,), stroke_width=8, stroke_fill=INK + (255,))
+        yy += 68
 
 
 def hand_arrow(dr, cx, top, bot, col, w=18):
@@ -160,15 +161,25 @@ def main():
                 cta_cache = cta_frame(last_frame, CARD, BADGE)
             frame = cta_cache
         else:
-            cx = (1920 - CROP_W) // 2
-            fr = last_frame.crop((cx, 0, cx + CROP_W, 1080)).resize((W, H), Image.LANCZOS)
-            frame = fr.convert("RGBA")
+            bg = last_frame.resize((1080, 1920))
+            canvas = Image.new("RGBA", (W, H), NAVY + (255,))
+            canvas.paste(bg.filter(ImageFilter.GaussianBlur(18)).convert("RGBA"), (0, 0))
+            canvas = canvas.point(lambda v: int(v * 0.45)).convert("RGBA")
+            art = last_frame.resize((W, 607), Image.LANCZOS).convert("RGBA")
+            sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            ImageDraw.Draw(sh).rectangle([14, ART_Y + 22, W + 14, ART_Y + 607 + 22], fill=(0, 0, 0, 170))
+            canvas = Image.alpha_composite(canvas, sh.filter(ImageFilter.GaussianBlur(9)))
+            dr = ImageDraw.Draw(canvas)
+            dr.rounded_rectangle([10, ART_Y - 10, W - 10, ART_Y + 617], 16, fill=CREAM + (255,))
+            canvas.paste(art, (0, ART_Y))
+            dr = ImageDraw.Draw(canvas)
+            dr.rounded_rectangle([10, ART_Y - 10, W - 10, ART_Y + 617], 16, outline=INK + (255,), width=8)
             ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
             d = ImageDraw.Draw(ov)
             cap = next((c for c in caps if c["t0"] <= t < c["t1"]), None)
             if cap:
-                draw_caption(d, cap["text"], 1580)
-            frame = Image.alpha_composite(frame, ov)
+                draw_caption(d, cap["text"], CAP_Y)
+            frame = Image.alpha_composite(canvas, ov)
         out.write(frame.convert("RGB").tobytes())
     out.close()
     proc.wait()

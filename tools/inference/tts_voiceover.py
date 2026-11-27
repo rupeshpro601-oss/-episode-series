@@ -13,6 +13,8 @@ def main():
     script, out = sys.argv[1], sys.argv[2]
     rate = sys.argv[3] if len(sys.argv) > 3 else "+6%"
     text = open(script).read()
+    lines = [ln for ln in text.splitlines() if not ln.lstrip().startswith("#")]
+    text = "\n".join(lines)
     asyncio.run(edge_tts.Communicate(text, "en-US-AndrewNeural", rate=rate).save(out))
     print("wrote", out)
 
