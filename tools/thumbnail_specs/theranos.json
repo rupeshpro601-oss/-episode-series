@@ -1,0 +1,6 @@
+{"hero_cx_frac": 0.5, "hero_w": 640, "hero_x": -20, "panel_x": 570, "seed": 4,
+ "text_y0": 44, "line_gap": 12, "ring_at": 1,
+ "lines": [["ONE DROP", [247,242,230], 92, -2], ["OF BLOOD", [216,178,66], 80, 1], ["A 9 BILLION LIE", [196,46,40], 104, -3]],
+ "stamp": {"text": "FAKE", "size": 84, "color": [196,46,40], "border": [196,46,40]},
+ "badge": "FULL FILM",
+ "nametag": "ELIZABETH HOLMES"}

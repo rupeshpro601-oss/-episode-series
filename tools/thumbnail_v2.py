@@ -83,6 +83,7 @@ if badge:
 
 tx = panel_x + 46
 avail = W - 36 - tx
+y = spec.get("text_y0", 44)
 for scale in (1.0, 0.85, 0.72, 0.62):
     total = 0
     f_sizes = []
