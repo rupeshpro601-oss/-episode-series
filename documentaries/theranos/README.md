@@ -6,14 +6,18 @@ whistleblower whose math problem brought a $9 billion company down. Delivered in
 PaperBillions TV style: hand-drawn 2D art, puppet characters with identifying features and
 name tags, doodle annotations, and a long-form narrator voice.
 
-GitHub blocks files over 100 MB, so the film is pushed as numbered parts — see
-[`REASSEMBLE.md`](REASSEMBLE.md) to rebuild the single file with one command.
+The film is available as a **single full file** via Git LFS:
+[`Theranos_The_Nine_Billion_Dollar_Lie_1080p.mp4`](Theranos_The_Nine_Billion_Dollar_Lie_1080p.mp4)
+(390 MB — open the file page and use the "Download raw file" button while logged in;
+Git LFS has a bandwidth quota, so parts remain as fallback). If it is unavailable, use the
+numbered parts — see [`REASSEMBLE.md`](REASSEMBLE.md) to rebuild the single file with one command.
 
 ## Files
 
 | file | what it is |
 |---|---|
-| `Theranos_The_Nine_Billion_Dollar_Lie_1080p.mp4.*.part` + [`REASSEMBLE.md`](REASSEMBLE.md) | **The full film in 4 parts — 41:21, 1920x1080, 390 MB total**, voice narration + music + SFX, -14 LUFS |
+| [`Theranos_The_Nine_Billion_Dollar_Lie_1080p.mp4`](Theranos_The_Nine_Billion_Dollar_Lie_1080p.mp4) | **The full film as one file — 41:21, 1920x1080 (Git LFS)** |
+| `Theranos_The_Nine_Billion_Dollar_Lie_1080p.mp4.*.part` + [`REASSEMBLE.md`](REASSEMBLE.md) | The full film in 4 parts (fallback), 1920x1080, 390 MB total, voice narration + music + SFX, -14 LUFS |
 | [`thumbnail.png`](thumbnail.png) | YouTube thumbnail, 1280x720 (Elizabeth Holmes puppet closeup + navy text panel) |
 | [`contact_sheet_1.jpg`](contact_sheet_1.jpg) / [`contact_sheet_2.jpg`](contact_sheet_2.jpg) | QA contact sheets of sample shots (opening + across the film) |
 | [`script.txt`](script.txt) | Full 7,855-word narration script (cold open + 11 chapters) |
