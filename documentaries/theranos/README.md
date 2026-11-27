@@ -29,7 +29,8 @@ numbered parts — see [`REASSEMBLE.md`](REASSEMBLE.md) to rebuild the single fi
 | file | what it is |
 |---|---|
 | [`shorts/Theranos_The_Short_1080x1920.mp4`](shorts/Theranos_The_Short_1080x1920.mp4) | 90 s, 1080x1920, 30 fps — native full-bleed 9:16 (ready for YouTube Shorts and Instagram Reels) suspense retelling: the hook ("For twelve years, this woman scammed the richest men in America... and the thing that finally caught her was a math problem"), the $9B rise, Tyler Shultz printing the emails, the WSJ takedown, the perjury verdict. Burned-in Kalam captions in the lower safe zone, "CHECK OUT MY CHANNEL" end card with the film's thumbnail, "41:21" duration badge and arrow. The storyboard is composed for the vertical column, so nothing is cut off |
-| [`shorts/script.txt`](shorts/script.txt) | ~273-word suspense script for the Short |
+| [`shorts/The_Theranos_Short_v2_1080x1920.mp4`](shorts/The_Theranos_Short_v2_1080x1920.mp4) | **83 s, 1080x1920 — second Short, new angle**: "How she fooled the smartest men in the world" — the turtleneck persona, the untouchable board (Kissinger), the doctored demo trick, 41 Walgreens pharmacies, the intern who did the math. All-new script, 23 vertical-composed shots, 5-word burned-in captions timed from word-level ASR, spoken CTA + "CHECK OUT THE FULL STORY" end card with thumbnail, duration badge and arrow |
+| [`shorts/script_v2.txt`](shorts/script_v2.txt) | 245-word script for the second Short || [`shorts/script.txt`](shorts/script.txt) | ~273-word suspense script for the Short |
 | [`shorts/story.json`](shorts/story.json) | Vertical-composed storyboard (23 shots) |
 | [`shorts/thumb.png`](shorts/thumb.png) | The film's thumbnail used on the Short's end card |
 
