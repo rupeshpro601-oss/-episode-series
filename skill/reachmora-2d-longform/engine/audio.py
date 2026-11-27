@@ -4,7 +4,7 @@ import json, os, re, subprocess
 import numpy as np, soundfile as sf
 from scipy.signal import butter, lfilter, sosfilt
 
-SR = 48000
+SR = int(os.environ.get("RM_SR", "48000"))
 rng = np.random.default_rng(5)
 
 
@@ -76,7 +76,7 @@ MOODS = {
 
 def music_bed(L, mood, mutes):
     M = MOODS.get(mood, MOODS["mystery"]); beat = 60 / M["bpm"]; e8 = beat / 2; bar = 4 * beat
-    out = np.zeros((int((L + 3) * SR), 2)); t = 0.0; bi = 0
+    out = np.zeros((int((L + 3) * SR), 2), np.float32); t = 0.0; bi = 0
     while t < L:
         sec = (bi // 8) % 6  # arrangement: every 8 bars change texture
         root, ch = M["prog"][bi % 4]; muted = any(a - bar * .5 < t < b - .1 for a, b in mutes)
@@ -131,16 +131,19 @@ SFX = dict(pop=lambda: popfx(rng.uniform(320, 440)), thud=thud, whoosh=lambda: w
 
 
 def build(P, mood=None, music_db=-17.0, sfx_db=-9.0):
+    import gc
     from .render import setup, _G, whip_flags
     from .shots import build as build_shot
     setup(P); tl = _G["tl"]; story = _G["story"]; mood = mood or story.get("mood", "mystery")
     from .render import voice_path
     raw = subprocess.run(["ffmpeg", "-v", "error", "-i", voice_path(P), "-ac", "2", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
-    vx = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).astype(np.float64)
-    L = tl.duration; N = int(L * SR) + SR; voice = np.zeros((N, 2))
+    vx = np.frombuffer(raw, dtype=np.float32).reshape(-1, 2).astype(np.float32)
+    raw = None
+    L = tl.duration; N = int(L * SR) + SR; voice = np.zeros((N, 2), np.float32)
     for (a, b, o) in tl.voice_segments(): place(voice, vx[int(a * SR):int(b * SR)], o)
+    vx = None
     mutes = [(s["t0"], s["t1"]) for s in tl.shots if s["silent"] and s["spec"].get("kind") == "title"]
-    music = music_bed(L, mood, mutes)[:N]; sfx = np.zeros((N, 2)); whips = whip_flags(tl)
+    music = music_bed(L, mood, mutes)[:N]; sfx = np.zeros((N, 2), np.float32); whips = whip_flags(tl)
     for (a, b) in mutes: place(sfx, boom(), a, .6)
     for i, s in enumerate(tl.shots):
         if whips[i]: place(sfx, whoosh(.45), s["t1"] - .3, .45, rng.uniform(-.3, .3))
@@ -154,23 +157,30 @@ def build(P, mood=None, music_db=-17.0, sfx_db=-9.0):
                 for k in range(18): place(sfx, tick(), t + .05 + k * .07, .35, .2)
             elif name in SFX: place(sfx, SFX[name](), t, .8 if name != "thud" else 1.0, rng.uniform(-.3, .3))
         if shot.pol: place(sfx, sting(), shot.pol["t"], .5)
+        shot = None
+        if i % 8 == 7: gc.collect()
+    gc.collect()
     sfx += (lp(rng.standard_normal(N), 400) * 0.003)[:, None]
     # ---- level lock (gated RMS of the voice is the reference; the voice itself is untouched)
-    vm = np.abs(voice).mean(1); env = lp(vm, 6, 1); gate = env > np.percentile(env[env > 0], 40) * .5 if (env > 0).any() else env > 0
+    vm = np.abs(voice).mean(1); env = lp(vm, 6, 1).astype(np.float32); del vm
+    gate = env > np.percentile(env[env > 0], 40) * .5 if (env > 0).any() else env > 0
     vref = np.sqrt(np.mean(voice[gate] ** 2)) if gate.any() else .1
     mref = np.sqrt(np.mean(music[np.abs(music).mean(1) > 1e-5] ** 2)) + 1e-9
     music *= vref * 10 ** (music_db / 20) / mref
-    speech = np.clip(env / (np.percentile(env[gate], 50) + 1e-9), 0, 1) if gate.any() else np.zeros(N)
-    duck = 1 - .45 * lp(speech, 3, 1).clip(0, 1); music *= duck[:, None]
-    tt = np.arange(N) / SR; music *= np.minimum(1, tt / .4)[:, None] * np.clip((L - .2 - tt) / 1.2, 0, 1)[:, None]
+    speech = np.clip(env / (np.percentile(env[gate], 50) + 1e-9), 0, 1).astype(np.float32) if gate.any() else np.zeros(N, np.float32)
+    duck = (1 - .45 * lp(speech, 3, 1).clip(0, 1).astype(np.float32)).astype(np.float32); del env, speech; music *= duck[:, None]; del duck
+    tt = np.arange(N, dtype=np.float32) / SR
+    music *= (np.minimum(1, tt / .4) * np.clip((L - .2 - tt) / 1.2, 0, 1))[:, None]; del tt
     srms = np.sqrt(np.mean(sfx[np.abs(sfx).mean(1) > 1e-3] ** 2)) + 1e-9 if (np.abs(sfx).mean(1) > 1e-3).any() else 1.0
     sfx *= vref * 10 ** (sfx_db / 20) / srms; vpk = np.abs(voice).max() + 1e-9; spk = np.abs(sfx).max()
     if spk > .7 * vpk: sfx *= .7 * vpk / spk
-    mix = voice + music + sfx
-    os.makedirs(os.path.join(P, "work"), exist_ok=True); rawp = os.path.join(P, "work", "mix_raw.wav"); sf.write(rawp, mix[:int(L * SR)].astype(np.float32), SR)
-    for nm, x in (("voice", voice), ("music", music), ("sfx", sfx)): sf.write(os.path.join(P, "work", f"stem_{nm}.wav"), x[:int(L * SR)].astype(np.float32), SR)
+    os.makedirs(os.path.join(P, "work"), exist_ok=True)
     db = lambda x: 20 * np.log10(np.sqrt(np.mean(x[gate] ** 2)) + 1e-12)
-    print(f"levels in speech: voice {db(voice):.1f} dBFS, music {db(music) - db(voice):+.1f} dB, sfx peak {20 * np.log10(np.abs(sfx).max() / vpk + 1e-9):+.1f} dB vs voice peak")
+    lv = db(voice); lm = db(music)
+    for nm, x in (("voice", voice), ("music", music), ("sfx", sfx)): sf.write(os.path.join(P, "work", f"stem_{nm}.wav"), x[:int(L * SR)], SR)
+    music += sfx; voice += music
+    rawp = os.path.join(P, "work", "mix_raw.wav"); sf.write(rawp, voice[:int(L * SR)], SR)
+    print(f"levels in speech: voice {lv:.1f} dBFS, music {lm - lv:+.1f} dB, sfx peak {20 * np.log10(np.abs(sfx).max() / vpk + 1e-9):+.1f} dB vs voice peak")
     return rawp
 
 
