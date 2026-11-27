@@ -1,0 +1,10005 @@
+{
+ "title": "Theranos_The_Nine_Billion_Dollar_Lie",
+ "mood": "dramatic",
+ "cast": {
+  "elizabeth": {
+   "id": "elizabeth",
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#18151A",
+   "hair": "long",
+   "hair_col": "#6E4E2E"
+  },
+  "sunny": {
+   "id": "sunny",
+   "skin": "olive",
+   "outfit": "suit",
+   "color": "#23262E",
+   "tie": "#6B2737",
+   "hair": "short",
+   "hair_col": "#4A453E"
+  },
+  "tyler": {
+   "id": "tyler",
+   "skin": "light",
+   "outfit": "hoodie",
+   "color": "#4A5A6E",
+   "hair": "short",
+   "hair_col": "#C09A5E"
+  },
+  "erika": {
+   "id": "erika",
+   "skin": "tan",
+   "outfit": "dress",
+   "color": "#2E6E64",
+   "hair": "long",
+   "hair_col": "#1A1512"
+  },
+  "carreyrou": {
+   "id": "carreyrou",
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#3A3F45",
+   "tie": "#7A1F2B",
+   "hair": "short",
+   "hair_col": "#8A7A66",
+   "glasses": true
+  },
+  "shultz": {
+   "id": "shultz",
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#4E4A44",
+   "tie": "#B8B2A4",
+   "hair": "bald",
+   "glasses": true
+  },
+  "board": {
+   "id": "board",
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#565B63",
+   "tie": "#332F2A",
+   "hair": "bald"
+  },
+  "gibbons": {
+   "id": "gibbons",
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#5E5A50",
+   "hair": "short",
+   "hair_col": "#B8AF9E",
+   "glasses": true
+  },
+  "boies": {
+   "id": "boies",
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#2E2A28",
+   "tie": "#7A1F2B",
+   "hair": "bald",
+   "glasses": true
+  },
+  "billy": {
+   "id": "billy",
+   "skin": "light",
+   "outfit": "suit",
+   "color": "#6E5A44",
+   "hair": "slick",
+   "hair_col": "#4A3826"
+  },
+  "patient": {
+   "id": "patient",
+   "skin": "light",
+   "outfit": "dress",
+   "color": "#8A5A6E",
+   "hair": "long",
+   "hair_col": "#3A2A1E"
+  },
+  "prof": {
+   "id": "prof",
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#5E6258",
+   "hair": "bun",
+   "hair_col": "#8A8276",
+   "glasses": true
+  }
+ },
+ "shots": [
+  {
+   "kind": "title",
+   "text": "THE NINE BILLION DOLLAR LIE",
+   "sub": "THERANOS",
+   "hold": 2.6
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "smug",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "SELF MADE",
+     "at": "self",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    0,
+    0
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 9000000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THERANOS, 2015",
+   "icon": "moneybag",
+   "s": [
+    1,
+    1
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "tag": "WASHINGTON",
+   "s": [
+    2,
+    2
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "heart",
+     "label": "NO MORE NEEDLES",
+     "at": "needles"
+    }
+   ],
+   "s": [
+    3,
+    3
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "ONE DROP",
+     "at": "drop"
+    }
+   ],
+   "s": [
+    4,
+    4
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "teal",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": true,
+     "beats": [
+      {
+       "at": "inspiring",
+       "pose": "celebrate"
+      }
+     ]
+    },
+    {
+     "id": "elizabeth",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    5,
+    5
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "smug",
+   "lower_third": {
+    "name": "ELIZABETH HOLMES",
+    "sub": "FOUNDER, THERANOS",
+    "at": 0
+   },
+   "labels": [
+    {
+     "text": "THE NEXT JOBS?",
+     "at": "jobs",
+     "color": "lime",
+     "size": 110
+    }
+   ],
+   "s": [
+    6,
+    6
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "lower_third": {
+    "name": "ELIZABETH HOLMES",
+    "sub": "FOUNDER, THERANOS",
+    "at": 0
+   },
+   "s": [
+    7,
+    8
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "IT NEVER WORKED",
+     "at": "never",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "s": [
+    9,
+    11
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "sunny",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "s": [
+    12,
+    14
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "LABORATORY RESULTS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    15,
+    15
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    16,
+    16
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "DILUTED",
+     "at": "watered"
+    },
+    {
+     "name": "clock",
+     "label": "AFRAID SCIENTISTS",
+     "at": 0.55
+    }
+   ],
+   "s": [
+    17,
+    17
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "lower_third": {
+    "name": "A PATIENT",
+    "sub": "PHOENIX",
+    "at": 0
+   },
+   "s": [
+    18,
+    18
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "PHOENIX AZ",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 720,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "erika",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    19,
+    19
+   ],
+   "patched": true,
+   "labels": [
+    {
+     "text": "WALL STREET",
+     "at": 0.55,
+     "color": "gold",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "LAWYERS BURIED",
+     "at": 0
+    }
+   ],
+   "s": [
+    20,
+    21
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "VALUATION SILENCE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    22,
+    23
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "KIDS CONSCIENCE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    24,
+    24
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "HERE QUESTION",
+     "at": 0
+    }
+   ],
+   "s": [
+    25,
+    25
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "12 YEARS",
+     "at": "twelve"
+    }
+   ],
+   "s": [
+    26,
+    28
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "NINETEEN YEAR",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    29,
+    29
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "STORY THERANOS",
+     "at": 0
+    }
+   ],
+   "s": [
+    30,
+    31
+   ],
+   "patched": false
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER ONE",
+   "sub": "THE STUDENT",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    32,
+    32
+   ],
+   "patched": false
+  },
+  {
+   "kind": "skyline",
+   "time": "dusk",
+   "tag": "WASHINGTON, D C",
+   "s": [
+    33,
+    34
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    35,
+    35
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "RAISED STORY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    36,
+    36
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "home",
+   "time": "day",
+   "emotion": "confident",
+   "talk": true,
+   "labels": [
+    {
+     "text": "AGE NINE",
+     "at": "nine",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    37,
+    38
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "MANDARIN, AT NINE",
+     "at": "mandarin"
+    }
+   ],
+   "s": [
+    39,
+    40
+   ],
+   "patched": true
+  },
+  {
+   "kind": "walk",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "tag": "STANFORD, 2001",
+   "s": [
+    41,
+    41
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "NEEDLES",
+     "at": "needles",
+     "color": "red",
+     "size": 150
+    }
+   ],
+   "s": [
+    42,
+    43
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 900,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "tired",
+     "pose": "stressed",
+     "talk": false
+    }
+   ],
+   "s": [
+    44,
+    44
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "LATER TELL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    45,
+    45
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "old",
+   "wall": "green",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 700,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "prof",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "explain",
+     "talk": false
+    }
+   ],
+   "s": [
+    46,
+    46
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "idle",
+     "talk": true
+    },
+    {
+     "id": "prof",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "explain",
+     "talk": false,
+     "beats": [
+      {
+       "at": "impossible",
+       "emotion": "serious"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "CAN IT BE DONE?",
+     "at": "impossible",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    47,
+    47
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "prof",
+   "side": "left",
+   "set": "office",
+   "era": "old",
+   "time": "day",
+   "emotion": "serious",
+   "lower_third": {
+    "name": "PHYLLIS GARDNER",
+    "sub": "STANFORD",
+    "at": 0
+   },
+   "labels": [
+    {
+     "text": "IMPOSSIBLE",
+     "at": 0,
+     "color": "red",
+     "size": 140
+    }
+   ],
+   "s": [
+    48,
+    48
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "AMOUNT BLOOD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    49,
+    49
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "GRADE ANSWERS",
+     "at": 0
+    }
+   ],
+   "s": [
+    50,
+    51
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "MATTER EFFORT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    52,
+    53
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "HOLMES ARGUE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    54,
+    55
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "PATENT NO 1"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    56,
+    56
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "prof",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "lower_third": {
+    "name": "PHYLLIS GARDNER",
+    "sub": "STANFORD",
+    "at": 0
+   },
+   "s": [
+    57,
+    57
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "STANFORD",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "tag": "MARCH 2003",
+   "labels": [
+    {
+     "text": "AGE NINETEEN",
+     "at": "nineteen",
+     "color": "gold",
+     "size": 100
+    }
+   ],
+   "s": [
+    58,
+    58
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "REAL TIME CURES",
+     "at": "cures"
+    }
+   ],
+   "s": [
+    59,
+    59
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "prof",
+   "side": "right",
+   "set": "office",
+   "era": "old",
+   "time": "day",
+   "emotion": "worried",
+   "talk": true,
+   "labels": [
+    {
+     "text": "CRAZY.",
+     "at": "crazy",
+     "color": "red",
+     "size": 150
+    }
+   ],
+   "s": [
+    60,
+    60
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    61,
+    62
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "smug",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THERANOS",
+     "at": "theranos",
+     "color": "gold",
+     "size": 160
+    }
+   ],
+   "s": [
+    63,
+    64
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "plum",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 900,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "tired",
+     "pose": "stressed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "16 HOUR DAYS",
+     "at": "sixteen",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    65,
+    65
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "LEGEND BEGAN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    66,
+    66
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "THE SCIENCE",
+     "at": "blood"
+    }
+   ],
+   "s": [
+    67,
+    67
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "A REAL BLOOD DRAW",
+     "at": "vein"
+    }
+   ],
+   "s": [
+    68,
+    68
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    69,
+    69
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "HOSPITAL ANALYZERS",
+     "at": "analyzers"
+    }
+   ],
+   "s": [
+    70,
+    70
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "VALIDATED. TWICE.",
+     "at": "validated"
+    }
+   ],
+   "s": [
+    71,
+    71
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "prof",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THERE ENTIRE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    72,
+    72
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "COUNT PHYSICS",
+     "at": 0
+    }
+   ],
+   "s": [
+    73,
+    74
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "ONE DROP, 200 WAYS",
+     "at": "drop"
+    }
+   ],
+   "s": [
+    75,
+    75
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    76,
+    77
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "BLOOD DECAYS",
+     "at": "clots"
+    }
+   ],
+   "s": [
+    78,
+    80
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    81,
+    81
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 200,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "RUNNING HUNDRED",
+   "icon": "brain",
+   "s": [
+    82,
+    82
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "UNLIKE WATER",
+     "at": 0
+    }
+   ],
+   "s": [
+    83,
+    83
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "prof",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "labels": [
+    {
+     "text": "IMPOSSIBLE",
+     "at": "impossible",
+     "color": "red",
+     "size": 140
+    }
+   ],
+   "s": [
+    84,
+    86
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    87,
+    87
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "CULTURE TREATED",
+     "at": 0
+    }
+   ],
+   "s": [
+    88,
+    88
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    89,
+    89
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "RESEARCHERS KEPT",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    90,
+    91
+   ],
+   "patched": false
+  },
+  {
+   "kind": "crowd",
+   "count": 16,
+   "emotion": "nervous",
+   "highlight": "elizabeth",
+   "s": [
+    92,
+    92
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "THE PATCH",
+     "at": "patch"
+    }
+   ],
+   "s": [
+    93,
+    94
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    95,
+    95
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "s": [
+    96,
+    97
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHEMISTRY KEEPING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    98,
+    98
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "THE CARTRIDGE",
+     "at": "cartridge"
+    }
+   ],
+   "s": [
+    99,
+    100
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    101,
+    101
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "PAPER BEAUTIFUL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    102,
+    102
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "LEAKS. CLOGS.",
+     "at": "leaked"
+    }
+   ],
+   "s": [
+    103,
+    103
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "think",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "MOSTLY A PLAN",
+     "at": "plan",
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    104,
+    104
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "WORKING PROTOTYPES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    105,
+    105
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": true
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    106,
+    106
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    107,
+    107
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "QUESTIONS TREATED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    108,
+    108
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "ENGINEERS CLOSEST",
+     "at": 0
+    }
+   ],
+   "s": [
+    109,
+    109
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "RETAIL PARTNER",
+     "text": "SIGNED 2010"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    110,
+    110
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "HOW?",
+     "at": "how",
+     "color": "gold",
+     "size": 160
+    }
+   ],
+   "s": [
+    111,
+    111
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "SECRECY",
+     "at": "secret",
+     "color": "red",
+     "size": 140
+    }
+   ],
+   "s": [
+    112,
+    112
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    113,
+    113
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "PROMISED EXAMINE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    114,
+    114
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FROM THE LAWYERS",
+     "text": "ASK AND WE SUE"
+    }
+   ],
+   "hand": "boies",
+   "s": [
+    115,
+    115
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "NO DUE DILIGENCE",
+     "at": "diligence"
+    }
+   ],
+   "s": [
+    116,
+    116
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    117,
+    118
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "SILICON VALLEY",
+     "at": 0
+    }
+   ],
+   "s": [
+    119,
+    119
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    120,
+    120
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "MOVE FAST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    121,
+    122
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "THERANOS INVENT",
+     "at": 0
+    }
+   ],
+   "s": [
+    123,
+    124
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "PREFERENCE SHARES",
+     "text": "MONEY BACK FIRST"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    125,
+    125
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    126,
+    126
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    127,
+    127
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "shultz",
+   "side": "left",
+   "set": "board",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "NO DATA",
+     "at": "data",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    128,
+    128
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "HOLMES CONTROLLED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    129,
+    130
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_up",
+     "label": "UP AND UP",
+     "at": "valuation"
+    }
+   ],
+   "s": [
+    131,
+    131
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "2014",
+     "at": 0
+    }
+   ],
+   "s": [
+    132,
+    132
+   ],
+   "patched": false
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER TWO",
+   "sub": "THE PROMISE",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    133,
+    134
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "THE EDISON",
+     "at": "edison"
+    }
+   ],
+   "s": [
+    135,
+    136
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "ONE TINY TUBE",
+     "at": "tube"
+    }
+   ],
+   "s": [
+    137,
+    137
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "explain",
+     "talk": true
+    }
+   ],
+   "labels": [
+    {
+     "text": "MINUTES LATER",
+     "at": "minutes",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    138,
+    138
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 200,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "HUNDRED TESTS",
+   "icon": "target",
+   "s": [
+    139,
+    141
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WAITING LABS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    142,
+    143
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "A MIRACLE",
+     "at": 0
+    }
+   ],
+   "s": [
+    144,
+    144
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "DESKTOP MACHINE",
+     "at": 0
+    }
+   ],
+   "s": [
+    145,
+    145
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    146,
+    146
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "BLOOD TESTING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    147,
+    147
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "WORTH TENS",
+     "at": 0
+    }
+   ],
+   "s": [
+    148,
+    148
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "PHARMACY",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    149,
+    149
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "UNLIKE STARTUP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    150,
+    150
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "confident",
+   "s": [
+    151,
+    152
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "TOO PERFECT",
+     "at": "perfect",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    153,
+    154
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 6000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THERANOS, 2004",
+   "icon": "moneybag",
+   "s": [
+    155,
+    155
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 45000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "MORE, 2006",
+   "icon": "coins",
+   "s": [
+    156,
+    156
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 1000000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "VALUATION, 2010",
+   "icon": "chart_up",
+   "s": [
+    157,
+    157
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "2013",
+     "at": 0
+    }
+   ],
+   "s": [
+    158,
+    158
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 945000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "RAISED IN TOTAL",
+   "icon": "moneybag",
+   "s": [
+    159,
+    159
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "HOLMES MADE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    160,
+    160
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 100,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "SHARES SPECIAL",
+   "icon": "chart_up",
+   "s": [
+    161,
+    162
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 4500000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "HER STAKE, ON PAPER",
+   "icon": "moneybag",
+   "s": [
+    163,
+    164
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "NEARLY BILLION",
+     "at": 0
+    }
+   ],
+   "s": [
+    165,
+    165
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    166,
+    167
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "CAME PHARMACEUTICAL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    168,
+    168
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "PEOPLE EXPERTISE",
+     "at": 0
+    }
+   ],
+   "s": [
+    169,
+    172
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "REFUSAL INVEST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    173,
+    173
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "MONEY CAME",
+     "at": 0
+    }
+   ],
+   "s": [
+    174,
+    174
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "POWER, NOT PLASMA",
+     "at": "power",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    175,
+    175
+   ],
+   "patched": true
+  },
+  {
+   "kind": "crowd",
+   "count": 18,
+   "emotion": "happy",
+   "highlight": "elizabeth",
+   "s": [
+    176,
+    176
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER THREE",
+   "sub": "THE BOARD",
+   "hold": 2.4
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "BOARD",
+     "at": 0
+    }
+   ],
+   "s": [
+    177,
+    177
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 640,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    },
+    {
+     "id": "boies",
+     "x": 1280,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ZERO SCIENTISTS",
+     "at": "scientist",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "s": [
+    178,
+    179
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "shultz",
+   "side": "left",
+   "set": "board",
+   "time": "day",
+   "emotion": "calm",
+   "lower_third": {
+    "name": "GEORGE SHULTZ",
+    "sub": "BOARD MEMBER",
+    "at": 0
+   },
+   "s": [
+    180,
+    180
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "neutral",
+   "lower_third": {
+    "name": "HENRY KISSINGER",
+    "sub": "SECRETARY OF STATE",
+    "at": 0
+   },
+   "s": [
+    181,
+    181
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "board",
+   "time": "day",
+   "emotion": "serious",
+   "lower_third": {
+    "name": "JAMES MATTIS",
+    "sub": "FOUR STAR GENERAL",
+    "at": 0
+   },
+   "s": [
+    182,
+    182
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1160,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    183,
+    183
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "WILLIAM PERRY",
+     "at": 0
+    }
+   ],
+   "s": [
+    184,
+    184
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "neutral",
+   "lower_third": {
+    "name": "GARY ROUGHEAD",
+    "sub": "RETIRED ADMIRAL",
+    "at": 0
+   },
+   "s": [
+    185,
+    185
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    186,
+    186
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "4 MEDALS OF FREEDOM",
+     "at": "medals"
+    }
+   ],
+   "s": [
+    187,
+    187
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "tag": "WASHINGTON",
+   "s": [
+    188,
+    188
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "ACCIDENT DESIGN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "lower_third": {
+    "name": "THE BOARD",
+    "sub": "WASHINGTON",
+    "at": 0
+   },
+   "s": [
+    189,
+    191
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "BOARD LEGENDS",
+     "at": 0
+    }
+   ],
+   "s": [
+    192,
+    192
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ELIZABETH HOLMES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    193,
+    193
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "OLDER STATESMEN",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    194,
+    194
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "think",
+   "s": [
+    195,
+    196
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    197,
+    197
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "FAMOUS INVESTORS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    198,
+    198
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 150000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THE WALMART FAMILY",
+   "icon": "moneybag",
+   "s": [
+    199,
+    199
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 121000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "RUPERT MURDOCH",
+   "icon": "moneybag",
+   "s": [
+    200,
+    200
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 100000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THE DeVOS FAMILY",
+   "icon": "moneybag",
+   "s": [
+    201,
+    201
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "FOUNDERS ORACLE",
+     "at": 0
+    }
+   ],
+   "s": [
+    202,
+    202
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "THE WALL STREET JOURNAL",
+     "text": "OWNED BY AN INVESTOR"
+    }
+   ],
+   "hand": "carreyrou",
+   "s": [
+    203,
+    203
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SAME NEWSPAPER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    204,
+    204
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "talk": true,
+   "labels": [
+    {
+     "text": "NEVER SAW IT WORK",
+     "at": "never",
+     "color": "red",
+     "size": 100
+    }
+   ],
+   "s": [
+    205,
+    205
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "elizabeth",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    206,
+    206
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 600000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THE BOARD'S LOSS",
+   "icon": "chart_down",
+   "s": [
+    207,
+    207
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "2013",
+     "at": 0
+    }
+   ],
+   "s": [
+    208,
+    208
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "TWO GIANT DEALS",
+     "at": "deals"
+    }
+   ],
+   "s": [
+    209,
+    209
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER FOUR",
+   "sub": "THE DEALS",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "DEALS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    210,
+    210
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "WALGREENS",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "tag": "2013",
+   "s": [
+    211,
+    211
+   ],
+   "patched": true
+  },
+  {
+   "kind": "walk",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    212,
+    212
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "SAFEWAY",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    213,
+    213
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "PROJECT T REX",
+     "at": "dinosaur"
+    }
+   ],
+   "s": [
+    214,
+    214
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 350000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "SAFEWAY RENOVATION",
+   "icon": "house",
+   "s": [
+    215,
+    215
+   ],
+   "patched": true,
+   "compare": {
+    "text": "SAFEWAY SPENT",
+    "icon": "moneybag",
+    "at": 0.5
+   }
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THINK PRESSURE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    216,
+    216
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "smug",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "A BLACK BOX",
+     "at": "box",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "s": [
+    217,
+    217
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "INSIDE SECRET",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    218,
+    218
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "gibbons",
+   "side": "left",
+   "set": "office",
+   "era": "modern",
+   "time": "night",
+   "emotion": "worried",
+   "talk": true,
+   "lower_third": {
+    "name": "IAN GIBBONS",
+    "sub": "SENIOR SCIENTIST",
+    "at": 0
+   },
+   "s": [
+    219,
+    220
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "HANDLE BEST",
+     "at": 0
+    }
+   ],
+   "s": [
+    221,
+    221
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "SAME BLOOD, 2 ANSWERS",
+     "at": "answers"
+    }
+   ],
+   "s": [
+    222,
+    222
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THERANOS SOMETHING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    223,
+    223
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "SIEMENS MACHINES",
+     "at": "siemens"
+    }
+   ],
+   "s": [
+    224,
+    224
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PATIENT GAVE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    225,
+    225
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "PATIENTS BELIEVED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    226,
+    226
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "DILUTED",
+     "at": "watered"
+    }
+   ],
+   "s": [
+    227,
+    227
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    228,
+    228
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "N D A"
+    }
+   ],
+   "hand": "sunny",
+   "s": [
+    229,
+    230
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "night",
+   "chars": [
+    {
+     "id": "prof",
+     "x": 800,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false,
+     "exit": "right"
+    },
+    {
+     "id": "board",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "angry",
+     "pose": "point",
+     "talk": false
+    }
+   ],
+   "s": [
+    231,
+    231
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "angry",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WATCHED",
+     "at": "watched",
+     "color": "red",
+     "size": 140
+    }
+   ],
+   "s": [
+    232,
+    232
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "MANAGERS READ",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    233,
+    234
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "EMPLOYEES EVEN",
+     "at": 0
+    }
+   ],
+   "s": [
+    235,
+    235
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "gibbons",
+   "side": "right",
+   "set": "office",
+   "era": "modern",
+   "time": "day",
+   "emotion": "calm",
+   "pose": "present",
+   "s": [
+    236,
+    236
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "gibbons",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    237,
+    237
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FROM THERANOS",
+     "text": "SEND US HIS FILES"
+    }
+   ],
+   "hand": "boies",
+   "s": [
+    238,
+    239
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "MEET OTHER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    240,
+    240
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "sunny",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "lower_third": {
+    "name": "SUNNY BALWANI",
+    "sub": "PRESIDENT, THERANOS",
+    "at": 0
+   },
+   "s": [
+    241,
+    241
+   ],
+   "patched": true
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "CALIFORNIA"
+    },
+    {
+     "name": "BEIJING"
+    }
+   ],
+   "vehicle": "plane",
+   "s": [
+    242,
+    242
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    },
+    {
+     "id": "sunny",
+     "x": 1180,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "idle",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "HER: 18",
+     "at": "eighteen",
+     "color": "cream",
+     "size": 90
+    },
+    {
+     "text": "HIM: 37",
+     "at": "thirty",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    243,
+    244
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 780,
+     "s": 1.0,
+     "face": 0.6,
+     "emotion": "neutral",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "sunny",
+     "x": 1140,
+     "s": 1.0,
+     "face": -0.6,
+     "emotion": "neutral",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    245,
+    245
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "DECADE RELATIONSHIP",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    246,
+    246
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "plum",
+   "time": "day",
+   "chars": [
+    {
+     "id": "sunny",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false,
+     "enter": "left"
+    }
+   ],
+   "s": [
+    247,
+    247
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "sunny",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "angry",
+   "labels": [
+    {
+     "text": "THE ENFORCER",
+     "at": "enforcer",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    248,
+    249
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    250,
+    250
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "TARGETS",
+     "text": "HIS NUMBERS"
+    }
+   ],
+   "hand": "sunny",
+   "s": [
+    251,
+    252
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "NUMBERS COME",
+     "at": 0
+    }
+   ],
+   "s": [
+    253,
+    253
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "TRIAL HOLMES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    254,
+    254
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "LAWYERS CALLED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    255,
+    255
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "JURY NEVER",
+     "at": 0
+    }
+   ],
+   "s": [
+    256,
+    257
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    258,
+    258
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": 0.4,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    },
+    {
+     "id": "sunny",
+     "x": 1160,
+     "s": 1.0,
+     "face": -0.4,
+     "emotion": "serious",
+     "pose": "idle",
+     "talk": false
+    }
+   ],
+   "s": [
+    259,
+    259
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "sunny",
+     "x": 960,
+     "s": 0.95,
+     "face": -0.2,
+     "emotion": "angry",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE SHIP",
+     "at": "ship",
+     "color": "red",
+     "size": 150
+    }
+   ],
+   "s": [
+    260,
+    260
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "SOFTWARE EXECUTIVE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    261,
+    261
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "night",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 800,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "tired",
+     "pose": "stressed",
+     "talk": false
+    },
+    {
+     "id": "erika",
+     "x": 1160,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "tired",
+     "pose": "stressed",
+     "talk": false
+    }
+   ],
+   "s": [
+    262,
+    263
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "SCIENTISTS DISAGREED",
+     "at": 0
+    }
+   ],
+   "s": [
+    264,
+    266
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "night",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 800,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false,
+     "exit": "right"
+    },
+    {
+     "id": "board",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "point",
+     "talk": false
+    }
+   ],
+   "s": [
+    267,
+    268
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EMPLOYEES RESIGNED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    269,
+    270
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "text": "FILED. WATCHED."
+    }
+   ],
+   "hand": "board",
+   "s": [
+    271,
+    272
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    273,
+    273
+   ],
+   "patched": false
+  },
+  {
+   "kind": "crowd",
+   "count": 20,
+   "emotion": "happy",
+   "highlight": "elizabeth",
+   "s": [
+    274,
+    274
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "MANY EMPLOYEES",
+     "at": 0
+    }
+   ],
+   "s": [
+    275,
+    275
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "UNCOMFORTABLE PART",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    276,
+    277
+   ],
+   "patched": false
+  },
+  {
+   "kind": "crowd",
+   "count": 20,
+   "emotion": "nervous",
+   "s": [
+    278,
+    278
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "SOME THOSE",
+     "at": 0
+    }
+   ],
+   "s": [
+    279,
+    279
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    280,
+    280
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "tyler",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "pose": "present",
+   "s": [
+    281,
+    281
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER FIVE",
+   "sub": "THE PERFORMANCE",
+   "hold": 2.4
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "PERFORMANCES",
+     "at": 0
+    }
+   ],
+   "s": [
+    282,
+    282
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "IT NEVER WORKED",
+     "at": "never",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "s": [
+    283,
+    283
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    284,
+    284
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "confident",
+   "pose": "present",
+   "labels": [
+    {
+     "text": "THE PERFORMANCE",
+     "at": "performance",
+     "color": "gold",
+     "size": 110
+    }
+   ],
+   "s": [
+    285,
+    286
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    287,
+    288
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "NURSE DRAW",
+     "at": 0
+    }
+   ],
+   "s": [
+    289,
+    289
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "NORMAL NEEDLE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    290,
+    290
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false,
+     "exit": "right"
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    291,
+    291
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "RESULTS",
+     "text": "PERFECT NUMBERS"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    292,
+    292
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    293,
+    293
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "BELIEVED JUST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    294,
+    294
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "sunny",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "talk": true,
+   "labels": [
+    {
+     "text": "THE EXCUSE",
+     "at": "clotted",
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    295,
+    296
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "label": "2015",
+     "at": 0
+    }
+   ],
+   "s": [
+    297,
+    297
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "SHOWN ROOM",
+     "at": 0
+    }
+   ],
+   "s": [
+    298,
+    299
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 1,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "FDA CLEARED TESTS",
+   "icon": "book",
+   "s": [
+    300,
+    301
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 200,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "HUNDRED PROMISED",
+   "icon": "coins",
+   "s": [
+    302,
+    304
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "FORTUNE",
+     "text": "THIS CEO IS OUT FOR BLOOD"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    305,
+    307
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "TIME 100",
+     "at": "hundred"
+    }
+   ],
+   "s": [
+    308,
+    308
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "THE TURTLENECK",
+     "at": "turtleneck",
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    309,
+    309
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "neutral",
+   "talk": true,
+   "labels": [
+    {
+     "text": "THE BARITONE",
+     "at": "voice",
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    310,
+    310
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    311,
+    311
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "STAGE BARITONE",
+     "at": 0
+    }
+   ],
+   "s": [
+    312,
+    312
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "idle",
+     "talk": true
+    },
+    {
+     "id": "elizabeth",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    313,
+    313
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "confident",
+   "talk": true,
+   "labels": [
+    {
+     "text": "CRAZY. FIGHT. WIN.",
+     "at": "crazy",
+     "color": "gold",
+     "size": 100
+    }
+   ],
+   "s": [
+    314,
+    314
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "INVESTORS HEARD",
+     "at": 0
+    }
+   ],
+   "s": [
+    315,
+    315
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 945000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "CHECKS SIGNED",
+   "icon": "moneybag",
+   "s": [
+    316,
+    316
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    317,
+    317
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "EVERY TIME",
+     "at": 0
+    }
+   ],
+   "s": [
+    318,
+    319
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    320,
+    321
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "THEY'RE THREATENED",
+     "at": 0,
+     "color": "red",
+     "size": 90
+    }
+   ],
+   "s": [
+    322,
+    322
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "ESTABLISHMENT DOUBTS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    323,
+    323
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "PEOPLE KNEW",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    324,
+    324
+   ],
+   "patched": false
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER SIX",
+   "sub": "THE PATIENTS",
+   "hold": 2.4
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "heart",
+     "label": "PATIENTS",
+     "at": 0
+    }
+   ],
+   "s": [
+    325,
+    325
+   ],
+   "patched": false
+  },
+  {
+   "kind": "skyline",
+   "time": "day",
+   "tag": "PHOENIX, 2014",
+   "s": [
+    326,
+    326
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WALL STREET",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    327,
+    327
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "left",
+   "set": "home",
+   "time": "day",
+   "emotion": "shocked",
+   "lower_third": {
+    "name": "A PATIENT",
+    "sub": "PHOENIX",
+    "at": 0
+   },
+   "labels": [
+    {
+     "text": "NOT TRUE",
+     "at": "not",
+     "color": "red",
+     "size": 120
+    }
+   ],
+   "s": [
+    328,
+    331
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "stressed",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "2X ERROR",
+     "at": "doubled",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    332,
+    333
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "ERROR LATER",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    334,
+    334
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "SOME RESULTS",
+     "at": 0
+    }
+   ],
+   "s": [
+    335,
+    335
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "OTHER PATIENTS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    336,
+    336
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "sad",
+   "labels": [
+    {
+     "text": "NO PHONE CALL",
+     "at": "phone",
+     "color": "red",
+     "size": 110
+    }
+   ],
+   "s": [
+    337,
+    337
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "ONLY FOUND",
+     "at": 0
+    }
+   ],
+   "s": [
+    338,
+    338
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    339,
+    339
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "SOME TOLD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    340,
+    340
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "chart_down",
+     "label": "NEVER VALIDATED",
+     "at": "validated"
+    }
+   ],
+   "s": [
+    341,
+    341
+   ],
+   "patched": true
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "time": "night",
+   "chart": {
+    "type": "line",
+    "values": [
+     100,
+     100,
+     40,
+     100,
+     60,
+     100,
+     35
+    ],
+    "labels": [
+     "QC",
+     "QC",
+     "FAIL",
+     "QC",
+     "FAIL",
+     "QC",
+     "FAIL"
+    ],
+    "title": "QUALITY CONTROL",
+    "trend": "down",
+    "at": 0
+   },
+   "who": "gibbons",
+   "s": [
+    342,
+    342
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    343,
+    344
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "JEOPARDY",
+    "at": 0
+   },
+   "s": [
+    345,
+    346
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "PEOPLE MAKING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    347,
+    347
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "PEOPLE SYSTEM",
+     "at": 0
+    }
+   ],
+   "s": [
+    348,
+    349
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "ROUTINE",
+     "at": "routine"
+    }
+   ],
+   "s": [
+    350,
+    350
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "talk": true,
+   "s": [
+    351,
+    352
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "INSIDE YOUNG",
+     "at": 0
+    }
+   ],
+   "s": [
+    353,
+    353
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    354,
+    354
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "THERANOS TESTS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    355,
+    355
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "REAL LABORATORIES",
+     "at": 0
+    }
+   ],
+   "s": [
+    356,
+    356
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THERANOS REFUSED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    357,
+    359
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "EVEN DIRECTORS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    360,
+    360
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "STRANGER ASKED",
+     "at": 0
+    }
+   ],
+   "s": [
+    361,
+    361
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    362,
+    362
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "WATCHED COLLEAGUES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    363,
+    364
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "EVERY WEEK",
+     "at": 0
+    }
+   ],
+   "s": [
+    365,
+    365
+   ],
+   "patched": false
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER SEVEN",
+   "sub": "THE WHISTLEBLOWERS",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHISTLEBLOWERS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    366,
+    366
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "erika",
+   "side": "left",
+   "set": "office",
+   "era": "modern",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "present",
+   "lower_third": {
+    "name": "ERIKA CHEUNG",
+    "sub": "WHISTLEBLOWER",
+    "at": 0
+   },
+   "s": [
+    367,
+    367
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "heart",
+     "label": "SHE BELIEVED",
+     "at": "believed"
+    }
+   ],
+   "s": [
+    368,
+    369
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "FAILED. AGAIN.",
+     "at": "fail"
+    }
+   ],
+   "s": [
+    370,
+    370
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "SAME ANSWER TWICE",
+     "at": "twice"
+    }
+   ],
+   "s": [
+    371,
+    372
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "erika",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "talk": true,
+   "s": [
+    373,
+    375
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "erika",
+   "side": "left",
+   "set": "office",
+   "era": "modern",
+   "time": "night",
+   "emotion": "sad",
+   "labels": [
+    {
+     "text": "YOU'RE THE PROBLEM",
+     "at": "problem",
+     "color": "red",
+     "size": 90
+    }
+   ],
+   "s": [
+    376,
+    378
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "WATCHED RESULTS",
+     "at": 0
+    }
+   ],
+   "s": [
+    379,
+    379
+   ],
+   "patched": false
+  },
+  {
+   "kind": "walk",
+   "chars": [
+    {
+     "id": "erika",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    380,
+    380
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "tyler",
+   "side": "right",
+   "set": "office",
+   "era": "modern",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "lower_third": {
+    "name": "TYLER SHULTZ",
+    "sub": "WHISTLEBLOWER",
+    "at": 0
+   },
+   "labels": [
+    {
+     "text": "AGE 23",
+     "at": "twenty",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    381,
+    381
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "JOINED BELIEVED",
+     "at": 0
+    }
+   ],
+   "s": [
+    382,
+    382
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "THE DATA",
+     "text": "EDITED"
+    }
+   ],
+   "hand": "tyler",
+   "s": [
+    383,
+    383
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "phone",
+     "messages": [
+      "THE RESULTS ARE WRONG",
+      "YOU SHOULD KNOW"
+     ]
+    }
+   ],
+   "hand": "tyler",
+   "s": [
+    384,
+    384
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "boies",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "pose": "present",
+   "lower_third": {
+    "name": "DAVID BOIES",
+    "sub": "THE LAWYER",
+    "at": 0
+   },
+   "s": [
+    385,
+    386
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "THE FEARED LAWYER",
+     "at": "microsoft"
+    },
+    {
+     "name": "book",
+     "label": "CASE DECIDED",
+     "at": 0.55
+    }
+   ],
+   "s": [
+    387,
+    387
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "MESSAGE CLEAR",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    388,
+    388
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "boies",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "angry",
+   "labels": [
+    {
+     "text": "WE WILL BURY YOU",
+     "at": "bury",
+     "color": "red",
+     "size": 100
+    }
+   ],
+   "s": [
+    389,
+    389
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "GRANDFATHER SIDED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "lower_third": {
+    "name": "TYLER SHULTZ",
+    "sub": "WHISTLEBLOWER",
+    "at": 0
+   },
+   "s": [
+    390,
+    390
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": true
+    },
+    {
+     "id": "tyler",
+     "x": 1240,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    391,
+    391
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 400000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "TYLER'S LEGAL FEES",
+   "icon": "moneybag",
+   "s": [
+    392,
+    393
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 700,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "boies",
+     "x": 1200,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "angry",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "s": [
+    394,
+    394
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "STOP SIGNED",
+     "at": 0
+    }
+   ],
+   "s": [
+    395,
+    396
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "THE THREAD",
+     "at": "thread"
+    }
+   ],
+   "s": [
+    397,
+    397
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER EIGHT",
+   "sub": "THE REPORTER",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    398,
+    398
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "carreyrou",
+   "side": "right",
+   "set": "office",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "lower_third": {
+    "name": "JOHN CARREYROU",
+    "sub": "THE WALL STREET JOURNAL",
+    "at": 0
+   },
+   "s": [
+    399,
+    401
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "phone",
+     "label": "THE TIP",
+     "at": "tip"
+    }
+   ],
+   "s": [
+    402,
+    402
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "prof",
+   "side": "left",
+   "set": "void",
+   "time": "day",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "A PATHOLOGIST",
+     "at": 0,
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    403,
+    403
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THEN DIRECTOR",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    404,
+    404
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "gibbons",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "worried",
+   "talk": true,
+   "labels": [
+    {
+     "text": "MAKING A BET",
+     "at": "bet",
+     "color": "red",
+     "size": 110
+    }
+   ],
+   "s": [
+    405,
+    406
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "sunny",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "angry",
+     "pose": "point",
+     "talk": false
+    },
+    {
+     "id": "boies",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "s": [
+    407,
+    407
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "TO THE JOURNAL",
+     "text": "DO NOT PUBLISH"
+    }
+   ],
+   "hand": "boies",
+   "s": [
+    408,
+    410
+   ],
+   "patched": true
+  },
+  {
+   "kind": "walk",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 960,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "time": "night",
+   "s": [
+    411,
+    411
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "EVEN CONTACTED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    412,
+    412
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "carreyrou",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "PRESSURE CARREYROU",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "lower_third": {
+    "name": "JOHN CARREYROU",
+    "sub": "THE WALL STREET JOURNAL",
+    "at": 0
+   },
+   "s": [
+    413,
+    414
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "EVERY CONVERSATION",
+     "at": 0
+    }
+   ],
+   "s": [
+    415,
+    415
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    416,
+    416
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "labels": [
+    {
+     "text": "CHILLING PRESSURE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    417,
+    417
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 21000100,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "OWNER NEWSPAPER",
+   "icon": "moneybag",
+   "s": [
+    418,
+    418
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "left",
+   "set": "office",
+   "era": "old",
+   "time": "day",
+   "emotion": "neutral",
+   "talk": true,
+   "lower_third": {
+    "name": "RUPERT MURDOCH",
+    "sub": "OWNER, THE JOURNAL",
+    "at": 0
+   },
+   "s": [
+    419,
+    419
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "carreyrou",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "calm",
+   "labels": [
+    {
+     "text": "NO INTERFERENCE",
+     "at": "never",
+     "color": "lime",
+     "size": 100
+    }
+   ],
+   "s": [
+    420,
+    420
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "moneybag",
+     "label": "LATER PAPER",
+     "at": 0
+    }
+   ],
+   "s": [
+    421,
+    421
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$121M FOR $1",
+     "at": "dollar",
+     "color": "gold",
+     "size": 120
+    }
+   ],
+   "s": [
+    422,
+    422
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "THE WALL STREET JOURNAL",
+     "text": "THERANOS HAS STRUGGLED WITH ITS BLOOD TEST TECHNOLOGY"
+    }
+   ],
+   "hand": "carreyrou",
+   "s": [
+    423,
+    423
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "confident",
+   "talk": true,
+   "labels": [
+    {
+     "text": "CRAZY. FIGHT. WIN.",
+     "at": "crazy",
+     "color": "gold",
+     "size": 100
+    }
+   ],
+   "s": [
+    424,
+    424
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "s": [
+    425,
+    425
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    426,
+    426
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "INSIDE MANAGERS",
+     "at": 0
+    }
+   ],
+   "s": [
+    427,
+    427
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    428,
+    430
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "STORY TWO. STORY THREE.",
+     "at": "second"
+    }
+   ],
+   "s": [
+    431,
+    433
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "UNRAVELING",
+     "at": "thread"
+    }
+   ],
+   "s": [
+    434,
+    434
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "CRACKED",
+    "at": 0
+   },
+   "s": [
+    435,
+    435
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "THE SAFEGUARDS",
+     "at": 0
+    }
+   ],
+   "s": [
+    436,
+    436
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    437,
+    438
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "FEDERAL INSPECTORS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    439,
+    439
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "brain",
+     "label": "PROFICIENCY PROGRAMS",
+     "at": 0
+    }
+   ],
+   "s": [
+    440,
+    440
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "CERTIFIED",
+     "text": "ON PAPER"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    441,
+    443
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    444,
+    445
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "smug",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE GRAY ZONE",
+     "at": "gray",
+     "color": "red",
+     "size": 110
+    }
+   ],
+   "s": [
+    446,
+    446
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "USED CERTIFICATION",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    447,
+    447
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "THE SAMPLE TEST",
+     "at": "proficiency"
+    }
+   ],
+   "s": [
+    448,
+    448
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "SYSTEM FAIL",
+     "at": 0
+    }
+   ],
+   "s": [
+    449,
+    449
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "gibbons",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "sad",
+   "labels": [
+    {
+     "text": "THE GAP",
+     "at": "gap",
+     "color": "red",
+     "size": 140
+    }
+   ],
+   "s": [
+    450,
+    450
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "carreyrou",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "s": [
+    451,
+    451
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE FEDS",
+     "at": "agents",
+     "color": "red",
+     "size": 140
+    }
+   ],
+   "s": [
+    452,
+    452
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "green",
+   "time": "day",
+   "chars": [
+    {
+     "id": "board",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false,
+     "enter": "left"
+    },
+    {
+     "id": "sunny",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "tag": "NEWARK, CA",
+   "s": [
+    453,
+    454
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "FAMOUS DEVICE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    455,
+    455
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "REQUESTED",
+     "text": "MISSING"
+    }
+   ],
+   "stamp": {
+    "text": "MISSING",
+    "at": "missing"
+   },
+   "s": [
+    456,
+    457
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "day",
+   "chars": [
+    {
+     "id": "gibbons",
+     "x": 800,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "idle",
+     "talk": false,
+     "exit": "right"
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    458,
+    458
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "CRIMINAL CASE",
+     "at": "criminal"
+    }
+   ],
+   "s": [
+    459,
+    459
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": true
+    },
+    {
+     "id": "board",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    460,
+    460
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "erika",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "talk": true,
+   "s": [
+    461,
+    461
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "idle",
+     "talk": false
+    }
+   ],
+   "s": [
+    462,
+    463
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "REPORTS MACHINES",
+     "at": 0
+    }
+   ],
+   "s": [
+    464,
+    464
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "INDICTMENTS",
+     "text": "TWO DEFENDANTS"
+    }
+   ],
+   "stamp": {
+    "text": "INDICTED",
+    "at": "indictments"
+   },
+   "s": [
+    465,
+    466
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    467,
+    467
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER NINE",
+   "sub": "THE COLLAPSE",
+   "hold": 2.4
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "COLLAPSE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    468,
+    468
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "IT BEGINS",
+     "at": "checks"
+    }
+   ],
+   "s": [
+    469,
+    469
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FROM C M S",
+     "text": "IMMEDIATE JEOPARDY"
+    }
+   ],
+   "stamp": {
+    "text": "JEOPARDY",
+    "at": "jeopardy"
+   },
+   "s": [
+    470,
+    470
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "stressed",
+     "talk": false
+    },
+    {
+     "id": "sunny",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "stressed",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "BANNED",
+    "at": "banned"
+   },
+   "s": [
+    471,
+    471
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 31000,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "REPORTS VOIDED",
+   "icon": "warning",
+   "s": [
+    472,
+    472
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "WALGREENS",
+     "text": "TERMINATED"
+    }
+   ],
+   "stamp": {
+    "text": "OVER",
+    "at": "suspended"
+   },
+   "s": [
+    473,
+    473
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "SAFEWAY",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    474,
+    474
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 50000300,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THREE HUNDRED",
+   "icon": "moneybag",
+   "s": [
+    475,
+    475
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 800000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THE NEW VALUATION",
+   "icon": "chart_down",
+   "s": [
+    476,
+    476
+   ],
+   "patched": true
+  },
+  {
+   "kind": "chart",
+   "board": "white",
+   "time": "night",
+   "chart": {
+    "type": "bar",
+    "values": [
+     4500,
+     0
+    ],
+    "labels": [
+     "2015",
+     "2018"
+    ],
+    "title": "FORBES: NET WORTH",
+    "unit": "$M",
+    "trend": "down",
+    "at": 0
+   },
+   "s": [
+    477,
+    477
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "FROM THE S E C",
+     "text": "MASSIVE FRAUD"
+    }
+   ],
+   "stamp": {
+    "text": "FRAUD",
+    "at": "fraud"
+   },
+   "s": [
+    478,
+    478
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 500000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THE SEC SETTLEMENT",
+   "icon": "coins",
+   "s": [
+    479,
+    479
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "DISSOLVED",
+    "at": 0
+   },
+   "s": [
+    480,
+    480
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "sad",
+   "s": [
+    481,
+    481
+   ],
+   "patched": true
+  },
+  {
+   "kind": "crowd",
+   "count": 22,
+   "emotion": "sad",
+   "highlight": "tyler",
+   "s": [
+    482,
+    483
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "nervous",
+   "labels": [
+    {
+     "text": "SOME SIGNED",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    484,
+    484
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "board",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    485,
+    485
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 600000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "GONE",
+   "icon": "chart_down",
+   "s": [
+    486,
+    488
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER TEN",
+   "sub": "THE TRIAL",
+   "hold": 2.4
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "TRIAL",
+     "at": 0
+    }
+   ],
+   "s": [
+    489,
+    489
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "INDICTMENT",
+     "text": "HOLMES AND BALWANI CHARGED"
+    }
+   ],
+   "hand": "carreyrou",
+   "s": [
+    490,
+    490
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    491,
+    491
+   ],
+   "patched": false
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "BEIJING"
+    },
+    {
+     "name": "CALIFORNIA"
+    }
+   ],
+   "vehicle": "plane",
+   "s": [
+    492,
+    492
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    493,
+    493
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "grey",
+   "time": "day",
+   "chars": [
+    {
+     "id": "sunny",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "angry",
+     "pose": "point",
+     "talk": true
+    },
+    {
+     "id": "gibbons",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "stressed",
+     "talk": false
+    }
+   ],
+   "s": [
+    494,
+    494
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "TRIAL DEFENSE",
+     "at": 0
+    }
+   ],
+   "s": [
+    495,
+    495
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "sad",
+   "s": [
+    496,
+    496
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "serious",
+   "talk": true,
+   "labels": [
+    {
+     "text": "A DECADE OF FRAUD",
+     "at": "decade",
+     "color": "red",
+     "size": 90
+    }
+   ],
+   "s": [
+    497,
+    497
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 12,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "COUNTS vs BALWANI",
+   "icon": "lock",
+   "s": [
+    498,
+    498
+   ],
+   "patched": true
+  },
+  {
+   "kind": "crowd",
+   "count": 14,
+   "emotion": "neutral",
+   "s": [
+    499,
+    499
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "heart",
+     "label": "A CHILD, MID TRIAL",
+     "at": "child"
+    }
+   ],
+   "s": [
+    500,
+    500
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "sad",
+   "talk": true,
+   "s": [
+    501,
+    502
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "serious",
+   "talk": true,
+   "lower_third": {
+    "name": "THE SAFEWAY CEO",
+    "sub": "$350,000,000",
+    "at": 0
+   },
+   "s": [
+    503,
+    503
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "gibbons",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "talk": true,
+   "labels": [
+    {
+     "text": "NOT FOR THEIR OWN KIDS",
+     "at": "families",
+     "color": "red",
+     "size": 90
+    }
+   ],
+   "s": [
+    504,
+    504
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "neutral",
+   "pose": "present",
+   "talk": true,
+   "s": [
+    505,
+    505
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 20,
+    "prefix": "",
+    "suffix": "+",
+    "short": true,
+    "at": 0
+   },
+   "caption": "HOURS ON THE STAND",
+   "icon": "clock",
+   "s": [
+    506,
+    506
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 760,
+     "s": 1.0,
+     "face": 0.4,
+     "emotion": "worried",
+     "pose": "point",
+     "talk": true
+    },
+    {
+     "id": "sunny",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.4,
+     "emotion": "angry",
+     "pose": "arms_crossed",
+     "talk": false
+    }
+   ],
+   "s": [
+    507,
+    508
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "SAID NEVER",
+     "at": 0
+    }
+   ],
+   "s": [
+    509,
+    509
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "TESTS THAT WORKED",
+     "text": "ONE"
+    }
+   ],
+   "hand": "board",
+   "s": [
+    510,
+    511
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "nervous",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE BARITONE",
+     "at": "deep",
+     "color": "cream",
+     "size": 100
+    },
+    {
+     "text": "HER REAL VOICE",
+     "at": "natural",
+     "color": "lime",
+     "size": 100
+    }
+   ],
+   "s": [
+    512,
+    512
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "day",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "JURORS HEARD",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    513,
+    513
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SAME PERSON",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    514,
+    514
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "VOICES WHOLE",
+     "at": 0
+    }
+   ],
+   "s": [
+    515,
+    515
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "GUILTY: 4",
+     "at": "guilty",
+     "color": "red",
+     "size": 110
+    },
+    {
+     "text": "NOT GUILTY: 4",
+     "at": "guilty",
+     "color": "lime",
+     "size": 90
+    },
+    {
+     "text": "HUNG: 3",
+     "at": "deadlocked",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    516,
+    516
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "GUILTY DEFRAUDING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    517,
+    519
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "board",
+   "time": "day",
+   "emotion": "shocked",
+   "s": [
+    520,
+    520
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "erika",
+   "side": "right",
+   "set": "board",
+   "time": "day",
+   "emotion": "sad",
+   "talk": true,
+   "s": [
+    521,
+    521
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "tyler",
+   "side": "left",
+   "set": "board",
+   "time": "day",
+   "emotion": "serious",
+   "talk": true,
+   "s": [
+    522,
+    522
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "THE FINAL DAYS",
+     "text": "DESTROYED"
+    }
+   ],
+   "stamp": {
+    "text": "DESTROYED",
+    "at": "destroying"
+   },
+   "s": [
+    523,
+    523
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 135,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "MONTHS IN PRISON",
+   "icon": "lock",
+   "s": [
+    524,
+    525
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "BALWANI: 12 YEARS, 11 MONTHS",
+     "at": "twelve"
+    }
+   ],
+   "s": [
+    526,
+    526
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 452000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "RESTITUTION",
+   "icon": "moneybag",
+   "s": [
+    527,
+    527
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "money",
+     "label": "EXHIBITS TOLD",
+     "at": 0
+    }
+   ],
+   "s": [
+    528,
+    528
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "INTERNAL MESSAGES",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    529,
+    529
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "labels": [
+    {
+     "text": "SPREADSHEETS FAILING",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    530,
+    530
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 200,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "PROMISE HUNDRED",
+   "icon": "target",
+   "s": [
+    531,
+    531
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "text": "THE EVIDENCE FOLDER"
+    }
+   ],
+   "hand": "carreyrou",
+   "s": [
+    532,
+    532
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHOLE STORY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    533,
+    534
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 9000000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "THE VALUATION",
+   "icon": "moneybag",
+   "s": [
+    535,
+    535
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 945000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "RAISED",
+   "icon": "moneybag",
+   "s": [
+    536,
+    536
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$4.5B TO ZERO",
+     "at": "zero",
+     "color": "red",
+     "size": 130
+    }
+   ],
+   "s": [
+    537,
+    537
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "200 PROMISED. 1 APPROVED.",
+     "at": "promised"
+    }
+   ],
+   "s": [
+    538,
+    539
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 31000,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "REPORTS VOIDED",
+   "icon": "warning",
+   "s": [
+    540,
+    540
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "SAFEWAY",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "patient",
+     "x": 960,
+     "s": 0.8,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "$350,000,000",
+     "at": "hundred",
+     "color": "red",
+     "size": 110
+    }
+   ],
+   "s": [
+    541,
+    541
+   ],
+   "patched": true
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 452000000,
+    "prefix": "$",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "OWED",
+   "icon": "moneybag",
+   "s": [
+    542,
+    542
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "HER: 135 MONTHS",
+     "at": "hundred"
+    }
+   ],
+   "s": [
+    543,
+    543
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "lock",
+     "label": "HIM: 12 YEARS, 11 MONTHS",
+     "at": "twelve"
+    }
+   ],
+   "s": [
+    544,
+    544
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "board",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "worried",
+   "s": [
+    545,
+    545
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "12 YEARS",
+     "at": "twelve"
+    }
+   ],
+   "s": [
+    546,
+    546
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "CHAPTER ELEVEN",
+   "sub": "THE SENTENCE",
+   "hold": 2.4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SENTENCE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    547,
+    547
+   ],
+   "patched": false
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "CALIFORNIA"
+    },
+    {
+     "name": "BRYAN, TEXAS"
+    }
+   ],
+   "vehicle": "car",
+   "tag": "FPC BRYAN, TEXAS",
+   "s": [
+    548,
+    548
+   ],
+   "patched": true
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "photo",
+     "text": "INMATE 24965-118"
+    }
+   ],
+   "hand": "elizabeth",
+   "s": [
+    549,
+    549
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "board",
+   "time": "day",
+   "chars": [
+    {
+     "id": "boies",
+     "x": 700,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "board",
+     "x": 1220,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    550,
+    551
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "STORY STOP",
+     "at": 0
+    }
+   ],
+   "s": [
+    552,
+    552
+   ],
+   "patched": false
+  },
+  {
+   "kind": "counter",
+   "time": "night",
+   "value": {
+    "from": 0,
+    "to": 12,
+    "prefix": "",
+    "suffix": "",
+    "short": true,
+    "at": 0
+   },
+   "caption": "MONTHS CUT, MARCH 2026",
+   "icon": "clock",
+   "s": [
+    553,
+    553
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "clock",
+     "label": "11 YEARS, 3 MONTHS",
+     "at": "eleven"
+    }
+   ],
+   "s": [
+    554,
+    554
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "text": "AUG 2027",
+     "top": "HALFWAY HOUSE",
+     "at": "august"
+    }
+   ],
+   "s": [
+    555,
+    555
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "calendar",
+     "text": "FEB 2030",
+     "top": "RELEASE",
+     "at": "february"
+    }
+   ],
+   "s": [
+    556,
+    556
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "billy",
+   "side": "left",
+   "set": "office",
+   "era": "modern",
+   "time": "day",
+   "emotion": "confident",
+   "pose": "present",
+   "lower_third": {
+    "name": "BILLY EVANS",
+    "sub": "HOTEL HEIR",
+    "at": 0
+   },
+   "s": [
+    557,
+    557
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "billy",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "HAEMANTHUS",
+     "at": "haemanthus",
+     "color": "gold",
+     "size": 140
+    },
+    {
+     "text": "THE BLOOD LILY",
+     "at": "lily",
+     "color": "cream",
+     "size": 90
+    }
+   ],
+   "s": [
+    558,
+    558
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "bulb",
+     "label": "LIGHT, NOT NEEDLES",
+     "at": "light"
+    }
+   ],
+   "s": [
+    559,
+    559
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SOUNDS FAMILIAR",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    560,
+    560
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "prof",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "talk": true,
+   "s": [
+    561,
+    561
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "EARLY TESTS",
+     "at": "screening"
+    }
+   ],
+   "s": [
+    562,
+    563
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "shocked",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "stamp": {
+    "text": "2.0",
+    "at": 0
+   },
+   "s": [
+    564,
+    564
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "FACT NONE",
+     "at": 0
+    }
+   ],
+   "s": [
+    565,
+    565
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    566,
+    566
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 720,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "erika",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    567,
+    568
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "modern",
+   "wall": "teal",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "confident",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    569,
+    569
+   ],
+   "patched": true,
+   "labels": [
+    {
+     "text": "TELLING ALONGSIDE",
+     "at": 0.55,
+     "color": "gold",
+     "size": 100
+    }
+   ]
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "BAD BLOOD",
+     "text": "THE BOOK"
+    }
+   ],
+   "hand": "carreyrou",
+   "s": [
+    570,
+    570
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "book",
+     "label": "TAUGHT IN SCHOOLS",
+     "at": "schools"
+    }
+   ],
+   "s": [
+    571,
+    571
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "HOLLYWOOD",
+     "at": "hollywood"
+    }
+   ],
+   "s": [
+    572,
+    572
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "day",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 760,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "tyler",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    573,
+    573
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "tyler",
+   "side": "right",
+   "set": "office",
+   "time": "night",
+   "emotion": "neutral",
+   "labels": [
+    {
+     "text": "FINAL YEARS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    574,
+    574
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "shultz",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "1902 - 2021",
+     "at": "hundred",
+     "color": "cream",
+     "size": 110
+    }
+   ],
+   "s": [
+    575,
+    575
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "NEVER FULLY",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    576,
+    576
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "shultz",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "calm",
+   "talk": true,
+   "s": [
+    577,
+    577
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "SAFEWAY",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "board",
+     "x": 960,
+     "s": 0.85,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    578,
+    578
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "thinking",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    579,
+    579
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "gibbons",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "A TRUE SCIENTIST",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    580,
+    581
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "patient",
+   "side": "right",
+   "set": "void",
+   "time": "night",
+   "emotion": "sad",
+   "talk": true,
+   "s": [
+    582,
+    582
+   ],
+   "patched": true
+  },
+  {
+   "kind": "title",
+   "text": "EPILOGUE",
+   "sub": "THE BLOOD LILY",
+   "hold": 2.6
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    583,
+    583
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "labels": [
+    {
+     "text": "THEY WANTED TO BELIEVE",
+     "at": 0,
+     "color": "gold",
+     "size": 100
+    }
+   ],
+   "s": [
+    584,
+    584
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "trophy",
+     "label": "4 MEDALS OF FREEDOM",
+     "at": "medals"
+    }
+   ],
+   "s": [
+    585,
+    585
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "TWICE. NOBODY ASKED.",
+     "at": "twice"
+    }
+   ],
+   "s": [
+    586,
+    586
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "office",
+   "time": "night",
+   "emotion": "thinking",
+   "s": [
+    587,
+    588
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "PRODUCT GAVE",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    589,
+    589
+   ],
+   "patched": false
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "warning",
+     "label": "FAKE IT TILL YOU MAKE IT",
+     "at": "fake"
+    }
+   ],
+   "s": [
+    590,
+    591
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "laptop",
+     "label": "PHONES. APPS.",
+     "at": "phones"
+    }
+   ],
+   "s": [
+    592,
+    593
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "night",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": 0.2,
+     "emotion": "calm",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    594,
+    594
+   ],
+   "patched": false
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "night",
+   "chars": [
+    {
+     "id": "gibbons",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "sad",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    595,
+    595
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "time": "night",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 760,
+     "s": 1.0,
+     "face": 0.4,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    },
+    {
+     "id": "shultz",
+     "x": 1180,
+     "s": 1.0,
+     "face": -0.4,
+     "emotion": "sad",
+     "pose": "pockets",
+     "talk": false
+    }
+   ],
+   "s": [
+    596,
+    596
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "carreyrou",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "tired",
+   "s": [
+    597,
+    597
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "tyler",
+     "x": 720,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    },
+    {
+     "id": "erika",
+     "x": 1200,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "serious",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "s": [
+    598,
+    599
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "hourglass",
+     "label": "JOBS. MONEY. YEARS.",
+     "at": "jobs"
+    }
+   ],
+   "s": [
+    600,
+    600
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "worried",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "THREATENED LAWYERS",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    601,
+    601
+   ],
+   "patched": false
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "THE STATEMENT",
+     "text": "SIGNED"
+    }
+   ],
+   "hand": "tyler",
+   "s": [
+    602,
+    604
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 1.0,
+     "face": -0.2,
+     "emotion": "neutral",
+     "pose": "present",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "COURAGE REAL",
+     "at": 0,
+     "color": "cream",
+     "size": 100
+    }
+   ],
+   "s": [
+    605,
+    606
+   ],
+   "patched": false
+  },
+  {
+   "kind": "closeup",
+   "who": "elizabeth",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "smug",
+   "pose": "present",
+   "s": [
+    607,
+    611
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "target",
+     "label": "TWICE. BAD DAY.",
+     "at": "twice"
+    }
+   ],
+   "s": [
+    612,
+    612
+   ],
+   "patched": true
+  },
+  {
+   "kind": "closeup",
+   "who": "prof",
+   "side": "left",
+   "set": "void",
+   "time": "night",
+   "emotion": "serious",
+   "s": [
+    613,
+    614
+   ],
+   "patched": true
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "shop": "PHARMACY",
+   "time": "day",
+   "chars": [
+    {
+     "id": "elizabeth",
+     "x": 960,
+     "s": 0.9,
+     "face": -0.2,
+     "emotion": "happy",
+     "pose": "wave",
+     "talk": false
+    }
+   ],
+   "labels": [
+    {
+     "text": "SUBSCRIBE",
+     "at": "subscribe",
+     "color": "lime",
+     "size": 140
+    }
+   ],
+   "s": [
+    615,
+    615
+   ],
+   "patched": true
+  },
+  {
+   "kind": "icon",
+   "icons": [
+    {
+     "name": "coins",
+     "label": "CHECK FULL",
+     "at": 0
+    }
+   ],
+   "s": [
+    616,
+    616
+   ],
+   "patched": false,
+   "polaroid": {
+    "at": 0.7,
+    "who": "elizabeth",
+    "caption": "the machine never worked"
+   }
+  }
+ ]
+}

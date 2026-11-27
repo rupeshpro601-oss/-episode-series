@@ -1,0 +1,344 @@
+# COLD OPEN
+In two thousand fifteen, a thirty one year old college dropout was the youngest self made female billionaire in American history.
+Her company was worth nine billion dollars.
+Its board included two former secretaries of state, a former secretary of defense, two United States senators, and a retired admiral.
+The company sold one idea: no more needles.
+One drop of blood from a fingertip would run two hundred tests, in minutes, for a few dollars.
+Vice President Joe Biden toured the lab and called it inspiring. Magazine covers called her the next Steve Jobs. Billionaires handed her nearly a billion dollars without ever asking to watch the machine work.
+There was just one problem.
+The machine never worked.
+It had never worked. Not once, not reliably, in twelve years.
+And here is the part that turns this from a business story into a crime story. She knew. The number two executive knew. The laboratory results were failing, the data was being cleaned up before anyone powerful saw it, and the demos were theater.
+Every magazine cover, every stage, every handshake with a president sat on top of a machine that could not do the one thing it was built to do.
+Behind the glass and the black turtleneck, patient blood was being watered down like juice and read by modified machines made by a German company, inside a company so afraid of its own scientists that it tracked their cars, searched their computers, and drafted legal threats against anyone who asked questions.
+Patients were getting answers that could end a pregnancy or start a cancer treatment, based on a drop of blood that had been diluted beyond meaning.
+And the only people standing between that lie and every pharmacy in America were two employees in their twenties, one reporter from the Wall Street Journal, and a ninety year old former secretary of state who had to choose between his grandson and the company.
+The company had lawyers who buried people. Security teams who followed people. A valuation that could buy silence forever.
+What did it have against it? Two kids with a conscience, and a reporter with a notebook.
+And here is the question that still bothers everyone who covered this story.
+How did it work for twelve years?
+Not the technology. The con. How does a nineteen year old student hold the smartest, richest, most powerful rooms in America in her hand, for twelve years, without one of them asking the one obvious question?
+This is the story of Theranos.
+How a nine billion dollar lie was built one drop of blood at a time, and how it finally came crashing down.
+# CHAPTER ONE
+The student.
+Elizabeth Holmes grew up in Washington, D C. Her father ran disaster relief for the federal government. Her mother worked on Capitol Hill, on congressional committees.
+She was raised on the story of a great great great grandfather who was a surgeon, and on the idea that the Holmes family was supposed to do something enormous.
+At nine years old, she wrote in a letter to her father: what I really want out of life is to discover something new, something that mankind didn't know was possible.
+She was a straight A student. She learned Mandarin. She started a business selling C plus plus software to universities in China while she was still in high school.
+In two thousand one, she walked into Stanford University on a President's Scholarship to study chemical engineering.
+And she carried one obsession with her through the gates: needles.
+She was terrified of needles. She once fainted during a blood draw. Later, she would tell the world that an uncle who died too young might have been saved by earlier blood tests, and that she wanted to build a world where nobody ever got that phone call.
+At Stanford, she joined the lab of Professor Channing Robertson, one of the most popular teachers in the entire engineering school.
+And she asked a question that sounds simple and is actually impossible: can you run an entire blood panel from a single drop from a fingertip?
+Another professor, Phyllis Gardner, looked at the physics and told her the truth. The amount of blood in a fingertip drop is too small, and it is contaminated by the broken skin cells around it. You cannot get lab grade answers from it. Nobody can. It is not a matter of effort, or passion, or hard work. It is a matter of chemistry.
+Holmes did not argue. She thanked her, walked out, and kept going.
+In her second year, she filed her first patent: a wearable patch that would diagnose and treat patients at the same time, dosing them with medicine while analyzing their blood.
+Robertson, her professor, was so convinced by her that he joined the company as an advisor, and later sent one of his own graduate students to work inside it.
+In March, two thousand three, at nineteen years old, she took her tuition money and dropped out of Stanford.
+She founded a company she first called Real Time Cures.
+When Gardner heard about it, she told her the idea was, quote, crazy. Blood cannot be tested that way. It never will be.
+Holmes renamed the company Theranos. Therapy plus diagnosis. She moved into a rented lab space in Menlo Park, worked sixteen hour days, slept under her desk, and started telling investors that the future of medicine was a black box.
+The legend began.
+# THE SCIENCE OF THE DROP
+To understand why the smartest money in America fell for this, you have to understand what a blood test actually is.
+When you give blood in a hospital, a needle takes a small tube of blood from a vein. That tube is spun in a machine to separate the blood into layers. Then automated analyzers, machines the size of refrigerators, run the chemistry on precise amounts of that liquid, in controlled conditions, with strict checks.
+Every analyzer is validated with real patient samples, over and over, before a single result is allowed out. There are entire professions dedicated just to making sure a laboratory gives the same answer twice.
+Now count the physics in a fingertip drop.
+A drop of blood is a fraction of a single teaspoon. Running two hundred different tests on it means splitting that one drop two hundred ways, into amounts so small they can barely be measured.
+And a fingertip drop is not the same blood as a vein. It mixes with fluid from the damaged skin around it. It clots fast. Its chemistry shifts while it sits in the tiny tube.
+Picture it this way. Imagine being handed one glass of water and asked to fill two hundred separate glasses from it, each one identical, each one clean, each one tasting exactly like the well it came from.
+That is what running two hundred lab tests on one drop would require. And unlike water, blood clots, decays, and changes composition while you work with it.
+This is why Professor Gardner said it was impossible. Not that it was difficult. That it was impossible.
+Theranos had a word for all of this: excuses. The company culture treated the laws of chemistry like they were morale problems. If you said the tests were unreliable, you were told you were not believing hard enough.
+The researchers who kept pushing for real validation were moved away from the work. The ones who adapted were promoted.
+And slowly, a company full of brilliant scientists organized itself around a result it could not produce.
+# THE FIRST MACHINE
+The first Theranos technology was not a box at all. It was a patch.
+A bandage like sticker that would sit on the arm, draw tiny amounts of blood through the skin, analyze them, and dose medicine back in. Diagnose and treat, in one wearable loop.
+It never worked either. The chemistry of keeping a sample alive inside a sticker defeated the early team, and the patch idea was quietly dropped.
+So the company pivoted to a cartridge. A small disposable deck of channels and valves, the size of a computer mouse, into which the drop of blood would be loaded. The cartridge would slide into the reader box, and a symphony of tiny pumps and valves would move the blood around to different chemical stations.
+On paper, it was beautiful. In practice, the early cartridges leaked, clogged, and gave readings that scattered in every direction.
+For years, the machine that investors were told about existed mostly as a plan. Working prototypes existed only for a handful of simple tests, in carefully controlled conditions, run by the most senior scientists.
+Everyone else, including the board, including the investors, saw demonstrations.
+The gap between what existed and what was promised became a company policy. Questions about the gap were treated as betrayal. The engineers closest to the machine were the most watched people in the building.
+And by two thousand ten, the company had already signed its first giant retail contract, built on the machine it did not yet have.
+# THE MONEY MACHINE
+How do you raise nearly a billion dollars for a machine that does not work?
+You make the money itself part of the secret.
+Investors who wanted into Theranos were asked to sign agreements that went beyond normal confidentiality. They promised not to examine the technology, not to share information about it, and not to use what they learned against the company. Some were warned they could be sued if they pried.
+Due diligence, the one step where wealthy people ask experts to kick the tires, was simply not possible. The people with the expertise were locked out. The people without it wrote the checks.
+In Silicon Valley, that had become almost normal. The biggest fortunes of the decade were built by founders who promised the future and delivered later. Move fast, break things. Ask forgiveness, not permission.
+Theranos did not invent that culture. It perfected it.
+The company also sold preference shares, which meant late investors were promised their money back first if things went wrong. A structure that softens the risk for billionaires does nothing for the patients, but it made the checks easier to sign.
+And the board, packed with statesmen, met rarely and saw little. Members later admitted they never saw detailed lab data, never saw validation studies, never asked for them.
+Holmes controlled the votes. Balwani controlled the laboratory. And the money machine fed itself: every new round raised the valuation, and every higher valuation made the next round easier.
+By two thousand fourteen, the company was raising money at a nine billion dollar valuation, with two hundred employees, one approved test, and a secret.
+# CHAPTER TWO
+The promise.
+Here is what Theranos said it had built.
+A small box, later named Edison, after the inventor.
+You prick your fingertip. One tiny drop, a fraction of what a normal test takes, goes into a little tube the size of a vial of nail polish.
+Minutes later, the box reports everything: cholesterol, cancer markers, hormones, infections. Two hundred tests. No vials. No needles. No waiting. No labs.
+If it were true, it would have been one of the biggest inventions in the history of medicine. A desktop machine that replaces the entire hospital laboratory.
+The industry it promised to destroy was enormous. Blood testing in America runs on needles, tubes, couriers, refrigerators, and days of anxious waiting. It is worth tens of billions of dollars a year. Theranos promised to replace all of it with a box the size of a toaster in the back of a pharmacy.
+And unlike most startup promises, this one came wrapped in a story investors could not resist. A nineteen year old woman, terrified of needles, building a machine that ends needles forever. It was perfect. It was too perfect.
+The pitch landed like a rocket.
+By the end of two thousand four, the company had six million dollars and a valuation of thirty million.
+By two thousand six, investors added forty five million more.
+By two thousand ten, the valuation passed a billion dollars.
+And in two thousand thirteen and fourteen, the money became a flood. Investors eventually poured nine hundred forty five million dollars into the company, and its valuation hit nine billion.
+Holmes made sure of one thing above all others: control. Her shares were special shares, worth one hundred votes each. She owned about half the company. On paper, she was worth four and a half billion dollars, and no investor on earth could outvote her.
+Think about what that means. Nearly a billion dollars, raised to build a machine that never worked, from some of the richest people on earth.
+And here is the strangest part. Not one dollar of it came from the people who actually understand blood. Not one dollar came from a pharmaceutical giant, a diagnostics company, or a hospital network with laboratories of its own.
+The people with the expertise looked at the claims and said no.
+They were not jealous. They were not threatened. They just knew the chemistry. And their refusal to invest was, in hindsight, the loudest warning in this entire story.
+The money came from families, media moguls, and politicians. People who know power, not plasma.
+And the most powerful people in America were lining up to sit next to her.
+# CHAPTER THREE
+The board.
+Look at the Theranos board of directors and try to find a scientist. You will not find one.
+George Shultz, former secretary of state, one of the most respected statesmen of the century.
+Henry Kissinger, former secretary of state.
+James Mattis, a four star general who later ran the Pentagon.
+Sam Nunn and Bill Frist, two United States senators.
+William Perry, a former secretary of defense.
+Gary Roughead, a retired admiral who once commanded the entire United States Navy fleet.
+Around them, a ring of corporate executives from banks and defense companies.
+Between them, these men held four presidential medals of freedom. Two former secretaries of state, a former secretary of defense, two senators, an admiral, and not one medical laboratory scientist in the group.
+And that was not an accident. It was the design.
+A board of scientists would have asked for data. A board of legends asks for another photograph together.
+Elizabeth Holmes was the youngest person in every room, and every room was full of the most powerful men in America. For older statesmen who had spent their lives around war and policy, she offered something intoxicating: a chance to end disease the way they had ended wars.
+She studied them. She learned their histories, their wars, their victories. In meetings, she made each man feel like he was the reason the company would succeed.
+The famous investors read like a dynasty list. The family behind Walmart put in one hundred fifty million dollars. Rupert Murdoch, the media billionaire, put in one hundred twenty one million. The family of the education secretary put in one hundred million. The founders of Oracle and the Cox media empire were in too.
+Murdoch's investment would later become one of the strangest facts in this whole story, because Murdoch owned the Wall Street Journal. The same newspaper that would destroy the company.
+Mattis visited the labs, and later admitted under oath that he never once saw the technology actually work.
+Shultz defended the company like it was his own child, and invited Holmes to family dinners.
+In the end, the gamble cost these men more than six hundred million dollars.
+But in two thousand thirteen, none of that mattered. Because that year, Theranos signed the two deals every startup dreams about.
+# CHAPTER FOUR
+The deals.
+First, Walgreens, one of the largest pharmacy chains in the country with eight thousand stores, agreed to put Theranos wellness centers inside its shops. You would walk in for cough drops, and walk out having been tested for cancer markers.
+Second, Safeway, a giant grocery chain, went further and faster. Its chief executive signed an exclusive deal in two thousand ten, before the technology worked, and put his company on a renovation program the employees nicknamed after a giant dinosaur.
+Safeway spent three hundred fifty million dollars remodeling more than eight hundred stores, building private clinics for blood tests inside grocery stores, on one condition: Theranos would be its only lab.
+Think about the pressure of that. Two of the biggest retail chains in America had rebuilt their stores around a black box in a back room.
+Inside the company, the secret was simple, and it was terrible.
+The Edison did not work. In all the years of research, it never became reliable. It could handle, at best, a dozen common tests on a good day, and even those wobbled. On a bad day, the same sample gave different answers an hour apart.
+So Theranos did something almost no one noticed.
+It bought commercial blood analyzers from Siemens, machines used in ordinary hospitals every single day, and modified them to accept the tiny diluted samples from the fingertip tubes.
+When a patient gave a drop of blood at a wellness center, the drop was diluted, split apart, and fed into those Siemens machines. Patients believed their blood was being read by a Theranos invention. It was being read by equipment made by a German engineering giant, fed with blood so watered down that the readings drifted like a compass near the north pole.
+And inside the company, the people who noticed were managed the way you manage a leak.
+Employees signed ferocious non disclosure agreements. Data sat on internal networks behind codenames. Scientists who asked questions found themselves isolated, reassigned, or walked out of the building by security.
+The security team followed employees, monitored their cars, and watched their computers. Managers read email traffic patterns. Departures were treated like security breaches.
+Employees were even required to hand over biographical details so the company could run background checks on them, and some paid money back to the company at the end, deducted from what they were owed.
+In May, two thousand thirteen, the company's most senior scientist, a gentle Englishman named Ian Gibbons, who had spent decades mastering the science of blood, was preparing to give evidence in a lawsuit about the company's technology.
+On the eve of his testimony, he took his own life.
+His widow later said that within days, company lawyers contacted her asking for his files, with no sympathy at all.
+The machine still did not work.
+# THE NUMBER TWO
+And now meet the other defendant, because this story has two.
+Ramesh Balwani, who everyone called Sunny, grew up between Pakistan and India before moving to America. He was a software executive who sold a company during the dot com boom, and by the time Elizabeth Holmes met him on a trip to Beijing in two thousand two, he carried the confidence of a man who had already made it.
+She was eighteen. He was thirty seven. They fell in love and hid it, because a startup with a young female founder was already fighting to be taken seriously.
+For over a decade, the relationship was invisible to the board, to investors, to almost everyone. He joined the company in two thousand nine, rising to president, and took over the daily running of the laboratory.
+He was the enforcer. Where Holmes charmed, Balwani intimidated. Employees described storming out of meetings, public humiliation, impossible deadlines set by a man who did not understand the science he was demanding.
+He reviewed the data. He set the targets. And when the numbers did not come, the pressure rolled downhill onto the scientists.
+At her trial, Holmes told the jury a darker story: that he controlled what she ate, who she saw, how she worked, and that he abused her for years. His lawyers called it an invention, a sales pitch for sympathy.
+The jury never had to decide who was right about the relationship. They only had to decide what was done to investors. And on that question, the answer was guilty.
+One thing is certain from the record: for the years the lies were told, the person standing next to Elizabeth Holmes, running the lab, reading the data, and signing the same promises, was Sunny Balwani.
+# THE SHIP
+Former employees later described the Theranos office as a ship at war, and Balwani as its captain.
+He had been a software executive before the dot com crash, and he brought a military intensity to a medical laboratory. Meetings began early. Engineers worked in silence. Scientists who disagreed with the plan were called out in front of everyone.
+Project names were code words. Documents lived in safes. Entire floors of the building were restricted from the people who worked one floor below.
+Leaving was treated like betrayal. Employees who resigned were escorted out and made to sign fresh promises of silence, and some were warned about what would happen to their careers if they ever spoke.
+The fear was not irrational. The company really did keep dossiers. It really did hire investigators. People who spoke to journalists were tracked down.
+And yet, somehow, the mission kept its grip. Many employees believed so completely that they explained away every failed sample, every broken promise, every strange instruction.
+That is the most uncomfortable part of this story. The lie did not survive because everyone was evil.
+It survived because hundreds of good people were afraid, and a few hundred were inspired, and the truth needed both groups to look the other way at the same time.
+Some of those people are heroes of this story. Most of them are ordinary people who signed an ordinary looking agreement on their first day and spent years finding out what it really meant.
+And a few of them, eventually, decided that enough was enough.
+# CHAPTER FIVE
+The performances.
+If the machine never worked, how did billionaires keep believing? The answer is that Theranos did not really sell a machine. It sold a performance.
+Consider how the investor demonstrations actually ran.
+A visitor would arrive at the office. Elizabeth Holmes would speak about her vision, quietly, in that deep voice. A nurse would draw blood, but not from a fingertip. From the arm, with a normal needle, a normal tube, plenty of blood.
+The tube would disappear into a back room. And hours later, beautiful results would appear.
+The visitors were never told that the results had come from commercial machines running on the full tube. They believed they had just watched a single drop of blood work magic.
+At one investor demonstration, the test failed halfway through, and the team simply told the investor that his blood had clotted, and ran it again behind the curtain.
+The performances scaled up. In July, two thousand fifteen, Vice President Joe Biden toured the Newark lab, cameras rolling, and praised it as exactly the kind of innovation Washington dreamed of. He was shown a room of machines. He was not shown a single validated result.
+That same summer, the Food and Drug Administration cleared exactly one Theranos test, for herpes. One. Out of the two hundred they promised. It remains the only test the famous device was ever formally approved to run by itself.
+Holmes sat on magazine covers. Fortune put her on the front page under the headline: this C E O is out for blood. Forbes counted her fortune. Glamour named her woman of the year. Time put her among the one hundred most influential people on earth.
+She wore a black turtleneck, like Steve Jobs, and people compared her to Steve Jobs so often that she stopped correcting them.
+She spoke in a voice several tones deeper than her natural one. Employees who had met her before the fame knew the original voice. On stage, the baritone arrived, and it never left.
+She shared a stage with President Bill Clinton, and with Bill Gates. She repeated one line everywhere, borrowed from Gandhi: first they think you are crazy, then they fight you, and then all of a sudden you change the world.
+Investors heard that line and opened their checkbooks. Nine hundred forty five million dollars changed hands.
+She gave keynote talks at industry conferences in front of thousands, and held court with presidents and prime ministers.
+And every time a scientist raised a hand and asked how it worked, the answer was the same. Trade secret.
+The most powerful medical institutions on earth, the ones with laboratories and scientists and data, had all said no to investing.
+That should have been a warning. Instead, being rejected by experts became part of the legend. The establishment doubts us, the story went, because they are threatened by us.
+And the two people who knew what was behind the curtain were about to break all of it.
+# CHAPTER SIX
+The patients.
+Meanwhile, the wellness centers opened in Phoenix, Arizona, inside real pharmacies, with real people giving real blood.
+The Wall Street Journal later documented what happened when the system gave them answers.
+One woman's results said her pregnancy hormone levels were collapsing. The reading said she was miscarrying. She was not pregnant at all. Imagine receiving that phone call.
+A man was told his prostate cancer marker had doubled, suggesting his cancer might be returning. It had not. The error was later reported as roughly a factor of two, on the exact number doctors use to decide whether to start treatment.
+Some results were contaminated by a chemical used to preserve blood in storage tubes, which leaked into samples and poisoned the readings in ways no one had studied.
+Other patients never learned anything at all. Some of the people who gave blood in those wellness centers never received correct answers, and never got a phone call telling them their results were wrong. They only found out years later, when the list of voided reports was finally made public.
+Doctors called the company to ask how results could swing so wildly between two tests on the same person. Some were told their patients should simply be retested.
+And it was worse than bad readings, because the tiny fingertip tubes were being processed with additives and dilutions that were never validated. Regulators would later find that the lab had no proper procedure for many of its tests, and that its own quality controls were failing while the lab kept reporting results anyway.
+In one federal inspection, the errors were so severe that regulators would describe patients as being in immediate jeopardy. Not a paperwork problem. Immediate jeopardy is the phrase regulators use when people can die.
+These were not round numbers on a chart. They were people making decisions about cancer, pregnancy, and medicine, based on a drop of blood that had been diluted beyond meaning.
+And the people who ran the system knew the risks, because the failures were not rare. They were constant. The errors were so routine that the lab had a vocabulary for them, and a routine for hiding them from the reports.
+Holmes kept selling. The valuation hit nine billion dollars.
+And inside the lab, the young employees watching it happen were running out of ways to stay silent.
+There was another danger sign nobody counted. Theranos ran its tests with a level of secrecy no legitimate laboratory would accept. Real laboratories are inspected, accredited, compared against other labs, and open about their methods.
+Theranos refused all of it. The methods were trade secrets. The machines were invisible. Even its own lab directors changed, quit, or complained.
+If a stranger had asked the basic question, who checks the checker, the answer was: nobody outside the company, and almost nobody inside it.
+Some employees stayed silent for years, trapped between the mission they loved and the numbers they could not ignore. They watched colleagues disappear from the org chart. They watched questions get answered with lawyers.
+And every week that passed, more real patients got real results from the broken system.
+# CHAPTER SEVEN
+The whistleblowers.
+Erika Cheung was a young lab associate who joined Theranos straight out of Berkeley. She believed in the mission completely. She had turned down other offers to be there.
+Then she watched quality control samples fail, over and over. A test should give the same answer twice. That is the entire foundation of a laboratory. On the Theranos system, it often did not.
+She raised it. Nothing happened. She raised it again. She was told the failures were normal. Then she was told she was the problem.
+She watched results get accepted anyway, because the schedule mattered more than the chemistry.
+In late two thousand fourteen she quit, and later reported the company to regulators.
+Tyler Shultz was twenty three, a Stanford graduate, and the grandson of board member George Shultz. He joined because he believed in his family's judgment. Then he saw the falsified data with his own eyes.
+He emailed Elizabeth Holmes directly about the rigged results, from his personal account, because he believed she would want to know.
+Her response was to send lawyers.
+The company's security team swept his emails and messages. Its law firm, run by David Boies, one of the most feared litigators in America, the man who had taken on Microsoft and won the case that decided a presidential election, drafted a letter calling his claims baseless and warned of legal consequences.
+The message was clear. This company has billions, and we will spend every dollar to bury you.
+Tyler's own grandfather sided with the company. At family dinners, the eighty nine year old statesman defended Theranos while his grandson sat there in silence. His family spent four hundred thousand dollars in legal fees defending him against a company worth billions.
+Think about that. A twenty three year old kid, against an army of the most expensive lawyers in America.
+He did not stop. He signed his first statement to the Wall Street Journal with his real name.
+Because a reporter was already pulling the thread.
+# CHAPTER EIGHT
+The reporter.
+John Carreyrou had spent his career taking down giants. He had exposed dangerous failures in hospitals. He did not scare easily.
+In early two thousand fifteen, a tip reached him. Then a pathology blogger named Adam Clapper, a doctor who reviews laboratory science, told him the Theranos claims violated the basic physics of blood.
+Then the lab director who had run Theranos testing, Alan Beam, told him the truth in careful words. He said that using the technology was, quote, making a bet.
+Carreyrou started calling Theranos for comment. And the company responded like a nation state under attack.
+Lawyers threatened the Journal itself. The company hired private investigators to look into his sources. Employees were interrogated. Tyler Shultz was followed by people he believed worked for the company. The company even contacted the families of sources.
+The pressure on Carreyrou was professional and personal at once. His sources risked everything. Every conversation with them had to be protected, because a leak on their side could end a career, or worse.
+He checked every claim twice, because one mistake would hand the company the weapon it wanted: proof that the reporter was sloppy.
+The most chilling pressure point was Murdoch. The owner of the newspaper chain above Carreyrou had one hundred twenty one million dollars sitting inside the company his reporter was about to expose.
+Murdoch was asked directly about the story. He said the paper's reporting should go wherever it leads, and he never interfered.
+Later, with the paper closing in, Murdoch quietly sold his entire Theranos stake back to the company for about one dollar, to erase the conflict of interest. One hundred twenty one million dollars, traded for a dollar.
+On October fifteenth, two thousand fifteen, the Journal published: hot startup Theranos has struggled with its blood test technology.
+That same morning, Holmes went on national television and answered the reporting with the exact line her team had prepared: this is what happens when you work to change things, and first they think you are crazy.
+She threatened to fight it all the way.
+She appeared on television within hours of the story, calm and prepared, and repeated the attack so many times that reporters began asking whether the Journal had gotten it wrong.
+Inside the company, managers held meetings warning staff about the article, and employees were instructed to say nothing.
+The company demanded a correction. It hired more lawyers. It made quiet calls to advertisers.
+And the Journal did something almost old fashioned in response. It published a second article. Then a third.
+Because once Carreyrou started pulling, the thread would not stop unraveling.
+The empire cracked in a single afternoon.
+# THE SAFEGUARDS
+Here is the part of the system that was supposed to catch all of this.
+Medical laboratories in America do not just get to say they work. They are regulated. Federal inspectors certify them. Proficiency programs send unknown samples to test whether a lab gets the right answer. Accrediting bodies audit everything.
+Theranos had a certified lab. On paper, it passed.
+But here is the trick. The certification covered the commercial machines running standard tests. The secret Edison testing lived in a gray zone, run on devices no regulator had ever reviewed, on tiny samples no system was designed to police.
+The company used the certification of the ordinary lab as cover for the extraordinary claims.
+And when proficiency testing time came, the samples that mattered were run, again, on the commercial machines.
+The system did not fail loudly. It failed quietly, in the gap between what was certified and what was sold.
+That gap is the reason one reporter with a notebook became more important than the entire regulatory apparatus.
+# THE INVESTIGATION
+While Holmes performed for cameras, regulators and federal agents started pulling quietly on the same threads the whistleblowers had flagged.
+Inspectors visited the Newark laboratory. What they found was worse than unreliable machines. The famous device was being used for patient samples in ways it had never been approved for. Documents were missing. Validation records could not be produced. Staff were moved out of rooms when inspectors arrived.
+Federal prosecutors in San Francisco opened a criminal investigation. Agents began interviewing former employees, one by one, in quiet rooms across the Bay Area.
+The same young people who had been threatened with lawsuits were now sitting across from federal agents, telling everything they knew.
+The grand jury heard the story of the dilution. The fake demos. The reports from machines nobody had validated.
+And the case that began with two whistleblowers and one reporter ended with two indictments.
+The irony was complete. The company that threatened to sue anyone who repeated the allegations watched the United States government repeat them in federal court, under oath.
+# CHAPTER NINE
+The collapse.
+The checks came faster than the lawyers could stop them.
+The federal regulator for laboratories, C M S, inspected the Newark lab and sent a letter in January, two thousand sixteen: patients were in immediate jeopardy.
+In the spring, regulators banned Elizabeth Holmes and Sunny Balwani from owning or operating a laboratory for two years.
+In June, two thousand sixteen, Walgreens learned that thirty one thousand patient reports from two years of testing had to be corrected or thrown out. It suspended the partnership immediately, and ended it for good soon after.
+The Safeway clinics had quietly emptied out. Three hundred fifty million dollars of renovation, and almost no devices ever deployed.
+The nine billion dollar valuation became eight hundred million. Forbes cut her net worth from four and a half billion to zero, and Fortune, which had put her on its cover as a hero, put her on a list of the world's most disappointing leaders.
+In two thousand eighteen, the S E C charged her with massive fraud. She settled without admitting or denying anything: half a million dollars, nearly nineteen million shares surrendered, and a ten year ban from running a public company.
+In September, two thousand eighteen, the company itself was dissolved. Its remaining assets were sold off for parts, and were worth less than the pipes in the walls.
+The employees were laid off in waves, some of them learning the truth about the company from the same headlines as everyone else. Years of their work, gone. Some of them signed the severance papers with the same pens that had signed the secrecy agreements.
+And the investors who had believed a young founder in a turtleneck: the Walmart family, Murdoch, the education secretary's family, the Cox family, the founders of Oracle. More than six hundred million dollars, gone.
+But that was only the civil side. What came next was criminal.
+# CHAPTER TEN
+The trial.
+In June, two thousand eighteen, a federal grand jury indicted Elizabeth Holmes and Sunny Balwani, the company's president and chief operating officer, its number two, the man she had secretly been in a relationship with since she was eighteen, and had never told a single investor or board member.
+Balwani was nineteen years older than her. He had met her on a summer trip to Beijing when she was still in high school. He had sold a company before the dot com crash and carried the aura of a rich tech veteran. Inside Theranos, employees said he ran the lab like a naval ship, yelling at scientists in meetings, ruling through fear.
+At trial, her defense would say far more about him. They would say the relationship was controlling and abusive, that he dominated her for a decade, and the court heard accusations of psychological and sexual abuse. The prosecution said none of that excused a decade of fraud.
+His trial was held separately, and he was convicted on every one of the twelve counts against him.
+Holmes' trial began in August, two thousand twenty one, in San Jose, down the road from the Stanford campus where it all started, delayed by the pandemic, in a courtroom where jurors wore masks.
+During the trial, she gave birth to her first child.
+The jury heard from the patients. The whistleblowers. The former Safeway chief executive, who described three hundred fifty million dollars spent on an empty promise. The lab directors who said they would not trust the results for their own families.
+And then, famously, from Elizabeth Holmes herself.
+She spent more than twenty hours on the witness stand, across seven days. She blamed Balwani. She blamed pressure. She said she had never intended to defraud anyone, and that she had believed in the technology to the very end.
+Prosecutors played her old interviews, where she promised two hundred tests from one drop, and asked her to name the tests that actually worked. The list was short.
+Her famous deep voice, played back in court from old videos, was noticeably different from her natural voice on the stand. Jurors heard the confident baritone of the stage, and then heard the quieter, higher voice of the defendant explaining mistakes.
+It was the same person who had promised the world a miracle. The gap between the two voices was the whole case in miniature.
+On January third, two thousand twenty two, the jury split the verdict like a coin: guilty on four counts, not guilty on four, deadlocked on three.
+Guilty of defrauding investors. Not guilty, on those counts, of defrauding the patients.
+The jury talked for more than a week. When the verdict was read, Holmes stood perfectly still, and her mother wept in the courtroom.
+Erika Cheung testified about the quality control failures through tears. Tyler Shultz testified about the falsified data, and about being followed. A former lab director described destroying evidence of problems in the final days.
+In November, two thousand twenty two, she was sentenced to one hundred thirty five months in federal prison. Eleven years and three months.
+Sunny Balwani got twelve years and eleven months.
+Together they were ordered to repay four hundred fifty two million dollars to their victims.
+The exhibits told the story better than any speech. Internal messages where an engineer wrote that results could not be trusted, sent up the chain and buried. Spreadsheets where failing tests were hidden behind new labels. A promise of two hundred tests, against a reality of one approved test.
+Twelve years of pressure, distilled into a folder of printouts.
+# THE NUMBERS
+Let us put the whole story on one screen.
+Nine billion dollars. That was the valuation, built on a machine that never worked.
+Nine hundred forty five million dollars, raised from investors who signed away their right to check.
+Four and a half billion dollars, her personal fortune on paper, cut to zero.
+Two hundred tests promised. One approved.
+Thirty one thousand patient reports, voided.
+Three hundred fifty million dollars, spent by Safeway on empty clinics.
+Four hundred fifty two million dollars, ordered repaid.
+One hundred thirty five months, for her. Twelve years and eleven months, for him.
+And twelve years, from the founding in two thousand three to the first article in two thousand fifteen, during which not one executive, not one board member, and not one billionaire investor ever asked to see the machine prove itself.
+Twelve years is how long a lie can run, when everybody wants it to be true.
+# CHAPTER ELEVEN
+The sentence.
+In May, two thousand twenty three, Elizabeth Holmes reported to a minimum security prison camp in Bryan, Texas, where her fellow inmates included a reality television star serving time for fraud.
+She arrived as inmate number two four nine six five, dash one eight.
+Her lawyers have fought the conviction ever since, so far without success. The fraud stands.
+And the story did not stop there, because the woman who built her life on a promise kept finding new chapters.
+In March, two thousand twenty six, a judge cut her sentence by twelve months, after her lawyers argued for a reduction based on her conduct in prison. Eleven years and three months became ten years and three months.
+Under the revised schedule, she moves to a halfway house in August, two thousand twenty seven.
+She walks free in February, two thousand thirty.
+Meanwhile her partner, a hotel heir named Billy Evans, whom she met while out on bail, has started a new blood testing company.
+It is called Haemanthus, the Latin name of a flower known as the blood lily.
+Instead of needles, it uses light: a technique called Raman spectroscopy, which reads the chemistry of a sample by shining a laser at it. If that sounds familiar, it is because it is the same family of idea as the machine that never worked. Shining light instead of chemistry is even harder.
+Reports say the new company has been running early screening tests. She advises it while serving her sentence.
+Critics have already given it the nickname everyone can see coming: Theranos two point oh.
+And the fact that none of this is hidden, that it is all written in news reports for anyone to read, is the final strange twist. The company that was built on secrecy now lives on in the open, in a flower named for blood.
+# WHAT BECAME OF THEM
+The people who told the truth did not get rich. They got free.
+Tyler Shultz went on to found a company that builds tools for scientists, and received a national prize for truth telling, alongside Erika Cheung, who now works to teach entrepreneurs about ethics before the pressure arrives.
+John Carreyrou wrote a book about the case, called Bad Blood. It became a bestseller around the world and is now taught in business and engineering schools as the standard case study in what happens when belief replaces proof. A film about the story has been in development in Hollywood, with one of the most famous actresses in the world set to play Holmes.
+George Shultz lived to see his grandson vindicated. In his final years, he acknowledged the company had misled him, and spent time with Tyler. His family later said the whole ordeal stayed with him until he died in two thousand twenty one, at the age of one hundred.
+He never fully apologized in public. But he did leave one instruction behind: he asked that his experience with Theranos be studied, so that others would not repeat it.
+The Safeway chief executive who spent three hundred fifty million dollars left the company. The Walgreens executives who signed the deal moved on. The board members who lent their names returned to private life, their reputations nicked but their fortunes intact.
+And Ian Gibbons is still gone. His widow said he was a true scientist, and that the company used him, and that he deserved better than to become a footnote.
+# EPILOGUE
+The story of Theranos is not just about one liar.
+It is about a system that wanted her to be real so badly that it stopped checking.
+It is about a board with four presidential medals of freedom, two senators, and zero scientists. Nine hundred forty five million dollars, and not one investor asked to watch the machine run a simple test twice and get the same answer.
+It is about the difference between a story and a product. The story was flawless. The product gave a healthy woman a fake miscarriage.
+Silicon Valley has a saying: fake it till you make it. Fake a prototype, fix it later. It works for phones. It works for apps.
+It does not work for the liquid that carries oxygen to every organ in your body.
+It cost one scientist his life. It cost one grandson his grandfather's trust. It cost a reporter two years of his life, and cost his newspaper's owner one hundred twenty one million dollars.
+And it could have cost thousands of patients their health, if two young employees had not decided that telling the truth was worth more than their careers.
+Nobody rewarded them for it. They lost jobs, money, and years. They were threatened by lawyers so expensive that their families mortgaged their futures to fight back.
+And they still signed their names.
+That is the real ending of this story. The machine was fake. The courage was real.
+Remember that the next time a founder in a signature outfit tells you they are changing the world.
+The pitch will be beautiful. The board will be famous. The covers will be glossy. The voice will be steady.
+Ask to see the machine work.
+Ask to see it work twice, on a bad day, with nobody from the company in the room.
+Because a promise that cannot survive that question is not a product.
+It is a performance.
+# OUTRO
+If this story pulled you in, subscribe, because the full documentary on my channel goes even deeper: the rigged investor demos, the courtroom testimony, and every trick in between.
+Check out the full story there.

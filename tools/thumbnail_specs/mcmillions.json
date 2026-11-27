@@ -1,0 +1,6 @@
+{"hero_cx_frac": 0.5, "hero_w": 640, "hero_x": -20, "panel_x": 570, "seed": 9,
+ "text_y0": 44, "line_gap": 12, "ring_at": 2,
+ "lines": [["HE HELD", [247,242,230], 92, -2], ["EVERY TICKET", [216,178,66], 80, 1], ["NOBODY WON", [196,46,40], 112, -3], ["the $24,000,000 game. he sold it.", [247,242,230], 31, 0]],
+ "stamp": {"text": "SCAM", "size": 84, "color": [196,46,40], "border": [196,46,40]},
+ "badge": "FULL FILM",
+ "nametag": "UNCLE JERRY"}
