@@ -1,0 +1,13 @@
+{
+ "hero_cx_frac": 0.42, "hero_w": 430, "hero_x": 40, "panel_x": 570, "seed": 14,
+ "text_y0": 44, "line_gap": 4, "ring_at": -1,
+ "lines": [
+  ["THE MACHINE", [255,236,190], 70, -2],
+  ["THAT FED INDIA", [240,196,80], 64, 2],
+  ["19,000,000 VIEWS.", [235,80,70], 56, -2]
+ ],
+ "sub": ["one video. one algorithm.", "a billion thumbs stopped."],
+ "stamp": {"text": "TRUE STORY", "size": 26, "color": [235,80,70], "border": [235,80,70]},
+ "badge": "FULL FILM",
+ "nametag": "THE FEED"
+}
