@@ -1,4 +1,4 @@
-# Nick Leeson Cinematic Trailer (Stickora format, 31s)
+# Nick Leeson Cinematic Trailer (Stickora format, 34s)
 
 ## Title
 **The Note That Killed a 233-Year-Old Bank** (41 chars)
@@ -16,4 +16,4 @@ But this is only part of the story. Watch the full documentary on Stickora. 👇
 nick leeson, barings bank, rogue trader, trading, finance, documentary trailer, stock market, banking fraud, stickora, shorts
 
 ## Structure check (Stickora trailer rules)
-- 0-5s hook: the note ✓ / 5-15s mystery: account 88888, King of Singapore ✓ / 15-25s escalation: Japan shakes, £800M, doubling ✓ / 25-31s: title reveal + Stickora end card + CTA ✓
+- 0-5s hook: the note ✓ / 5-15s mystery: account 88888, King of Singapore ✓ / 15-25s escalation: Japan shakes, £800M, doubling ✓ / 25-34s: title reveal + Stickora end card + CTA ✓
