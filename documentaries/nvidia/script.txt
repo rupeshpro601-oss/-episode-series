@@ -1,0 +1,337 @@
+# COLD OPEN
+Silicon Valley, 1996.
+A Taiwanese immigrant in his early thirties stands in front of his own board of directors.
+His company is five months from running out of money. Its first product is a failure. Its biggest customer just walked away.
+In his head, he does the math. At the current burn rate, his company has thirty days to live.
+He looks at his team, and he tells them the one thing you are not supposed to say out loud.
+He tells them the truth. We are thirty days from going out of business.
+Everyone in that room knew it was over.
+And then, instead of surrendering, he made a decision that would eventually build the most valuable company on planet Earth.
+A company worth more than four trillion dollars. More than Apple. More than Microsoft. More than entire countries.
+And the strangest part? The decision that saved him was a bet everyone told him was insane.
+A bet that cost him years of mockery, a collapsing stock price, and billions of dollars.
+A bet on software nobody wanted, for chips nobody needed, to power an industry that did not exist yet.
+This is the story of how a boy who arrived in America with almost nothing, who washed dishes, who cleaned toilets, who worked at a Denny's restaurant, out-survived Silicon Valley's smartest people.
+This is the story of Nvidia.
+And by the end of it, you will understand why the entire artificial intelligence revolution runs on decisions made in a diner booth in San Jose.
+
+# CHAPTER ONE
+The student.
+Jen-Hsun Huang was born in Tainan, Taiwan, in 1963.
+His father was a chemical engineer. His mother was a teacher. The family was ordinary, hard working, and far away from everything.
+When Jensen was nine years old, his parents made a decision that would define his life.
+They sent him and his brother to America, to live with relatives, to get an education.
+The relatives turned out to live somewhere none of them expected: a boarding school in rural Kentucky, called the Oneida Baptist Institute.
+Jensen was nine. His brother was ten. They had crossed the Pacific Ocean by themselves, on a cargo ship, with a stop in Japan.
+At Oneida there were no Chinese families. There was no Chinese food. There was barely any electricity.
+Every kid carried a knife. Jensen, the smallest boy in the school, did too.
+He learned English by talking to other kids. He learned to fight, because he had to. He learned to work, because everyone did.
+The school was rough, but it taught him something that no expensive academy could: he never felt sorry for himself. Not once.
+Years later he said it plainly. I loved my time there. I worked harder than everyone, and I was happy.
+When his parents finally reunited with their sons, they moved to Oregon.
+Jensen was smart, but he was also restless. He found two obsessions.
+The first was table tennis. He became one of the best junior players in America, finishing third in the national junior championships.
+He almost went professional. Almost.
+He played in tournaments across the Pacific Northwest, practising for hours every day against kids twice his size.
+Table tennis taught him something that chip design never could: how to lose a point, reset your mind in three seconds, and play the next one.
+He says he uses it to this day. When something goes wrong, he gives himself the length of one serve to feel sorry, and then he moves.
+The other obsession found him by accident.
+The second obsession was electronics.
+At Aloha High School, a teacher named Kent Diebolt noticed the kid who stayed after class, building and rebuilding circuit boards.
+He gave Jensen a chance to run the school's computer lab. Jensen was fifteen.
+He also worked. At a Denny's restaurant.
+He started washing dishes. He cleaned toilets. Eventually he became a busboy, and then a waiter.
+He worked from six in the evening until midnight, then went home, slept two hours, and did his homework.
+And here is the detail that matters. He loved it.
+Denny's taught him chaos, stamina, and how to stay calm when everything around you is on fire.
+He would later say that Denny's was the best job he ever had. He credits the restaurant for teaching him more than school did.
+Remember that Denny's. It is not finished with this story.
+He went to Oregon State University, paying his own way, and graduated with a degree in electrical engineering in 1984.
+At Oregon State he met a lab partner, a quiet, brilliant engineering student named Lori.
+He promised himself he would marry her after he got his first real job. It took two years of waiting, but he did.
+Then came Stanford. A master's degree in electrical engineering, by night, while he worked as a chip designer by day.
+By his late twenties, Jensen Huang was one of the best young chip architects in Silicon Valley, working at a company called LSI Logic.
+He had a great salary, a beautiful family, and a corner office trajectory.
+And then two friends from Sun Microsystems called him, and ruined everything.
+At Sun, Jensen had worked on chips for workstations used by scientists and engineers.
+He had watched these machines get faster every year, and he had noticed something strange.
+The graphics part of the chip was becoming the hardest, the most interesting, and the least respected part of the design.
+Everyone wanted to work on the processor core. Nobody wanted graphics. Nobody, except the two men who called him.
+
+# CHAPTER TWO
+The two friends were Chris Malachowsky, an electrical engineer, and Curtis Priem, the man who had designed the graphics chip for the first IBM PC.
+They had an idea. It was not a big idea. It was a small, weird, unpromising idea.
+They believed that a special chip, built only for graphics, could make computers display images hundreds of times faster.
+Everyone else believed the opposite. Every major company, Intel, IBM, Texas Instruments, believed graphics should be handled by general purpose chips.
+Jensen was thirty years old. He later described the calculation he made.
+He wanted to build something bigger than himself. And he noticed that at thirty, working at a big company, he had already seen everything.
+So on April fifth, 1993, the three of them founded a company at Jensen's house in Fremont, California.
+They needed a name. They called it Nvidia, from the words next version, because they planned to release a new chip every version, forever.
+They had no product, no customers, and almost no money.
+What they did have was a ritual. Every week, the three founders drove to a Denny's restaurant on Berryessa Road in San Jose.
+In a back booth, on paper placemats, they wrote down the plans for their first chip.
+And on one of those placemats, the vision of a small company that would one day change the world, was drafted between orders of pancakes and coffee.
+An investor named Don Valentine, the legendary founder of Sequoia Capital, listened to the pitch.
+He asked a question that Jensen still remembers. What happens when Intel comes after you?
+Jensen did not have a good answer. But he had an honest one. He said, we will be dead. But we will die young, rich, and famous.
+Valentine invested anyway. Two million dollars to start. Twenty million in the first round.
+The company Jensen imagined did not exist yet. But the countdown had started.
+The first office was cramped, loud, and full of whiteboards.
+The founders made every engineer interview every candidate personally, a rule Nvidia keeps to this day.
+They also set a culture rule that outsiders found bizarre: nobody at Nvidia has a private office plan for failure.
+Jensen's phrase for it was simple. He never wanted a plan for failure, because a plan for failure is a permission slip to fail.
+In the early days that attitude looked like arrogance.
+Within three years, it was the only thing keeping the company alive.
+
+# CHAPTER THREE
+The first chip was called the NV1. It arrived in 1995, and it was a masterpiece.
+It was not just a graphics chip. It did graphics, sound, and game controller inputs, all in one piece of silicon.
+It was years ahead of its time. And it was a catastrophic failure.
+Nvidia had built the NV1 around a mathematics trick called quadratic surfaces, instead of the industry standard approach of triangles.
+For two years it looked like the right bet. Then Microsoft released Windows 95, with a graphics standard called Direct3D.
+Direct3D used triangles. The NV1 could not run it. At all.
+Every game that followed the Windows standard would never work on Nvidia's chip.
+And then came the second blow.
+Sega, Nvidia's biggest hope, a Japanese giant that had promised to put the NV1 inside its next game console, cancelled the deal.
+Jensen flew to Japan to save it. The meeting was cold. The answer was final.
+He came home to a company with a technology nobody wanted, a customer nobody had, and money that was almost gone.
+He had to tell his investors, in person, that the company was nearly dead.
+The layoffs were brutal. He cut the company from more than one hundred people to a skeleton crew.
+Everyone who stayed took a pay cut. Jensen went to the whiteboard and said the sentence that people at Nvidia still repeat today.
+Our company is thirty days from going out of business.
+And then he made his choice.
+A competitor offered to buy Nvidia and give everyone jobs. The founders said no.
+Jensen said he would rather fail with his own vision than succeed with someone else's.
+Instead of building one more chip and hoping, he did something almost insane for a dying startup.
+He paid for a full software team to write an emulator, a program that could pretend to be many different chips, so that Nvidia would never again be trapped by one standard.
+One chip could now become any chip the market demanded.
+That idea, forward compatibility, flexibility at the software layer, became the DNA of everything Nvidia would later do.
+And in 1997, the new approach produced a chip called the RIVA 128.
+It shipped with support for every standard, it was fast, and it was cheap.
+Nvidia sold one million of them in the first four months. The thirty days were over. The company was alive.
+But the graphics wars were not a gentle place to grow up.
+The king of graphics at the time was a company called 3dfx, whose Voodoo cards powered every serious gaming PC on Earth.
+3dfx had the brand, the market, the loyalty, and the money.
+Nvidia had a rule instead: a new chip every six months, faster than the last, forever.
+Analysts called the schedule impossible. Nvidia shipped it anyway, year after year.
+The chip that took six months to build forced everyone else to race a train.
+In December 2000, 3dfx collapsed and sold itself to Nvidia for around seventy million dollars, plus patents and people.
+The company that once owned gaming PC graphics had been destroyed by the pace of a startup that was supposed to be dead four years earlier.
+Jensen kept a lesson from the corpse. He said that great companies die when they stop shipping at the speed of the market.
+Nvidia never stopped shipping again. Not once, in almost thirty years.
+
+# CHAPTER FOUR
+In 1999, Nvidia released a chip it branded something new: the GeForce 256.
+Nvidia called it the world's first GPU, a graphics processing unit. The name stuck. The entire industry still uses it.
+Later that year, Nvidia went public on the stock exchange. Jensen was thirty six years old. His company was worth over six hundred million dollars.
+Then came the deal that should have made Nvidia permanent: Microsoft chose the GeForce chip for the first Xbox console in 2000.
+For a moment, Nvidia looked untouchable.
+But the Xbox deal turned into a war over money, and when Microsoft designed the next Xbox, it chose Nvidia's biggest rival, a Canadian company called ATI.
+Intel, the trillion dollar empire of the PC era, decided graphics were next on its list, and Nvidia's old fear came true from the other side.
+The lesson Jensen took from those years was simple and terrifying. Hardware alone is a subscription to your own funeral.
+Every generation of chips could be copied, undercut, or out-spent.
+So in 2006, he started the bet that Wall Street considered insane.
+It was called CUDA.
+Here is what CUDA was. A software layer that would let scientists, engineers, and researchers use Nvidia's gaming chips for any computation at all.
+Not graphics. Physics. Chemistry. Finance. Artificial intelligence. Anything.
+To build it, Nvidia hired thousands of engineers, funded university courses, gave away tools, and rewrote its own chips to support it.
+The cost over the years ran into the billions. The revenue in the first years was close to zero.
+Investors were furious. Analysts asked the question again and again: why is a graphics company spending a fortune on software for scientists?
+The stock went nowhere for years. Jensen watched billions of dollars of market value evaporate while he kept funding CUDA.
+He says the bet cost the company tens of billions in market value in the short term.
+He made the bet anyway. Because of a number he saw in a spreadsheet that nobody else was looking at.
+The world's total computing demand was rising far faster than the world's general purpose chips could handle.
+Moore's law, the rule that computers double in power every two years, was dying.
+And something had to replace it.
+The decade around the CUDA bet was, in every other way, miserable for Nvidia.
+The chip designed for the next Microsoft Xbox lost its successor contract in a licensing fight that ended with lawyers on both sides.
+A high profile chip code named NV30 arrived late, ran hot, and journalists called it a furnace. Dell, the biggest PC maker, walked away from a major deal.
+Jensen tells the story of flying to meet the customer personally, pitching with everything he had, and being told, politely, to clean up his desk.
+He flew home and told his team what happened, word for word.
+By the late two thousands, Nvidia's stock had collapsed so far that employees openly debated whether the company would be sold for parts.
+Through all of it, the CUDA engineers kept writing software for scientists almost nobody had heard of, in fields from seismic exploration to protein folding.
+Jensen describes the strategy in one sentence. We invested in a market that did not exist, for a need that had not arrived, using chips we already made.
+The first years of CUDA produced revenue so small that Nvidia hid it inside other numbers.
+But every year, the number of CUDA powered research papers grew.
+And in a university bedroom in Toronto, two students were about to buy two gaming cards.
+
+# CHAPTER FIVE
+In 2012, at the University of Toronto, a professor named Geoffrey Hinton had two students, Alex Krizhevsky and Ilya Sutskever.
+They had an idea about neural networks, the long dismissed branch of artificial intelligence.
+To train it, they needed enormous computing power. They could not afford a supercomputer.
+So they bought two Nvidia gaming cards off the shelf, the GeForce GTX 580, and wired them together in a bedroom.
+They entered a global competition called ImageNet, where computers compete to recognize objects in photographs.
+Previous winners used carefully hand written rules. Their neural network, powered by two gaming GPUs, crushed the field.
+It recognized images better than anything ever built. The AI community called it the AlexNet moment.
+Every serious lab on Earth immediately asked the same question: what are those two students using?
+The answer was Nvidia.
+Jensen had not planned for deep learning specifically. CUDA was a bet on parallel computing in general.
+But it turned out that artificial intelligence is exactly parallel computing. Thousands of small calculations, all at the same time.
+The accidental market had arrived. Nvidia started building chips for it on purpose.
+In 2016, Jensen personally delivered the first DGX-1, a server the size of a suitcase, to a small startup in San Francisco.
+He pulled the marker out and signed the machine. The startup was called OpenAI. The signature said, to Elon and the OpenAI team, for the future of computing.
+The future of computing was an understatement. Six years later, that startup would release ChatGPT.
+And ChatGPT would trigger the largest buying spree of computing hardware in the history of the species.
+The two gaming cards in a Toronto bedroom had become the seed of a four trillion dollar empire.
+And Nvidia did something very few companies can do: it recognised the pattern and pivoted in real time.
+Within two years, Nvidia rebuilt its entire roadmap around deep learning.
+Gaming chips got tensor cores. Servers got entire lines of AI machines.
+The company that had spent six years begging scientists to use its chips suddenly could not build them fast enough.
+The CUDA bet had not just paid off. It had become the only door into the entire industry.
+Every new AI lab on Earth started with the same purchase order, and it had one vendor on it.
+
+# CHAPTER SIX
+The empire arrived in stages, and each stage looked impossible.
+In 2017, Nvidia added special tensor cores, chips inside the chips, designed purely for neural networks.
+In 2020, its data center business, chips sold to the giant server farms of Google, Amazon, Microsoft and others, quietly overtook gaming.
+Then in November 2022, OpenAI released ChatGPT to the public.
+One hundred million users in two months. The fastest growing consumer product in history.
+Every CEO on Earth drew the same conclusion, in the same week: whoever owns AI chips owns the future.
+And almost every serious AI chip in the world was made by Nvidia.
+The H100, the chip built for AI training, began selling as fast as Nvidia could manufacture it, which was not fast enough.
+Companies that once bought hundreds of GPUs started buying tens of thousands. Then hundreds of thousands.
+Microsoft bought hundreds of thousands of chips. Meta bought hundreds of thousands. Even nation states queued up.
+The chips cost between twenty five and forty thousand dollars each. There was a global shortage. Resellers flipped them like concert tickets.
+In May 2023, Nvidia joined the trillion dollar club.
+In February 2024, it passed two trillion.
+In June 2024, it passed three trillion dollars, overtaking Apple, and briefly becoming the most valuable company on Earth.
+In July 2025, it passed four trillion.
+For context: that is more than the entire stock market of most countries.
+More valuable than the economies of Japan, or the United Kingdom, or France.
+A company founded on paper placemats in a Denny's booth, that was thirty days from death in 1996, had become the most valuable thing humanity had ever listed on a stock exchange.
+And the man in the leather jacket was still running it.
+Behind the trillion dollar milestones sits a quieter piece of engineering strategy.
+In 2019, Nvidia bought a networking company called Mellanox for almost seven billion dollars, its largest acquisition ever.
+Mellanox made the switches and cables that connect thousands of chips into one giant brain.
+Investors shrugged. Networking was boring.
+But when the AI boom came, that boring purchase turned out to be the difference between selling chips and selling entire data centers.
+A modern Nvidia AI supercomputer is not one chip. It is tens of thousands of chips, stitched together with Mellanox technology, trained on one model, as one machine.
+Rivals can copy a chip. Copying a system of chips, networks, and software, that took twenty years to assemble, is another matter.
+Jensen started calling the product not a chip, but an AI factory.
+A factory that eats electricity and data, and produces intelligence, by the ton.
+By the time the trillion dollar valuations arrived, Nvidia's public events had turned into something between a concert and a coronation.
+The conference is called GTC, and it fills an entire convention center in San Jose, the same city where the company was founded.
+Tens of thousands of people come to watch one man, in one leather jacket, walk a stage and talk about chips for three hours.
+Jensen holds the keynote without notes. He pulls props out of his pockets. He unveils machines the size of refrigerators, named after physicists.
+Wall Street reads the keynote like a religious text, because inside those announcements are the revenue numbers that move entire national stock markets.
+On the day Nvidia first crossed one trillion dollars, the numbers behind it were absurd.
+The company had booked orders so far in advance that its supply chain was sold out for years.
+Its gross margin, the share of each dollar of revenue left after making the product, was approaching seventy percent, numbers usually reserved for software, not for physical factories.
+Investors who had endured a decade of CUDA mockery were suddenly sitting on the greatest trade of the generation.
+The stock split, employee stock plans minted thousands of millionaires, and the phrase Nvidia trade entered the vocabulary of ordinary people who had never owned a share before.
+Jensen's reaction to all of it was to remind everyone where it came from.
+He told interviewers, repeatedly, that for most of Nvidia's life, it was one quarter away from dying.
+He keeps a habit from the early years. Every year, at the first company meeting, he stands in front of every employee and retells the story of the thirty days, in the same words.
+Not because the company is fragile. Because he wants every new hire, in every country, to know what this company actually is.
+It is a survivor that got lucky. And the luck was engineered.
+
+# CHAPTER SEVEN
+But this story has a dark chapter, and it may be the most important one.
+In October 2022, the United States government banned the sale of Nvidia's most powerful AI chips to China.
+The logic was simple: those chips could build military AI, and America did not want to arm its rival.
+China's AI industry suddenly had a problem. So did Nvidia, which counted China as billions in revenue.
+What happened next was the largest technological smuggling operation in history.
+The chips, each one the size of a large sandwich, began to flow.
+Investigators found them moving through Malaysia, Hong Kong, Vietnam, and the Middle East, disguised as gaming computers, buried inside ordinary servers, with fake paperwork and shell companies in between.
+In 2025, Singapore authorities charged three men in a fraud case involving servers that were supposed to go to Malaysia but investigators suspected were headed to China.
+In Malaysia, police raiding ordinary residential houses found data centers hidden inside, packed with Nvidia servers.
+Bloomberg and other outlets reported that smugglers were selling banned chips at more than double their official price.
+By some estimates, more than a million restricted chips, worth tens of billions of dollars, had found their way into China.
+And then came the strangest twist of all.
+In January 2025, a small Chinese AI lab released a model called DeepSeek, trained with a fraction of the resources of its American rivals.
+It was good. It was excellent. And American markets panicked, because if China could build frontier AI cheaply, the trillion dollar bet on American chips suddenly looked fragile.
+In a single trading day, Nvidia lost nearly six hundred billion dollars in market value, the largest one day loss any company had ever suffered.
+The market recovered. The smuggling did not stop.
+Jensen Huang, who was born in Taiwan, who sells to both superpowers, walks this line carefully.
+He says half of the world's AI researchers are Chinese. He warns that banning chips will not stop China, it will only push China to build its own.
+And his warning is already coming true, because Huawei, the Chinese telecom giant under American sanctions, is now shipping its own AI chips, and Chinese labs are buying everything Huawei can make.
+The paradox of Nvidia is that its success created its rival. The chips it could not sell legally became the blueprint for the chips it may one day compete against.
+The scale of the smuggling deserves a moment, because it is unlike anything in the history of technology.
+A single modern AI server is a locked metal box, weighing over a hundred kilograms, worth hundreds of thousands of dollars.
+It cannot fit in a suitcase. It cannot be hidden in a pocket. And yet, entire data centers worth of them walked across borders.
+Investigators described networks of middlemen who placed innocent looking orders through resellers, split shipments across free trade zones, and relabelled high end servers as gaming computers.
+Court documents in Singapore described shipments that were never supposed to touch China, arriving from California, passing through Malaysia, and vanishing.
+In Malaysia, police who raided ordinary suburban houses found them transformed into server farms, the air conditioning running day and night, the neighbours told it was a cryptocurrency business.
+The United States tightened the rules again and again, and the networks adapted again and again.
+Officials now openly admit that the export controls slowed China down, but did not stop it.
+Meanwhile, Nvidia itself walked the tightrope of a lifetime.
+It designed special, slower chips just for China, watched Washington restrict those too, and watched its Chinese revenue swing by billions from quarter to quarter.
+Jensen's public message to both governments never changed. You cannot legislate arithmetic.
+The demand for computing, he argued, is a force of nature. Walls redirect it. They do not delete it.
+
+# CHAPTER EIGHT
+Meanwhile, the empire has to be defended on a second front: Silicon Valley itself.
+Every giant of technology decided the chip business was too important to leave to Nvidia.
+Google built its own chips, the TPU, and uses them to train its own models.
+Amazon built Trainium. Microsoft built Maia. Meta built its own family of AI chips.
+Advanced Micro Devices, AMD, the old rival of the Intel wars, returned with the MI300 series, aiming directly at Nvidia's data center throne.
+Even Intel, the fallen giant, kept trying.
+The reaction inside Nvidia was not panic. It was arithmetic.
+Jensen's argument is that the chip is not the product. The platform is the product.
+Four million developers, every major AI framework, twenty years of software, all speak CUDA.
+Leaving CUDA means rewriting the entire world's AI software. That switching cost is the moat.
+So far the arithmetic has held. Nvidia kept roughly eighty to ninety percent of the AI accelerator market, year after year.
+The competitors ship chips. Nvidia ships certainty.
+But certainty has a price, and by 2025 the entire stock market had started asking an uncomfortable question.
+Nvidia's customers, the handful of hyperscaler giants, were spending more than three hundred billion dollars a year building data centers.
+Nvidia's own revenue, its growth, the wealth of the entire AI industry, depended on that spending continuing forever.
+Billions in deals flowed in circles: Nvidia investing in the AI companies that buy Nvidia chips, the chip buyers investing in the labs that fill the data centers.
+Is that a revolution? Or is it a bubble? Jensen has an answer, and it is the same answer he gave in 1996, in front of his board.
+He says he has seen this panic before. He says the demand is real. He says the world is short of computing, not long of it.
+Maybe he is right. He has been right before, when it mattered most.
+There is one more risk that keeps analysts awake, and it is not a rival company.
+Every single advanced Nvidia chip is manufactured by one company, TSMC, on one island, Taiwan.
+The most valuable corporation on Earth depends on machines that are built ninety miles from a rival superpower that has never renounced taking that island by force.
+Jensen answers the question the way he answers everything: by working the problem.
+Nvidia spread its designs across TSMC factories in Taiwan, Arizona, and Japan, and quietly built plans for a world where the island is off limits.
+And then there is electricity, the resource nobody put in the business plan.
+A single giant AI data center can demand as much power as a mid sized city.
+Utilities are now queueing new gas plants and restarting old nuclear reactors, not for homes, but for chip farms.
+The empire of intelligence, it turns out, runs on the oldest commodities of all: power, water, and land.
+
+# CHAPTER NINE
+Go back, for a moment, to the man himself.
+Jensen Huang is now in his sixties, worth well over one hundred billion dollars, one of the richest humans who has ever lived.
+And he still runs Nvidia like a man thirty days from going out of business.
+He has no fixed schedule of meetings. He has more than fifty direct reports, and refuses to do one on one meetings.
+He says information should not cascade through a company like a rumor. It should hit everyone at once.
+Employees call the emails from Jensen, marked with words like TOP of the ORG, terrifying. He reviews anything, at any level, at any hour.
+He works seven days a week. He says he does not take days off, because he is not working, he is doing what he loves. He insists this is a technical distinction.
+For years, people asked about the leather jacket he wears at every public appearance.
+The story is one of Silicon Valley's best. As a young founder he decided that if Nvidia survived to a milestone, he would get a tattoo.
+He kept postponing it. Every year, the milestone changed. The tattoo never happened.
+Instead, he got the leather jacket. As he puts it, he can get a new jacket any time, and he keeps postponing the tattoo.
+And the Denny's? It is still there, on Berryessa Road in San Jose.
+Nvidia has become the most valuable company in the history of the world, and its origin story still lists a diner booth as its first headquarters.
+In 2023, Jensen returned to that Denny's, sat in a booth, and gave a talk about building a company on paper placemats.
+He told the students in the audience something he also told himself thirty years earlier.
+At Nvidia, he explained, there is no grand plan for failure, and no grand plan for a legacy either.
+There is only the next chip, the next customer, and the next sixty days of cash.
+He still opens the company's giant conferences in the same outfit, in front of tens of thousands of people, and walks the hallways afterward talking to engineers until security gives up.
+He still answers his own email. He still flies commercial, mostly.
+I wish upon you ample amounts of pain and suffering. Not cruelty. Just enough adversity to build character.
+Greatness comes from character, and character is not built out of smart people. It is built out of people who have suffered.
+
+# EPILOGUE
+So what is the real lesson of Nvidia?
+It is not that graphics chips are powerful. It is not that artificial intelligence is the future. It is not even that Jensen Huang is a genius.
+The lesson is about the shape of bets.
+In 1996, Nvidia nearly died from being ahead of its time. The NV1 was too early, too different, too incompatible.
+In 2006, Nvidia nearly bankrupted itself being ahead of its time again. CUDA spent years as a punchline on Wall Street.
+Both times, the survival strategy was the same: build the thing that seems useless now, survive long enough for the world to need it.
+Jensen calls it buying and selling the future, at the price of today's pain.
+The thirty days from death never really ended. Nvidia still lives each year like the next product launch is a matter of survival.
+That is why the company that was supposed to die in a diner in 1996 is now, depending on the day you check, the most valuable company on Earth.
+The next time someone tells you that a technology is a toy, remember the two gaming cards in a bedroom in Toronto.
+Remember the emulator written by a company that had one month left.
+Remember that the most valuable company humanity ever built started with pancakes, a paper placemat, and a boy from Taiwan who cleaned toilets at a Denny's and never felt sorry for himself for a single day.
+And remember the shape of the bet, because it is the same shape every time.
+It looks like a waste of money. It lasts for years. Everyone around you says you are destroying your own company.
+And then one morning, the future arrives, and it turns out you are the only one holding the key to the door.
+That is not luck. That is what surviving thirty days at a time, for thirty years, looks like.
+
+# OUTRO
+If this story pulled you in, subscribe, because the next documentary goes even deeper: the trillion dollar AI bubble, the data centers eating the world's electricity, and the smugglers moving banned chips through paradise islands.
+The full story is on this channel. Go watch it.
+EOF
+wc -w /workspace/nvidia-docu/script.txt
