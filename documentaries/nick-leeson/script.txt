@@ -1,0 +1,229 @@
+# COLD OPEN
+Singapore. February 23rd, 1995.
+A trader walks out of the exchange floor, through the humidity, and disappears.
+On his desk, he leaves a typed note for the men who ran one of the oldest banks on Earth.
+It reads: I'm sorry to leave you with this situation.
+Within seventy-two hours, that situation would destroy a bank that had survived two world wars, the Great Depression, and the fall of the British Empire.
+A bank that once helped America buy Louisiana. A bank that financed the war against Napoleon. Two hundred and thirty three years of history.
+Gone. In one week. Because of one man, and one secret account.
+This is the story of how a twenty five year old trader from Watford quietly killed the Queen's bank, while everyone around him called him a genius.
+And by the end of it, you will understand why the people who should have caught him, never did.
+
+# CHAPTER ONE: THE BACKGROUND
+His name was Nick Leeson.
+
+He left school at eighteen with grades that opened no famous doors, and a haircut that made him look older than he was.
+Friends from those years remember a boy who wanted out, badly. Out of Watford, out of small jobs, out of a life where the biggest number you would ever touch was someone else's payslip.
+He grew up in Watford, a commuter town north of London, in a small house on a street of small houses.
+His father was a plasterer. Nobody in his family had ever worked in finance.
+Nick was good at maths, and not much else. He failed to get into university, and took a job as a bank clerk at Coutts, the Queen's own bank, counting other people's money.
+Then, in 1989, he got the job that changed everything. Back office clerk at Barings, in London.
+Barings was not just any bank. Founded in 1762, it was the oldest merchant bank in Britain.
+When America wanted to buy Louisiana from France, Barings arranged the money. When Britain fought Napoleon, Barings financed the war. Kings and tsars kept their fortunes there.
+The family that ran it was so respected they were called the sixth great power of Europe.
+But by the late eighties, the famous name was hiding an uncomfortable truth. The gentlemen bankers of the past were gone, and the profits were not what they used to be.
+The money now came from a louder, faster world. Trading. Derivatives. Futures. Contracts based on contracts, bets based on bets.
+The derivatives business, the executives had quietly concluded, was now the core earnings power of the entire group.
+So the old bank sent its young men out into that world. And one of them, a back office clerk with no degree, was about to find his battlefield.
+The old Barings had even flirted with disaster once before. A decade earlier, its securities arm had made huge bets in America, lost badly, and the family had to beg other banks for a rescue.
+They survived, promised to be careful, and carried on. The lesson learned was that Barings was too big, too old, and too well connected to fail.
+That sentence, too big to fail, would come back to haunt the entire industry.
+Nick Leeson was not from the world of dinner jackets and country estates. He was loud, he was cheeky, and he was hungry.
+And in the back office, he found something better than a degree. He found that he was very, very good.
+First in London, then in Jakarta, Indonesia, where Barings sent him to untangle a hundred million pounds of bonds that had been sitting in filing cabinets, unclaimed, for years.
+It was the most boring job imaginable. Mountains of paper. Missing certificates. Money stuck in limbo.
+Leeson cleared it. All of it. When he was done, that messy back office was one of the cleanest operations in Asia.
+The bank noticed. This is the thing about Nick Leeson. He was not a fraudster who stumbled into a desk. He was genuinely, spectacularly good at getting things done.
+In 1992, Barings opened a brand new office in Singapore, on a brand new futures exchange called SIMEX. They needed someone to run operations on the trading floor.
+Leeson was twenty five years old. He got the job.
+He and his wife Lisa moved to Singapore, into a world of tropical mornings, air conditioned trading halls, and money moving at the speed of a phone call.
+The SIMEX floor traded futures on the Nikkei 225, Japan's most famous stock index. Buy a contract, and you are betting on the average of two hundred and twenty five giant Japanese companies.
+Leeson ran the desk. Orders came in from London and Tokyo, he executed them on the floor, and his team settled them at the end of the day.
+And then, within a year, something odd happened. The back office clerk from Watford started placing trades of his own.
+London did not just allow it. London celebrated it.
+Within a year, this back office clerk was running Barings' entire trading operation in Singapore, both placing trades and settling them.
+The people checking his homework, and the people doing the homework, were the same person.
+Remember that. It is the mistake that everything else grows from.
+To understand how one man could do so much damage, you need to understand what he was actually trading.
+A futures contract is an agreement to buy or sell something at a fixed price, on a fixed date. Nobody hands you a share or a barrel of oil. You are just betting on where the price goes.
+Because no money changes hands at the start, the bets are enormous compared to the cash you put up. This is called leverage, and it is the engine of every trading story ever told.
+Put down one dollar, control twenty. When you are right, it is beautiful. When you are wrong, the losses grow twenty times faster than your courage.
+And there is a second catch. Every day the market moves against you, the exchange demands more cash, immediately, to prove you can pay. These are margin calls. The market's way of saying, show me the money, today.
+The SIMEX floor in Singapore was loud, sweaty chaos. Hundreds of traders in colored jackets, shouting and waving, hands flashing signals across the pit.
+Above them, on a board, the Nikkei number flickered with every transaction in Tokyo.
+Leeson stood in that storm every day, in his Barings jacket, executing orders with the calm of a man who never seemed to panic.
+The other traders liked him. The exchange liked him. London, eight thousand kilometers away, heard only good things.
+
+# CHAPTER TWO: THE ACCOUNT
+In Singapore, mistakes on the futures market have to be paid for.
+When a broker's trader buys when he was supposed to sell, the error has to go somewhere. On SIMEX, error trades went into an error account.
+Barings in Singapore used error account 99905. But a colleague of Leeson had set up another one, number 88888, a lucky number in Chinese, and London had told them to get rid of it.
+Instead, one day in the summer of 1992, a junior trader made a genuine mistake. He bought twenty contracts when he was told to sell them. The mistake was worth a few thousand pounds.
+Leeson, wanting to protect the young trader and his own reputation, quietly buried the loss in the empty account. 88888.
+Here is the thing about a secret hole. It is very easy to dig, and very hard to fill.
+By the end of 1992, account 88888 held two million pounds of losses.
+Leeson's answer was not to confess. His answer was to trade his way out.
+He had learned a trick from the floor. Every day, the Nikkei 225, Japan's stock index, wobbled up and down in small waves. Leeson sold something called a straddle, pairs of options that made money as long as the market stayed in the middle of the waves.
+Think of it like this. Imagine a shop that sells insurance against earthquakes, in a city where earthquakes never happen.
+Every customer pays a little. Almost every month, nobody claims. The shop keeps the cash.
+In calm markets, the straddle was that shop. Every morning, he collected little payments from traders betting on big moves that never came.
+The machine worked, as long as nothing ever happened.
+Every morning, Leeson was at his desk before six. The Japan market opened while Singapore was still waking up.
+He checked the Nikkei close, worked out where the day's trades would go, and walked onto the floor with a game plan.
+At the end of the day, his team settled every trade, and the numbers were sent to London in reports that Leeson himself controlled.
+That was the trick. Not a hidden bank account in a tax haven. Just a spreadsheet, prepared by the same man who made the losses, reviewed by people who trusted the man who made the profits.
+The front page said profit. The back page, the one nobody requested, said 88888.
+He sent the profits up to London. Barings bosses were thrilled. In 1993, Leeson's desk was officially credited with ten percent of the entire bank's profit.
+In reality, the real number was on the other side of the world, buried in 88888. Twenty three million pounds of losses by the end of 1993.
+But London did not look. Why would they? The star of Singapore kept wiring profits.
+And there is one more thing you need to know about 1993. That was the year the auditors asked their first real question.
+They wanted to know how Barings' Singapore office was reporting its profits. Leeson sent them a neat spreadsheet. The losses were not on it. The auditor signed off, flew home, and the hole kept growing.
+Traders started calling him the King of Singapore. He wore tailor made suits. He and his wife Lisa flew business class. He stayed at the famous Raffles Hotel.
+
+The bonus culture did the rest. Every year of reported profit meant a bigger cheque, a bigger title, and less reason for anyone in London to wonder how a twenty five year old was beating markets that ate professionals for breakfast.
+In the city of London, asking a profitable trader too many questions has always been seen as bad manners. At Barings, it was seen as bad for business.
+Barings gave him a bonus. The bank's leadership talked about him as the future of the firm. Some executives privately admitted they did not fully understand what he was doing, but the money said it was fine.
+And the requests kept coming. Not from Leeson, but to Leeson. From Barings' head office.
+Big clients wanted big trades placed. Tokyo wanted support for Japanese stocks. A scheme called corporate hedging turned his desk into a service center for the bank's biggest clients, moving enormous positions through Singapore.
+Every request gave him more money to work with. And every trade that went wrong gave 88888 more to swallow.
+Understand the psychology of the hole, because it is the most human part of this story.
+The first loss was small. Confessing a small loss would have embarrassed one junior trader, and cost Leeson a little face. So he hid it, and that choice cost him nothing. The hole grew, and still the market was kind, and he traded back most of it.
+Every time the market forgave him, hiding felt smarter than confessing. The hole became a boss he had to feed.
+By 1994, feeding it was his full time job. The legendary profits on the front page and the desperate gamble on the back page were the same desk, the same man, the same morning coffee.
+He later described living with two sets of numbers, terrified every day that a phone call would end it, and relieved every evening when it did not. The longer it went on, the more impossible confessing became. Two million could be explained. Two hundred million could only be buried.
+By the end of 1994, the hidden account held two hundred and eight million pounds of losses.
+That is not a mistake. Two hundred and eight million pounds. In one account, one man, no supervision.
+And he had one answer left. The only answer he had ever used.
+Double it.
+
+# CHAPTER THREE: THE BET
+In January 1995, Leeson made the trade that would kill the bank.
+He stopped selling options, and started buying futures. Huge numbers of them.
+His bet was simple, and by his standards, almost sensible. The Nikkei 225 would stay between nineteen thousand and twenty thousand. He had bet on calm a hundred times before, and calm had always paid.
+If the index stayed in the middle, his new machine printed money and his old losses would melt away. One clean hit, and 88888 would be a memory.
+But this was not the same game anymore. Selling options in a wobbly market is playing small. Buying thousands of futures contracts is standing in front of a train.
+To bet that big, he had to post collateral. Barings in London wired the money. Twenty, thirty, fifty million dollars at a time, believing they were funding the trades of their most profitable office.
+Inside Barings, the money movements had a name that fooled everyone. Margin calls, they called them. Just the cost of doing business.
+Each Nikkei contract had a size that made the arithmetic brutal. Every one point the index moved was worth a large sum per contract.
+Leeson was no longer holding hundreds of contracts. He was holding tens of thousands, on both exchanges in Singapore and Osaka, betting the same way, all at once.
+A one percent move in Japan now cost Barings more than the bank earned in a year. And Japan was not moving one percent. It was falling apart.
+There was a cruel geometry to his position. On the Singapore exchange, and on the exchange in Osaka, Japan, Leeson held the same bet at the same time, on both sides of the sea.
+When Tokyo panicked, both markets moved together, and both books bled together. There was no hedge anywhere in the world that could have saved him. The only exit was a door he refused to walk through, which was to admit the losses and stop.
+On January 17th, 1995, in the early morning, the ground under the city of Kobe, Japan, moved for twenty seconds.
+A 6.9 magnitude earthquake, one of the deadliest in Japanese history. 
+In Kobe, office buildings tipped over like furniture. The port, one of the busiest in the world, went silent.
+Half a million people woke up homeless in the middle of January. And in Singapore, a young English trader looked at a collapsing index and saw, before anything else, a position that was dying.
+More than six thousand people died. Highways collapsed on top of cars. Fires burned through the city.
+The world watched the disaster footage in horror. And on trading floors everywhere, one question was asked, in the coldest possible language. What does this do to the Nikkei?
+The Tokyo stock market opened, and fell. Then it kept falling. The Nikkei dropped below eighteen thousand.
+Leeson's bet was dying, and he did exactly what he had always done.
+He bought more.
+The market fell. He bought more. The market fell again. He bought more still.
+It was not trading anymore. It was a man trying to hold up a falling building with his hands, and London kept sending the money to help.
+Barings had a rule. Nick Leeson could only trade with seven million pounds of his own money.
+To fund the doubling, London quietly rewrote its own rules, again and again, without anyone telling the regulators.
+By the end of February, Barings Singapore had sent more than eight hundred million pounds to fund one man's secret hole.
+Think about that number. Barings' entire capital was around six hundred million pounds. The bank had wired more than it was worth, to one desk, in one city, for one man.
+
+# CHAPTER FOUR: THE PEOPLE WHO LOOKED AWAY
+Here is the question that still gets asked today. Where were the adults?
+The answer is: they were looking, and seeing nothing.
+In 1994, the head of Barings' securities business in South Asia wrote a warning about the Singapore operation. It was blunt. He said running trading and settlement under one unsupervised young man created the risk of unauthorized and unsupervised trading.
+He asked for a separate manager to control the back office. It was a small request. It would have cost Barings almost nothing.
+The request was discussed. The conclusion, in writing, was that Leeson should stay as he was, because he was delivering profits. The back office manager was never hired.
+That same year, Barings' own internal auditors reviewed the Singapore office and flagged it too. One person controlling both trading and settlement was a serious conflict of interest. Their report recommended action. Nobody acted.
+The Bank of England was told Barings was taking big positions in Japan. Barings explained them away as client trades. The explanation was accepted.
+On the Singapore exchange, staff noticed Barings' margin payments kept growing and growing. By early 1995, Barings was posting a giant share of the entire exchange's margin money. They asked. Leeson's team said the trades were for a client, and the client's name could not be shared.
+On one occasion, an auditor asked to see how Barings' Singapore money was being used. Leeson showed him a ledger. The largest numbers in it, the secret account, had simply been left out.
+And in London, there was the report. A 1994 risk report had listed Nick Leeson as a risk so serious it used the word risk twice on one page. It recommended removing his control over both sides of his desk.
+The report arrived, and sat in a drawer.
+The Singapore exchange did its own homework too. It asked Barings' London office directly for confirmation of the client behind the Singapore trades.
+London replied with a letter. The trades were proper, it said. The bank accepted full responsibility.
+An exchange had asked, in writing, whether one of its members was hiding something. The member said no, and that was enough. Everyone believed the name. The name had been trusted since 1762.
+Because here is what everyone saw instead. Singapore was the most profitable office in the entire bank. In 1994 alone, Leeson's desk claimed twenty million pounds of profit.
+Nobody wants to interrogate the golden goose.
+There was even a moment, in January 1995, when one senior manager in London grew suspicious and demanded answers about where the margin money was going. Leeson sent back confident explanations. The manager backed down.
+So the wires kept coming, the losses kept doubling, and the men in London kept believing a twenty seven year old who never stopped saying the same sentence.
+In the final months, the cash requests became a conveyor belt. One week it was twenty five million dollars, the next, thirty. London's treasury sent it, logged it, and asked no hard questions, because the Singapore office had never, in three years, produced a number that was not wonderful.
+The people wiring the money had never met the man receiving it. The people auditing the bank had never seen the account. The board discussed profits by percentage, and risk by reputation.
+The market will come back. I just need more time.
+
+# CHAPTER FIVE: THE CLIMAX
+By late February 1995, the Nikkei was collapsing and Leeson's positions were losing more money every single day.
+He was now betting the bank's entire capital on the Nikkei closing above eighteen thousand five hundred. Some days, his bets were so large they moved the entire Japanese market, and traders on other exchanges could see it. Somebody out there is fighting the market, they whispered. They had no idea it was one man.
+That February, Leeson's desk bought so many Nikkei futures that Barings had built a position worth billions of dollars. Larger than the entire net worth of the bank.
+London was still wiring money on the 23rd of February. That same morning, Leeson printed his final profit and loss statement, looked at the number, and understood it was over.
+The number was so large it did not look real. Close to eight hundred and twenty seven million pounds. Nearly one and a half billion dollars.
+He knew the end when he saw it. He had doubled until there was nothing left to double.
+The last week had a rhythm to it, and the rhythm was a countdown.
+Each morning, the Nikkei opened lower, or bounced just enough to give him hope. Each afternoon, the margin desk called Singapore. Each evening, another wire request went to London.
+Leeson still believed, right up to the final morning, that one strong market day could save him. He had lived inside that belief for three years. It had always come true before.
+On his last day, he did the thing he had done thousands of times. He checked the market, placed the trades, and walked out into the Singapore heat.
+He just never came back.
+He wrote the note. I'm sorry to leave you with this situation.
+He and Lisa took a bag, went to the airport, and flew to Kuala Lumpur.
+The next morning, February 24th, Barings executives in London opened the Singapore books, and finally saw 88888.
+
+In the Barings boardroom, phones rang all morning. Clients called to ask if their money was safe. The bank's own traders called from Tokyo, asking what to do with the positions.
+Nobody could answer, because nobody could say how big the positions really were. The one man who knew was on a plane over the Indian Ocean.
+For the first time, they understood there was no client. There was no profit. There was one man, and a hole deeper than the bank.
+The chief executive was on a plane. The deputies ran from meeting to meeting with printouts, hoping the number would get smaller. It only got bigger.
+They called the Bank of England. Over that weekend, the Old Lady of Threadneedle Street tried to do what it had done in every crisis for two hundred years. Organize a rescue.
+In a room overlooking the city, the Bank gathered the heads of Britain's biggest banks and asked for money. Around six hundred million pounds, to close Leeson's positions and save Barings.
+But the number kept growing as Asian markets opened and closed. Leeson's open positions lost money every hour they stayed alive. The Nikkei kept falling.
+Some banks were willing to chip in, with conditions. Nobody would write a check that big for a hole with no bottom.
+And there was a deeper fear in that room. Barings had taken undisclosed risks. If the crown jewel of British banking had been secretly gambling, what were the lesser banks hiding?
+On Sunday, February 26th, 1995, Barings was declared insolvent.
+The news broke on Monday morning, and the reaction was disbelief, then fear, then a strange kind of awe.
+Barings was not just a bank. It was an institution. It had survived the South Sea Bubble, the panic of 1890, the crash of 1929. Generations of bankers had grown up believing that if the world ended, Barings would still be there, opening its mail.
+Financial pages from London to Tokyo to New York ran the same stunned headline in different fonts. One trader. One bank. One pound.
+For days, analysts counted the ways a single desk could hidden from four continents of supervisors, and kept arriving at the same uncomfortable answer. Nobody was actually looking.
+The oldest merchant bank in Britain was dead.
+And here is the detail that made headlines around the world. A few days later, the Dutch bank ING bought the entire remains of Barings.
+For one pound.
+
+# CHAPTER SIX: THE AFTERMATH
+Leeson did not get far.
+From Kuala Lumpur he flew to Frankfurt, and on February 28th, German police arrested him at the airport as he tried to fly on to London.
+He wanted to come home to face a British court. Germany sent him to Singapore instead, where he had made the trades.
+The flight back to Asia, in the custody of police, took him over the same markets he had broken.
+In court, he pleaded guilty to fraud and forgery. The judge called it the most serious fraud of its kind in the history of finance, and sentenced him to six and a half years in one of Asia's toughest prisons.
+He was twenty eight years old.
+In prison, the man who had flown business class slept in a cell with six other inmates, earned fifty cents a day sewing sheets, and was beaten by other prisoners.
+Then his body started failing. Doctors found cancer in his colon. He had chemotherapy while chained to a hospital bed.
+In 1999, he was released early for good behavior. He walked out of Changi Prison thirty one years old, bald from chemo, and one of the most famous criminals in the world.
+The world had moved on, but not far. Newspapers still called him the man who broke the bank. Everyone wanted to know the same thing. Did you act alone?
+His answer, for the rest of his life, has been yes. And the investigations, the court records, and the bank's own reports have never found a hidden partner. The account was his. The trades were his. The signatures were his.
+Four thousand Barings employees woke up to a new employer, and many never trusted a bank again.
+ING kept the name, kept most of the staff, and quietly retired the family portraits. The Baring family lost its bank, its reputation, and its place in history in the space of a weekend.
+The famous partners had spent decades lending to governments. Their empire ended because a young man from Watford did not want to tell his boss about a two thousand pound mistake.
+The Queen's bank was gone. The auditors who signed off on Barings' books were fined. The regulators in London produced reports blaming everyone, which is another way of blaming no one.
+
+Exchanges introduced clearer rules on how much of the market one member could hold. Banks hired armies of risk officers, built systems that flagged any trader who both made money and controlled his own paperwork.
+The job title risk manager was born in that era, in the rubble of Barings. So was the phrase operational risk, which is banker language for the damage a human being can do.
+And the rules of banking changed, at least on paper. No trader, anywhere, could again both place the bets and settle the scores. Segregation of duties became the first commandment of every bank control manual written since.
+Leeson wrote a book, Rogue Trader. It became a movie with Ewan McGregor. He beat the cancer. Today he gives speeches about risk, and follows his true passion, golf.
+In Britain, the collapse became a national obsession. Cartoons showed a boy in a trader's jacket knocking over a giant bank like a stack of blocks.
+Parliament held hearings. Books were written by the bankers, by the lawyers, and finally by the man himself.
+And every version told the same uncomfortable story. The fault line ran not through Singapore, but through London, through every desk where a warning was read and filed.
+But the question the story always comes back to is the one nobody in London could answer.
+How does a bank spend two hundred and thirty three years becoming untouchable, and let one man end it, from an office in Singapore, with a pen, a phone, and an account nobody checked?
+
+# CHAPTER SEVEN: THE LESSON
+Because the scariest part of this story is not Nick Leeson.
+It is that everything he did was invisible, but not hidden.
+The account existed in the records. The losses were in the numbers. The wires to Singapore were enormous. The auditors flagged the risk. The exchange asked questions. A risk report used the word risk twice.
+Every alarm in the building was ringing, quietly.
+Nobody listened, because the man ringing them was making money.
+And that is the final thought I want to leave you with.
+Every fraud in history has the same shape. Not a mastermind who outsmarted everyone, but an ordinary person who made a small mistake, and a room full of intelligent people who decided not to look at the numbers, because the numbers were good.
+Barings did not die because Nick Leeson was a genius.
+If you think this is an old story with no modern echo, consider this. In 2008, another young trader in France hid fifty billion euros of unauthorized bets inside another old bank, and it nearly collapsed too.
+The pattern was almost identical. A trusted junior trader. A small hidden loss. Doubling. Wires from head office. Auditors one signature away from the truth.
+Same shape. Same silence. Same sentence at the end of the report. The controls existed on paper.
+Every one of those disasters had a paper trail that could have stopped it. The lesson is never that controls are useless.
+The lesson is that controls are people. A report in a drawer is not a control. A warning nobody reads is not a warning. A rule the boss quietly waives for his best earner is an invitation.
+If you work with numbers, in any job, remember the account number 88888. It was not hidden in a vault. It was hiding in plain sight, in a spreadsheet, on a page everyone had the power to turn.
+The question is never whether the numbers exist. The question is whether anyone is willing to look at the ones they do not like.
+It died because for three years, the most profitable thing a bank can do, is not ask.
+If this story kept you watching, there is another one just like it on this channel. The next documentary is already waiting. Subscribe to Stickora, and I'll see you in the next one.
