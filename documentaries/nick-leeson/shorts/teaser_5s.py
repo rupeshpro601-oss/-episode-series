@@ -1,12 +1,16 @@
 #!/usr/bin/env python3
 """Render the STICKORA 5-second vertical teaser: 1080x1920, 30fps, 5 scenes x 1s.
 
-House look: near-black stage, cream/gold/red condensed caps, cream nametag pill,
-gold hairlines, paper grain, stamp. No external footage needed.
+Look matched to frames pulled from the channel's Leeson film
+(Nick_Leeson_The_Trader_Who_Broke_The_Bank_720p.mp4.00.part):
+warm cream paper (#F3E9D1) with a light centre and paper speckles, deep-green
+trim bars top and bottom, near-black wobbly ink outlines, flat yellow / beige /
+red fills, hand-lettered caps captions, one idea per frame, hard cuts.
 
 Run:  ./.venv/bin/python documentaries/nick-leeson/shorts/teaser_5s.py
-Deps: pillow, imageio-ffmpeg (see brand/fonts for the bundled type)
+Deps: pillow, imageio-ffmpeg (type lives in brand/fonts)
 """
+import math
 import os
 import random
 import subprocess
@@ -17,17 +21,22 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
 FONTS = os.path.join(ROOT, "brand", "fonts")
-ENDCARD = os.path.join(ROOT, "brand", "stickora_endcard.png")
 OUT = os.path.join(HERE, "The_Teaser_5s_1080x1920.mp4")
 
 W, H, FPS, SCENE = 1080, 1920, 30, 1.0
 N_SCENES = 5
 FRAMES_PER_SCENE = int(FPS * SCENE)
 
-CREAM = (247, 242, 230)
-GOLD = (240, 197, 90)
-RED = (205, 40, 40)
-INK = (11, 12, 14)
+# Sampled from the film frames
+PAPER = (243, 233, 209)
+PAPER_LIGHT = (250, 245, 228)
+PAPER_EDGE = (214, 204, 180)
+GREEN = (47, 107, 70)
+INK = (42, 38, 32)
+RED = (168, 58, 48)
+YELLOW = (232, 200, 106)
+BEIGE = (214, 203, 176)
+BAR_TOP, BAR_BOTTOM = 14, 20
 
 _cache = {}
 
@@ -39,61 +48,128 @@ def font(name, size):
     return _cache[key]
 
 
-def anton(size):
-    return font("Anton-Regular.ttf", size)
+def has_glyph(fnt, ch):
+    return fnt.getmask(ch).getbbox() is not None
 
 
-def bebas(size):
-    return font("BebasNeue-Regular.ttf", size)
+def marker(size):
+    """Hand-lettered caps face; falls back if a glyph (like £) is missing."""
+    f = font("PermanentMarker-Regular.ttf", size)
+    if not has_glyph(f, "£"):
+        f = font("PatrickHand-Regular.ttf", size)
+    return f
+
+
+def hand(size):
+    return font("PatrickHand-Regular.ttf", size)
 
 
 def ease(t):
     return 1.0 - (1.0 - max(0.0, min(1.0, t))) ** 3
 
 
-def backdrop():
-    """Vertical gradient stage plus a faint warm glow behind the subject."""
-    img = Image.new("RGB", (W, H), INK)
-    d = ImageDraw.Draw(img)
-    for y in range(H):
-        k = y / H
-        a = int(6 + 14 * (1 - abs(k - 0.45) * 2))
-        d.line([(0, y), (W, y)], fill=(INK[0] + a // 4, INK[1] + a // 5, INK[2] + a // 6))
-    glow = Image.new("L", (24, 43), 0)
-    gp = glow.load()
-    for y in range(43):
-        for x in range(24):
-            dx = (x - 11.5) / 12.0
-            dy = (y - 19.0) / 21.5
-            r = (dx * dx + dy * dy) ** 0.5
-            gp[x, y] = int(60 * max(0.0, 1.0 - r) ** 2)
-    warm = Image.new("RGB", (W, H), (74, 52, 18))
-    img = Image.composite(warm, img, glow.resize((W, H), Image.BICUBIC).point(lambda v: v))
+# ---------------------------------------------------------------- paper stage
+
+def paper_backdrop():
+    sm = Image.new("RGB", (54, 96), PAPER)
+    px = sm.load()
+    for y in range(96):
+        for x in range(54):
+            dx = (x - 26.5) / 27.0
+            dy = (y - 43.0) / 47.0
+            d = min(1.0, (dx * dx + dy * dy) ** 0.5)
+            k = (1.0 - d) ** 1.25
+            px[x, y] = tuple(
+                int(PAPER_EDGE[i] + (PAPER_LIGHT[i] - PAPER_EDGE[i]) * k) for i in range(3)
+            )
+    img = sm.resize((W, H), Image.BICUBIC)
+
+    # paper speckles / fibres, same density feel as the film
+    rnd = random.Random(11)
+    d = ImageDraw.Draw(img, "RGBA")
+    for _ in range(2600):
+        x, y = rnd.uniform(0, W), rnd.uniform(BAR_TOP, H - BAR_BOTTOM)
+        r = rnd.uniform(0.7, 2.4)
+        a = rnd.randint(10, 34)
+        d.ellipse([x - r, y - r, x + r, y + r], fill=(150, 138, 112, a))
+    for _ in range(26):
+        x, y = rnd.uniform(0, W), rnd.uniform(0, H)
+        d.ellipse(
+            [x, y, x + rnd.uniform(30, 90), y + rnd.uniform(20, 60)],
+            fill=(196, 186, 160, rnd.randint(4, 10)),
+        )
+
+    # trim bars
+    d.rectangle([0, 0, W, BAR_TOP], fill=GREEN)
+    d.rectangle([0, H - BAR_BOTTOM, W, H], fill=GREEN)
     return img
 
 
-def vignette():
-    sm = Image.new("L", (16, 28), 0)
-    px = sm.load()
-    for y in range(28):
-        for x in range(16):
-            dx = (x - 7.5) / 8.6
-            dy = (y - 13.5) / 15.0
-            px[x, y] = int(150 * max(0.0, ((dx * dx + dy * dy) ** 0.5) - 0.22) ** 1.5)
-    return sm.resize((W, H), Image.BICUBIC)
+def paper_grain():
+    rnd = random.Random(7)
+    return Image.effect_noise((W, H), 18).convert("RGB")
 
 
-def noise_tile():
-    random.seed(7)
-    return Image.effect_noise((W, H), 26).convert("RGB")
+STAGE = paper_backdrop()
+GRAIN = paper_grain()
 
 
-VIG = vignette()
-GRAIN = noise_tile()
-STAGE = backdrop()
+# ---------------------------------------------------------------------- ink
+
+def wob(p0, p1, amp, seed, steps=40):
+    dx, dy = p1[0] - p0[0], p1[1] - p0[1]
+    length = math.hypot(dx, dy) or 1.0
+    nx, ny = -dy / length, dx / length
+    pts = []
+    for i in range(steps + 1):
+        t = i / steps
+        n = amp * (
+            math.sin(t * 6.3 + seed) * 0.6
+            + math.sin(t * 15.7 + seed * 2.3) * 0.3
+            + math.sin(t * 31.0 + seed * 0.7) * 0.1
+        )
+        pts.append((p0[0] + dx * t + nx * n, p0[1] + dy * t + ny * n))
+    return pts
 
 
-def text_layer(text, fnt, fill, tracking=0, rot=0.0):
+def line(d, p0, p1, color=INK, width=6, amp=2.0, seed=1.0):
+    d.line(wob(p0, p1, amp, seed), fill=color, width=width, joint="curve")
+    for p in (p0, p1):
+        d.ellipse([p[0] - width / 2, p[1] - width / 2, p[0] + width / 2, p[1] + width / 2], fill=color)
+
+
+def rect(d, box, color=INK, width=6, amp=2.0, seed=1.0):
+    x0, y0, x1, y1 = box
+    line(d, (x0, y0), (x1, y0), color, width, amp, seed)
+    line(d, (x1, y0), (x1, y1), color, width, amp, seed + 2.1)
+    line(d, (x1, y1), (x0, y1), color, width, amp, seed + 4.3)
+    line(d, (x0, y1), (x0, y0), color, width, amp, seed + 6.7)
+
+
+def poly(d, pts, fill=None, color=INK, width=6, amp=1.6, seed=1.0, close=True):
+    if fill:
+        d.polygon(pts, fill=fill)
+    n = len(pts)
+    last = n if close else n - 1
+    for i in range(last):
+        a, b = pts[i], pts[(i + 1) % n]
+        line(d, a, b, color, width, amp, seed + i * 1.7)
+
+
+def ellipse(d, cx, cy, rx, ry, color=INK, width=6, amp=1.8, seed=1.0, fill=None, steps=90):
+    pts = []
+    for i in range(steps):
+        a = 2 * math.pi * i / steps
+        n = amp * (math.sin(a * 3 + seed) * 0.6 + math.sin(a * 7 + seed * 2) * 0.4)
+        pts.append((cx + (rx + n) * math.cos(a), cy + (ry + n) * math.sin(a)))
+    d.polygon(pts, fill=fill) if fill else None
+    pts.append(pts[0])
+    d.line(pts, fill=color, width=width, joint="curve")
+
+
+# ------------------------------------------------------------------- typography
+
+def text_layer(text, fnt, fill, tracking=0, rot=0.0, pad=70):
     probe = ImageDraw.Draw(Image.new("L", (8, 8)))
     bbox = probe.textbbox((0, 0), text, font=fnt)
     if tracking:
@@ -102,7 +178,6 @@ def text_layer(text, fnt, fill, tracking=0, rot=0.0):
     else:
         total = bbox[2] - bbox[0]
     hgt = bbox[3] - bbox[1]
-    pad = 60
     layer = Image.new("RGBA", (int(total) + 2 * pad, hgt + 2 * pad), (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
     if tracking:
@@ -117,114 +192,138 @@ def text_layer(text, fnt, fill, tracking=0, rot=0.0):
     return layer
 
 
-def put(img, layer, cx, cy, shadow=0.55):
+def paste(img, layer, cx, cy, rot=0.0, shadow=70, offset=(7, 12)):
+    if rot:
+        layer = layer.rotate(rot, resample=Image.BICUBIC, expand=True)
     if shadow:
-        sh = Image.new("RGBA", layer.size, (0, 0, 0, 0))
-        sh.paste(Image.new("RGBA", layer.size, (0, 0, 0, int(255 * shadow))), (0, 0), layer)
-        sh = sh.filter(ImageFilter.GaussianBlur(10))
-        img.alpha_composite(sh, (int(cx - layer.width / 2) + 5, int(cy - layer.height / 2) + 9))
+        a = layer.split()[3]
+        sh = Image.new("RGBA", layer.size, (120, 106, 82, 0))
+        sh.putalpha(a.point(lambda v: int(v * shadow / 255)))
+        sh = sh.filter(ImageFilter.GaussianBlur(14))
+        img.alpha_composite(sh, (int(cx - layer.width / 2) + offset[0], int(cy - layer.height / 2) + offset[1]))
     img.alpha_composite(layer, (int(cx - layer.width / 2), int(cy - layer.height / 2)))
 
 
-def kicker(img, text, cx, y, color=GOLD, size=46, tracking=7):
-    put(img, text_layer(text, bebas(size), color, tracking), cx, y, shadow=0.35)
+def fit(size, text, maxw=880, track=3):
+    f = marker(size)
+    while f.size > 24:
+        probe = ImageDraw.Draw(Image.new("L", (8, 8)))
+        w = sum(probe.textlength(c, font=f) for c in text) + track * (len(text) - 1)
+        if w <= maxw:
+            return f
+        f = marker(int(f.size * 0.94))
+    return f
 
 
-def headline(img, text, cx, y, color=CREAM, size=150, rot=0.0, drift=0.0):
-    put(img, text_layer(text, anton(size), color, rot=rot), cx, y + drift)
+def caps(img, text, y, size=120, color=INK, rot=-1.0, track=3, drift=0.0, maxw=880):
+    f = fit(size, text, maxw, track)
+    paste(img, text_layer(text, f, color, track, rot), W / 2, y + drift, shadow=0)
 
 
-def chrome(img, tag, badge="FULL FILM"):
-    """Nametag pill top-left, gold hairlines, gold badge bottom."""
+def caption(img, text, y, size=54, color=INK, track=2, rot=-0.8, drift=0.0):
+    paste(img, text_layer(text, marker(size), color, track, rot), W / 2, y + drift, shadow=0)
+
+
+def underline(img, cx, y, width=520, color=RED, w=7, seed=3.0):
+    half = width / 2
     d = ImageDraw.Draw(img)
-    d.line([(64, 150), (W - 64, 150)], fill=GOLD + (150,), width=3)
-    d.line([(64, H - 150), (W - 64, H - 150)], fill=GOLD + (150,), width=3)
+    line(d, (cx - half, y), (cx + half, y + 6), color, w, 2.6, seed)
 
-    f = bebas(52)
-    track = 5
-    probe = ImageDraw.Draw(Image.new("L", (8, 8)))
-    tw = sum(probe.textlength(c, font=f) for c in tag) + track * (len(tag) - 1)
-    pad_x, h = 34, 84
-    x0, y0 = 76, 196
-    d.rounded_rectangle([x0, y0, x0 + tw + 2 * pad_x, y0 + h], radius=h // 2, fill=CREAM)
-    x = x0 + pad_x
-    for c in tag:
-        d.text((x, y0 + 12), c, font=f, fill=(16, 16, 18))
-        x += probe.textlength(c, font=f) + track
 
-    bf = bebas(44)
-    btrack = 6
-    bw = sum(probe.textlength(c, font=bf) for c in badge) + btrack * (len(badge) - 1)
-    bx0, by0 = W - 76 - (bw + 68), H - 268
-    d.rounded_rectangle([bx0, by0, bx0 + bw + 68, by0 + 76], radius=38, fill=GOLD)
-    x = bx0 + 34
-    for c in badge:
-        d.text((x, by0 + 12), c, font=bf, fill=(18, 16, 10))
-        x += probe.textlength(c, font=bf) + btrack
-    return img
+# ---------------------------------------------------------------------- scenes
+
+def lay(w, h):
+    return Image.new("RGBA", (w, h), (0, 0, 0, 0))
 
 
 def scene_title(img, t):
-    e = ease(t / 0.55)
-    chrome(img, "STICKORA")
-    kicker(img, "A STICKORA DOCUMENTARY", W / 2, 640, CREAM, 44, 9)
-    headline(img, "THE TRADER", W / 2, 810, CREAM, 140, -1.5, 70 * (1 - e))
-    headline(img, "WHO BROKE", W / 2, 960, CREAM, 140, 1.5, 70 * (1 - e))
-    headline(img, "THE BANK", W / 2, 1120, GOLD, 150, -2.0, 70 * (1 - e))
-    kicker(img, "BARINGS  ·  1995", W / 2, 1300, (247, 242, 230), 44, 8)
+    e = ease(t / 0.5)
+    card = lay(420, 400)
+    d = ImageDraw.Draw(card)
+    tri = [(210, 40), (395, 335), (25, 335)]
+    poly(d, tri, YELLOW, INK, 7, 2.2, 1.0)
+    bang = text_layer("!", marker(210), INK, 0, 0, pad=8)
+    card.alpha_composite(bang, (int(210 - bang.width / 2), int(150 - bang.height / 2)))
+    paste(img, card, W / 2, 470 + 30 * (1 - e), shadow=55)
+
+    caps(img, "THE TRADER", 830, 122, INK, -1.5, drift=60 * (1 - e))
+    caps(img, "WHO BROKE", 960, 122, INK, 1.2, drift=60 * (1 - e))
+    caps(img, "THE BANK", 1100, 132, RED, -1.8, drift=60 * (1 - e))
+    caption(img, "BARINGS  ·  1995", 1265, 54, INK, 3, -0.4, drift=40 * (1 - e))
     return img
 
 
 def scene_account(img, t):
     e = ease(t / 0.5)
-    chrome(img, "THE ACCOUNT")
-    d = ImageDraw.Draw(img)
-    r = int(355 * (0.92 + 0.08 * e))
-    d.ellipse([W / 2 - r, 950 - r, W / 2 + r, 950 + r], outline=GOLD + (110,), width=8)
-    kicker(img, "ONE TRADER.", W / 2, 500, CREAM, 66, 8)
-    headline(img, "88888", W / 2, 950, RED, 300, -3.0, 60 * (1 - e))
-    kicker(img, "ONE SECRET ACCOUNT.", W / 2, 1400, GOLD, 66, 8)
-    kicker(img, "ESC  88888", W / 2, 1490, (247, 242, 230), 34, 12)
+    card = lay(860, 900)
+    d = ImageDraw.Draw(card)
+    rect(d, (30, 30, 830, 870), INK, 7, 2.4, 1.0)
+    head = text_layer("ERROR ACCOUNT", marker(66), INK, 2, 0)
+    card.alpha_composite(head, (int(430 - head.width / 2), 70))
+    line(d, (110, 190), (750, 196), INK, 5, 2.0, 9.0)
+    big = text_layer("88888", fit(230, "88888", 600, 0), RED, 0, 0)
+    card.alpha_composite(big, (int(430 - big.width / 2), 250))
+    for i in range(4):
+        y = 640 + i * 54
+        line(d, (110, y), (rnd_end(i), y + 3), (170, 158, 132), 6, 1.6, 3 + i)
+    paste(img, card, W / 2, 930 + 34 * (1 - e), rot=-2.6, shadow=85)
+    caption(img, "ONE SECRET ACCOUNT", 1520, 56, INK, 3, -0.5, drift=40 * (1 - e))
     return img
+
+
+def rnd_end(i):
+    return 700 - (i % 3) * 90
 
 
 def scene_money(img, t):
     e = ease(t / 0.5)
-    chrome(img, "THE BET")
-    kicker(img, "SENT TO JAPAN", W / 2, 620, CREAM, 64, 8)
-    headline(img, "£800,000,000", W / 2, 880, GOLD, 128, -1.5, 70 * (1 - e))
-    d = ImageDraw.Draw(img)
-    d.line([(300, 1030), (W - 300, 1030)], fill=RED + (200,), width=6)
-    kicker(img, "IN ONE YEAR", W / 2, 1120, CREAM, 50, 10)
-    kicker(img, "LOSSES  £208,000,000", W / 2, 1300, RED, 56, 6)
+    caption(img, "SENT TO JAPAN", 700, 58, INK, 3, -0.4)
+    card = lay(880, 620)
+    d = ImageDraw.Draw(card)
+    rect(d, (30, 30, 850, 590), INK, 7, 2.2, 5.0)
+    line(d, (110, 110), (110, 520), INK, 6, 1.8, 2.0)
+    line(d, (110, 520), (800, 520), INK, 6, 1.8, 4.0)
+    pts = [(150, 180), (300, 250), (430, 330), (560, 390), (700, 470)]
+    for i in range(len(pts) - 1):
+        line(d, pts[i], pts[i + 1], RED, 8, 2.2, 1.5 + i * 2)
+    for p in pts:
+        d.ellipse([p[0] - 9, p[1] - 9, p[0] + 9, p[1] + 9], fill=RED)
+    lab = text_layer("£800m", marker(64), INK, 0, 0)
+    card.alpha_composite(lab, (int(700 - lab.width / 2), 85))
+    paste(img, card, W / 2, 1080 + 30 * (1 - e), rot=1.8, shadow=80)
+    caption(img, "LOSSES  £208,000,000", 1470, 58, RED, 2, 0.6, drift=40 * (1 - e))
     return img
 
 
 def scene_stamp(img, t):
     e = ease(t / 0.5)
-    chrome(img, "THE END")
-    kicker(img, "A 233-YEAR-OLD BANK", W / 2, 660, CREAM, 60, 7)
-    kicker(img, "SOLD FOR ONE POUND", W / 2, 760, CREAM, 60, 7)
-    layer = text_layer("SOLD £1", anton(150), RED)
-    box = Image.new("RGBA", (layer.width + 40, layer.height + 40), (0, 0, 0, 0))
-    box.alpha_composite(layer, (20, 20))
-    bd = ImageDraw.Draw(box)
-    bd.rounded_rectangle([18, 18, box.width - 18, box.height - 18], radius=26, outline=RED + (235,), width=10)
-    box = box.rotate(-6.0, resample=Image.BICUBIC, expand=True)
-    put(img, box, W / 2, 1030, shadow=0.35)
-    kicker(img, "1762  —  1995", W / 2, 1400, GOLD, 46, 9)
+    caption(img, "A 233-YEAR-OLD BANK", 720, 58, INK, 3, -0.4)
+    card = lay(800, 620)
+    d = ImageDraw.Draw(card)
+    rect(d, (30, 30, 770, 590), RED, 12, 3.0, 2.0)
+    rect(d, (62, 62, 738, 558), RED, 5, 3.0, 6.0)
+    sold = text_layer("SOLD", marker(110), RED, 6, 0)
+    card.alpha_composite(sold, (int(400 - sold.width / 2), 110))
+    pound = text_layer("£1", hand(250), RED, 0, 0)
+    card.alpha_composite(pound, (int(400 - pound.width / 2), 250))
+    paste(img, card, W / 2, 1080 + 26 * (1 - e), rot=-7.0, shadow=75)
+    caption(img, "1762  —  1995", 1500, 56, INK, 4, -0.5, drift=40 * (1 - e))
     return img
 
 
 def scene_end(img, t):
     e = ease(t / 0.6)
-    card = Image.open(ENDCARD).convert("RGB").resize((W, H), Image.LANCZOS)
-    zoom = 1.0 + 0.03 * e
-    if zoom > 1.0:
-        zw, zh = int(W * zoom), int(H * zoom)
-        big = card.resize((zw, zh), Image.LANCZOS)
-        card = big.crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
-    img.paste(card, (0, 0))
+    caps(img, "WATCH THE", 780, 118, INK, -1.2, drift=40 * (1 - e))
+    caps(img, "FULL FILM", 930, 132, RED, 1.4, drift=40 * (1 - e))
+    underline(img, W / 2, 1040, 620, GREEN, 9, 5.0)
+
+    # hand-drawn arrow, pointing down
+    d = ImageDraw.Draw(img)
+    line(d, (W / 2, 1130), (W / 2, 1330), GREEN, 9, 3.0, 2.0)
+    line(d, (W / 2, 1330), (W / 2 - 62, 1246), GREEN, 9, 2.4, 4.0)
+    line(d, (W / 2, 1330), (W / 2 + 62, 1246), GREEN, 9, 2.4, 6.0)
+
+    caption(img, "STICKORA  ·  DOCUMENTARIES", 1520, 56, INK, 5, -0.4, drift=30 * (1 - e))
     return img
 
 
@@ -237,26 +336,21 @@ def frame(n):
     img = STAGE.copy().convert("RGBA")
     img = SCENES[idx](img, t)
 
-    # gentle push-in on every scene
-    scale = 1.0 + 0.02 * t
+    # gentle push-in, like the film's slow camera drift
+    scale = 1.0 + 0.022 * t
     if scale > 1.0:
         zw, zh = int(W * scale), int(H * scale)
         big = img.convert("RGB").resize((zw, zh), Image.BICUBIC)
         img = big.crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H)).convert("RGBA")
 
-    black = Image.new("L", VIG.size, 0)
-    img.alpha_composite(Image.merge("RGBA", (black, black, black, VIG)))
+    gx, gy = (n * 37) % 200, (n * 61) % 140
+    grain = GRAIN.crop((gx, gy, gx + W - 200, gy + H - 140)).resize((W, H), Image.BILINEAR)
+    img = Image.blend(img.convert("RGB"), grain, 0.028).convert("RGBA")
 
-    # paper grain, drifting per frame
-    gx, gy = (n * 37) % 220, (n * 61) % 160
-    grain = GRAIN.crop((gx, gy, gx + W - 220, gy + H - 160)).resize((W, H), Image.BILINEAR)
-    img = Image.blend(img.convert("RGB"), grain, 0.045).convert("RGBA")
-
-    # cut flash
-    local = n % FRAMES_PER_SCENE
-    if local < 3:
-        flash = Image.new("RGBA", (W, H), CREAM + (max(0, 22 - local * 8),))
-        img.alpha_composite(flash)
+    # trim bars last so the push-in crop never eats them
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, BAR_TOP], fill=GREEN)
+    d.rectangle([0, H - BAR_BOTTOM, W, H], fill=GREEN)
     return img.convert("RGB")
 
 
@@ -264,7 +358,8 @@ def main():
     import imageio_ffmpeg
 
     total = FRAMES_PER_SCENE * N_SCENES
-    tmp = tempfile.mkdtemp(prefix="teaser_")
+    tmp = os.path.join(ROOT, ".preview", "stills")
+    os.makedirs(tmp, exist_ok=True)
     cmd = [
         imageio_ffmpeg.get_ffmpeg_exe(), "-y",
         "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
@@ -274,7 +369,7 @@ def main():
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
     for n in range(total):
         f = frame(n)
-        if n in (0, FRAMES_PER_SCENE * 1, FRAMES_PER_SCENE * 2, FRAMES_PER_SCENE * 3, FRAMES_PER_SCENE * 4 + 8):
+        if n % FRAMES_PER_SCENE == FRAMES_PER_SCENE - 6:
             f.save(os.path.join(tmp, f"still_{n:03d}.png"))
         p.stdin.write(f.tobytes())
     p.stdin.close()
