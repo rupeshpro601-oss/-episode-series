@@ -109,13 +109,13 @@ def scene_title(img, f, t):
     drop = 8
     k = min(1.0, (f + 1) / drop)
     y = -260 + (470 + 260) * ease_back(k)
-    if f == drop:
+    if drop <= f < drop + 1:
         y = 470 + 16
         dust(img, W / 2, 640, 0.15, 220)
-    elif f == drop + 1:
+    elif drop + 1 <= f < drop + 2:
         y = 470 - 6
         dust(img, W / 2, 640, 0.45, 260)
-    elif f == drop + 2:
+    elif drop + 2 <= f < drop + 3:
         dust(img, W / 2, 640, 0.8, 290)
 
     card = Image.new("RGBA", (440, 430), (0, 0, 0, 0))
@@ -231,7 +231,7 @@ def scene_stamp(img, f, t):
         scale, rot, cy, alpha = 1.0 + 0.05 * (1 - ease_out(k)), -7, 1080, 1.0
     place(img, card, W / 2, cy, scale=scale, rot=rot, alpha=alpha, shadow=40 if f < land else 80)
 
-    if f == land or f == land + 1:
+    if land <= f < land + 2:
         layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
         splat(ImageDraw.Draw(layer), W / 2, 1080, 330, 12, 4, RED)
         img.alpha_composite(layer)
