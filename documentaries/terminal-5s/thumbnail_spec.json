@@ -1,0 +1,13 @@
+{
+ "hero_cx_frac": 0.42, "hero_w": 560, "panel_x": 640, "seed": 21,
+ "text_y0": 60, "line_gap": 8,
+ "lines": [
+  ["18 YEARS.", [247,242,230], 92, -2],
+  ["ONE TERMINAL.", [245,205,100], 84, 2],
+  ["NEVER LEFT.", [235,80,70], 96, -2]
+ ],
+ "sub": ["the man who lived", "in a paris airport"],
+ "stamp": {"text": "TRUE STORY", "size": 30, "color": [235,80,70], "border": [235,80,70]},
+ "badge": "FULL FILM",
+ "nametag": "MEHRAN NASSERI"
+}

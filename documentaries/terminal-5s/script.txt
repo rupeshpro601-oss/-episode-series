@@ -1,0 +1,32 @@
+THE TERMINAL MAN — 5-second micro documentary (Stickora style)
+Format: 9:16 vertical, 1080x1920, 30 fps, 5 scenes x 1 second each.
+Palette: dark navy (#0B1220 -> #16203A), cream [247,242,230], yellow [245,205,100], red [235,80,70].
+Scene variety per master short prompt: wide -> closeup -> medium -> detail -> branded end card.
+
+CAST DESIGN SHEET (per brand/CHARACTERS.md — unique to this film, never reused)
+- mehran: skin #C9A06A, long grey hair (#B8B4AC) + full grey beard, long tan coat
+  (#8A7A5E), calm/serene default expression, silhouette = coat + suitcase.
+  (Mehran Karimi Nasseri, Iranian refugee, lived on the red benches of CDG Terminal 1.)
+- officer: skin #D9A876, dark hair (#1A1410), moustache, navy uniform (#26304A) with
+  peaked cap, stern expression. (Border/airport police.)
+
+BEAT 1 (0.0-1.0s) — HOOK (wide)
+Visual: Terminal glass wall at night, glowing departure board, lone figure with suitcase.
+Caption: 18 YEARS IN ONE AIRPORT
+VO: "He landed in Paris in 1988. He never checked out."
+
+BEAT 2 (1.0-2.0s) — CONTEXT (closeup)
+Visual: Mehran's face, grey beard and long hair, serene eyes.
+Caption: HIS PAPERS VANISHED IN 1988
+
+BEAT 3 (2.0-3.0s) — ESCALATION (medium)
+Visual: Red airport benches, officer checking documents, suitcase beside him.
+Caption: NEITHER COUNTRY WOULD TAKE HIM
+
+BEAT 4 (3.0-4.0s) — TWIST SETUP (detail)
+Visual: Worn passport with a red stamp, airliner climbing past the window.
+Caption: HOLLYWOOD MADE HIS STORY A FILM
+
+BEAT 5 (4.0-5.0s) — CURIOSITY GAP + CTA (end card)
+Visual: Official Stickora end card (brand/stickora_endcard.png), slow zoom.
+Overlay: HE NEVER WATCHED THE FILM.

@@ -1,0 +1,24 @@
+THE MAN WHO SOLD THE EIFFEL TOWER — 5-second micro documentary
+Format: 9:16 vertical, 720x1280, 30 fps, 5 scenes x 1 second each.
+Style: Stickora flat-vector silhouettes, warm dusk palette, safe-zone captions.
+
+BEAT 1 (0.0-1.0s) — HOOK
+Visual: Eiffel Tower silhouette against a dusk gradient. Slow push-in.
+Caption: PARIS, 1925
+VO (one line): "He sold the Eiffel Tower. Twice."
+
+BEAT 2 (1.0-2.0s) — SUBJECT
+Visual: Con man in a fedora, briefcase in hand, city skyline behind him.
+Caption: VICTOR LUSTIG HAD A PLAN
+
+BEAT 3 (2.0-3.0s) — CON
+Visual: Five suited dealers around a table, an "OFFICIAL" seal glowing above.
+Caption: 5 DEALERS BOUGHT THE TOWER'S SCRAP
+
+BEAT 4 (3.0-4.0s) — TURN
+Visual: A fistful of banknotes raining over a wire-transfer receipt.
+Caption: THEY WERE TOO EMBARRASSED TO REPORT HIM
+
+BEAT 5 (4.0-5.0s) — OUTRO / CTA
+Visual: Stickora end card, starburst behind the title.
+Caption: FOLLOW FOR PART 2
